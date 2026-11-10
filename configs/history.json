@@ -1,0 +1,50 @@
+{
+  "note": "Every config Bond created on mainnet, with its creation transaction. A superseded Meteora config keeps working for the pools already created under it; new Bond launches use the current ones.",
+  "configs": [
+    {
+      "venue": "raydium-launchlab",
+      "tier": 0,
+      "totalFeeBps": 100,
+      "platformConfig": "DubfvvJDxV1Rf9d8TebYHWV3DopqqrMfG9eJaVyEMYZn",
+      "createdAt": "2026-11-10T16:05:58Z",
+      "createSig": "2VtVxXzmz4zVe8aoCCBBXtgsA9PZvuhCZgEkfsRtiXtaymQHowVYibs1MdEWKCFqDfFjwWoMTEEh74khXJdz6cmA",
+      "status": "current"
+    },
+    {
+      "venue": "raydium-launchlab",
+      "tier": 1,
+      "totalFeeBps": 150,
+      "platformConfig": "F5TSVYgqCoS1YJcbWKtTuhZL298oD1WEXnQBdRebaC5J",
+      "createdAt": "2026-11-10T16:05:59Z",
+      "createSig": "4cYsi5jrdHauhaF5GhPnBakKbtzfzzrrhGTFaLqTksG7o4DrGV5LRUysnxCj1Nd9mVdwnG7aDEXkiXsExzSy7zAk",
+      "status": "current"
+    },
+    {
+      "venue": "raydium-launchlab",
+      "tier": 2,
+      "totalFeeBps": 200,
+      "platformConfig": "H5d1eirbdT3F11fcTt8QtYg9SGmoGq6FEYvaob6TG58L",
+      "createdAt": "2026-11-10T16:06:01Z",
+      "createSig": "5VpQD1UAEa9FTNE74y6SMQAnWcLyFex6faFyVGiByxJpi7aBr3GMLeYgGkrKADYvuovR3ANvehv6xVAs3NPEu4tc",
+      "status": "current"
+    },
+    {
+      "venue": "raydium-launchlab",
+      "tier": 3,
+      "totalFeeBps": 250,
+      "platformConfig": "8qgk79GWsvk8YMMHL1CWWLw23MyGNDr4cEfVNgrTs6Su",
+      "createdAt": "2026-11-10T16:06:02Z",
+      "createSig": "57fgiHi1AZRKsGYn44j8wyXNcPBMF4gNVNHR5HkirmhG68PuRiX3GijFV5N35idzb3iGo6NbfqMmcESCi8EWvoqu",
+      "status": "current"
+    },
+    {
+      "venue": "raydium-launchlab",
+      "tier": 4,
+      "totalFeeBps": 300,
+      "platformConfig": "CNoBaxuj24DcobboF5gwGe1MuArmB2J3m7TudGofkdnk",
+      "createdAt": "2026-11-10T16:06:04Z",
+      "createSig": "6631wRx5hRGU49avmGXCiH2CdUPn2T7zr9Nc5Pf2SznHeogZHhnzm8denZNxyjxBVa36dgWBSja1bFoLxt6RFzkv",
+      "status": "current"
+    }
+  ]
+}
