@@ -4,5 +4,6 @@ What shipped on bond.rip and on-chain, newest first. Dates in UTC.
 
 ## 2026-11-10
 
+- Airdrop page: buyback and burn history, each burn with its transaction.
 - Airdrop claims open as soon as a weekly round starts.
 - Bond is live on Solana mainnet. Tokens launch on Raydium LaunchLab under five fixed creator-fee tiers (0 to 2 %), creators are paid on every trade, and the 100 most active traders get a weekly BOND airdrop.
