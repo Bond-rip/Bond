@@ -1,0 +1,18 @@
+{
+  "program": "FuLFQxK2mSwArxUsdw3VyPnwdJZ6ytvBzYx4dkAVTbaS",
+  "programData": "GdHJTdVPN44ckRKtyQ6BqJ2QjBX3MwsipxhD1vCx8Jkc",
+  "cluster": "mainnet-beta",
+  "releases": [
+    {
+      "date": "2026-11-10T16:03:24Z",
+      "slot": 467780817,
+      "type": "deploy",
+      "signature": "w2HEiE4BEZK4dFaqrxi2rxUvctBhc77frsrxQSttS5XapGiSBh4TnLFKdqgeoEuXkn67H3s66PZAURAbqNrnJsY",
+      "buffer": "5oPwE14VaJ9rtePoq3qCJdPPtWa1i5MMvinEDwaRUWhU",
+      "executableHash": "f335f51e2a3c9fba0238ad47c5e45ef410b5c0f4b915a5197f0b9d58c4403a67",
+      "hashSource": "read from the chain right after the deploy",
+      "programDataBytes": 1000000,
+      "description": "First deploy of the Bond program on Solana mainnet: Raydium LaunchLab launches under five creator-fee tiers, weekly BOND airdrop to the most active traders, BOND buyback and burn."
+    }
+  ]
+}
