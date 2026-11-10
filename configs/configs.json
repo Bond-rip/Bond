@@ -1,0 +1,49 @@
+{
+  "cluster": "mainnet-beta",
+  "programs": {
+    "bond": "FuLFQxK2mSwArxUsdw3VyPnwdJZ6ytvBzYx4dkAVTbaS",
+    "addressLookupTable": "BrcHyNH6nZFcdgKQAQJTaTkYXMSgFC8i2GCD6tFBaq4u",
+    "raydiumLaunchLab": "LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj",
+    "raydiumCpmm": "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
+    "meteoraDbc": "dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN",
+    "meteoraDammV2": "cpamdpZCGKUy5JxQXB4dcpGPiikHawvSWAd6mEn1sGG"
+  },
+  "raydiumLaunchLab": [
+    {
+      "tier": 0,
+      "totalFeeBps": 100,
+      "platformConfig": "DubfvvJDxV1Rf9d8TebYHWV3DopqqrMfG9eJaVyEMYZn",
+      "cpmmConfig": "9UQpPzgjju8DhHGcdnGDuXck4VGnHzGhRxT2NmEr6aS8",
+      "cpmmIndex": 13
+    },
+    {
+      "tier": 1,
+      "totalFeeBps": 150,
+      "platformConfig": "F5TSVYgqCoS1YJcbWKtTuhZL298oD1WEXnQBdRebaC5J",
+      "cpmmConfig": "FMmwToGqT9iwDgsqvzLg65vcKSzKme4szbWqX1kyCBCJ",
+      "cpmmIndex": 16
+    },
+    {
+      "tier": 2,
+      "totalFeeBps": 200,
+      "platformConfig": "H5d1eirbdT3F11fcTt8QtYg9SGmoGq6FEYvaob6TG58L",
+      "cpmmConfig": "FMmwToGqT9iwDgsqvzLg65vcKSzKme4szbWqX1kyCBCJ",
+      "cpmmIndex": 16
+    },
+    {
+      "tier": 3,
+      "totalFeeBps": 250,
+      "platformConfig": "8qgk79GWsvk8YMMHL1CWWLw23MyGNDr4cEfVNgrTs6Su",
+      "cpmmConfig": "DDjMX8BNVQjprycffhhPFgWaL1SVx6nB8wBVrkcPaskt",
+      "cpmmIndex": 21
+    },
+    {
+      "tier": 4,
+      "totalFeeBps": 300,
+      "platformConfig": "CNoBaxuj24DcobboF5gwGe1MuArmB2J3m7TudGofkdnk",
+      "cpmmConfig": "DDjMX8BNVQjprycffhhPFgWaL1SVx6nB8wBVrkcPaskt",
+      "cpmmIndex": 21
+    }
+  ],
+  "meteora": {}
+}
