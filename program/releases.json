@@ -13,6 +13,17 @@
       "hashSource": "read from the chain right after the deploy",
       "programDataBytes": 1000000,
       "description": "First deploy of the Bond program on Solana mainnet: Raydium LaunchLab launches under five creator-fee tiers, weekly BOND airdrop to the most active traders, BOND buyback and burn."
+    },
+    {
+      "date": "2026-11-10T21:24:35Z",
+      "slot": 467870705,
+      "type": "upgrade",
+      "signature": "2RdRxXiS6Aa37WdxFQ18kgF7x4h5AQfhh4Nm5EHf2U351si1NpRKiDBX4JV2R68mfieLUZPJsXgjyZEbUSqYFM6u",
+      "buffer": "J6K8bByp94iv7S1j1fusZYkcoz6oo4XGKfGfTeWfmW21",
+      "executableHash": "65e4ed862eb27b83f727390fe083a3fb35c07e390e7e831b8fba74d8d6ff2a73",
+      "hashSource": "sha256 of the deployed build, recorded at the upgrade",
+      "programDataBytes": 1000000,
+      "description": "Airdrop claims open as soon as a weekly round starts."
     }
   ]
 }
