@@ -1,0 +1,7 @@
+# Changelog
+
+What shipped on bond.rip and on-chain, newest first. Dates in UTC.
+
+## 2026-11-10
+
+- Bond is live on Solana mainnet. Tokens launch on Raydium LaunchLab under five fixed creator-fee tiers (0 to 2 %), creators are paid on every trade, and the 100 most active traders get a weekly BOND airdrop.
