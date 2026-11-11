@@ -2,6 +2,10 @@
 
 What shipped on bond.rip and on-chain, newest first. Dates in UTC.
 
+## 2026-11-11
+
+- Pairs: a searchable list of every token Raydium LaunchLab supports as a quote, each with its logo.
+
 ## 2026-11-10
 
 - Airdrop page: buyback and burn history, each burn with its transaction.
