@@ -50,6 +50,73 @@
       "args": []
     },
     {
+      "name": "adopt",
+      "discriminator": [
+        154,
+        226,
+        39,
+        8,
+        192,
+        100,
+        186,
+        151
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "w": 1,
+          "s": 1
+        },
+        {
+          "name": "config",
+          "w": 1
+        },
+        {
+          "name": "quote_config"
+        },
+        {
+          "name": "tier_state",
+          "w": 1
+        },
+        {
+          "name": "tier_quote",
+          "w": 1
+        },
+        {
+          "name": "launch",
+          "w": 1
+        },
+        {
+          "name": "mint"
+        },
+        {
+          "name": "quote_mint"
+        },
+        {
+          "name": "pool_state"
+        },
+        {
+          "name": "platform_config"
+        },
+        {
+          "name": "platform_fee_vault"
+        },
+        {
+          "name": "global_config"
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "tier",
+          "type": "u8"
+        }
+      ]
+    },
+    {
       "name": "airdrop_claim",
       "discriminator": [
         193,
@@ -197,6 +264,98 @@
         {
           "name": "config",
           "w": 1
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "apply_sweep",
+      "discriminator": [
+        8,
+        254,
+        250,
+        54,
+        224,
+        102,
+        111,
+        209
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "w": 1,
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "quote_config",
+          "w": 1
+        },
+        {
+          "name": "tier_state"
+        },
+        {
+          "name": "tier_quote",
+          "w": 1
+        },
+        {
+          "name": "collector",
+          "w": 1
+        },
+        {
+          "name": "collector_quote",
+          "w": 1
+        },
+        {
+          "name": "treasury"
+        },
+        {
+          "name": "treasury_quote",
+          "w": 1
+        },
+        {
+          "name": "airdrop_authority"
+        },
+        {
+          "name": "airdrop_vault",
+          "w": 1
+        },
+        {
+          "name": "buyback_authority"
+        },
+        {
+          "name": "buyback_vault",
+          "w": 1
+        },
+        {
+          "name": "quote_mint"
+        },
+        {
+          "name": "platform_config"
+        },
+        {
+          "name": "platform_fee_vault",
+          "w": 1
+        },
+        {
+          "name": "fee_vault_authority"
+        },
+        {
+          "name": "launchlab_program",
+          "address": "LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj"
+        },
+        {
+          "name": "quote_token_program"
+        },
+        {
+          "name": "associated_token_program",
+          "address": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL"
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
         }
       ],
       "args": []
@@ -1176,7 +1335,7 @@
         },
         {
           "name": "program",
-          "address": "3X4TGJRKq9qLQ2LW5C9xTAcrhUhcenjiHYpgyeLVkVMd"
+          "address": "FuLFQxK2mSwArxUsdw3VyPnwdJZ6ytvBzYx4dkAVTbaS"
         },
         {
           "name": "program_data"
@@ -1468,6 +1627,38 @@
         {
           "name": "keeper",
           "type": "pubkey"
+        }
+      ]
+    },
+    {
+      "name": "propose_sweep",
+      "discriminator": [
+        238,
+        65,
+        127,
+        15,
+        243,
+        46,
+        56,
+        125
+      ],
+      "accounts": [
+        {
+          "name": "owner",
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "tier_quote",
+          "w": 1
+        }
+      ],
+      "args": [
+        {
+          "name": "amount",
+          "type": "u64"
         }
       ]
     },
@@ -2173,6 +2364,19 @@
   ],
   "events": [
     {
+      "name": "Adopted",
+      "discriminator": [
+        110,
+        149,
+        98,
+        183,
+        254,
+        20,
+        17,
+        251
+      ]
+    },
+    {
       "name": "AirdropEpochCancelled",
       "discriminator": [
         98,
@@ -2537,6 +2741,32 @@
       ]
     },
     {
+      "name": "SurplusSwept",
+      "discriminator": [
+        10,
+        228,
+        130,
+        83,
+        221,
+        240,
+        210,
+        32
+      ]
+    },
+    {
+      "name": "SweepProposed",
+      "discriminator": [
+        124,
+        217,
+        232,
+        204,
+        178,
+        231,
+        52,
+        174
+      ]
+    },
+    {
       "name": "TechDevEnabled",
       "discriminator": [
         8,
@@ -2603,6 +2833,74 @@
     }
   ],
   "types": [
+    {
+      "name": "Adopted",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "launch",
+            "type": "pubkey"
+          },
+          {
+            "name": "mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "creator",
+            "type": "pubkey"
+          },
+          {
+            "name": "quote_mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "pool_state",
+            "type": "pubkey"
+          },
+          {
+            "name": "tier",
+            "type": "u8"
+          },
+          {
+            "name": "creator_fee_bps",
+            "type": "u16"
+          },
+          {
+            "name": "platform_config",
+            "type": "pubkey"
+          },
+          {
+            "name": "amm_config",
+            "type": "pubkey"
+          },
+          {
+            "name": "pool_status",
+            "type": "u8"
+          },
+          {
+            "name": "protocol_fee",
+            "type": "u64"
+          },
+          {
+            "name": "credited",
+            "type": "u64"
+          },
+          {
+            "name": "clipped",
+            "type": "u64"
+          },
+          {
+            "name": "gap_cap",
+            "type": "u64"
+          },
+          {
+            "name": "adopted_by",
+            "type": "pubkey"
+          }
+        ]
+      }
+    },
     {
       "name": "AirdropEpoch",
       "type": {
@@ -3440,11 +3738,27 @@
             "type": "u64"
           },
           {
+            "name": "origin",
+            "type": "u8"
+          },
+          {
+            "name": "adopted_at",
+            "type": "i64"
+          },
+          {
+            "name": "adopt_protocol_fee",
+            "type": "u64"
+          },
+          {
+            "name": "adopt_credited",
+            "type": "u64"
+          },
+          {
             "name": "_reserved",
             "type": {
               "array": [
                 "u8",
-                192
+                167
               ]
             }
           }
@@ -3788,6 +4102,66 @@
       }
     },
     {
+      "name": "SurplusSwept",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "tier",
+            "type": "u8"
+          },
+          {
+            "name": "quote_mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "amount",
+            "type": "u64"
+          },
+          {
+            "name": "to_airdrop",
+            "type": "u64"
+          },
+          {
+            "name": "to_buyback",
+            "type": "u64"
+          },
+          {
+            "name": "to_treasury",
+            "type": "u64"
+          },
+          {
+            "name": "total_swept",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SweepProposed",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "tier",
+            "type": "u8"
+          },
+          {
+            "name": "quote_mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "amount",
+            "type": "u64"
+          },
+          {
+            "name": "eta",
+            "type": "i64"
+          }
+        ]
+      }
+    },
+    {
       "name": "TechDevEnabled",
       "type": {
         "kind": "struct",
@@ -3865,11 +4239,27 @@
             "type": "u64"
           },
           {
+            "name": "swept",
+            "type": "u64"
+          },
+          {
+            "name": "sweep_amount",
+            "type": "u64"
+          },
+          {
+            "name": "sweep_eta",
+            "type": "i64"
+          },
+          {
+            "name": "sweep_mark",
+            "type": "u64"
+          },
+          {
             "name": "_reserved",
             "type": {
               "array": [
                 "u8",
-                48
+                16
               ]
             }
           }
@@ -4363,6 +4753,16 @@
       "code": 6071,
       "name": "GapFillTimelocked",
       "msg": "The gap-fill is still in its public delay"
+    },
+    {
+      "code": 6072,
+      "name": "NotAdoptable",
+      "msg": "This pool cannot be adopted (needs a Bond tier, the quote's GlobalConfig, a CPMM migration with the creator fee on the quote and a creator other than Bond's collector)"
+    },
+    {
+      "code": 6073,
+      "name": "SweepTimelocked",
+      "msg": "No sweep is pending, or its public delay is not over"
     }
   ]
 }

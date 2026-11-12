@@ -24,6 +24,17 @@
       "hashSource": "sha256 of the deployed build, recorded at the upgrade",
       "programDataBytes": 1000000,
       "description": "Airdrop claims open as soon as a weekly round starts."
+    },
+    {
+      "date": "2026-11-12T14:03:36Z",
+      "slot": 468551851,
+      "type": "upgrade",
+      "signature": "5NxaV9DUyQ3trk31XoDMmrGmYUcQCiFcpeUgxEHGSMrUzKHnQat7VGZS2mXukFDL3HhVhLMGED6YtrrZBdrqxrqC",
+      "buffer": "4J1HPMo8B6kBaN9MLC8KkStYxcxte393xpu98Xm1AQXT",
+      "executableHash": null,
+      "hashSource": "not recorded",
+      "programDataBytes": 1000000,
+      "description": "Adopt: pools created on Raydium LaunchLab under a Bond config by external launch tools become Bond tokens."
     }
   ]
 }
