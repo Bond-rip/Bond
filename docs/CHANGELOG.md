@@ -2,6 +2,10 @@
 
 What shipped on bond.rip and on-chain, newest first. Dates in UTC.
 
+## 2026-11-12
+
+- Launch tools: pools created on LaunchLab under a Bond config are adopted as Bond tokens. Partner API for pooled bond mint addresses.
+
 ## 2026-11-11
 
 - Pairs: a searchable list of every token Raydium LaunchLab supports as a quote, each with its logo.
