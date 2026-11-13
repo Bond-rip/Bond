@@ -2,6 +2,10 @@
 
 What shipped on bond.rip and on-chain, newest first. Dates in UTC.
 
+## 2026-11-13
+
+- Home: all-time-high column in the launches table.
+
 ## 2026-11-12
 
 - Launch tools: pools created on LaunchLab under a Bond config are adopted as Bond tokens. Partner API for pooled bond mint addresses.
