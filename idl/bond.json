@@ -1110,6 +1110,35 @@
         {
           "name": "epoch",
           "w": 1
+        },
+        {
+          "name": "airdrop_authority"
+        },
+        {
+          "name": "airdrop_bond",
+          "w": 1
+        },
+        {
+          "name": "treasury"
+        },
+        {
+          "name": "treasury_bond",
+          "w": 1
+        },
+        {
+          "name": "bond_mint"
+        },
+        {
+          "name": "token_program",
+          "address": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        },
+        {
+          "name": "associated_token_program",
+          "address": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL"
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
         }
       ],
       "args": []
@@ -2458,6 +2487,19 @@
       ]
     },
     {
+      "name": "AirdropRestToTreasury",
+      "discriminator": [
+        245,
+        42,
+        212,
+        11,
+        8,
+        114,
+        222,
+        130
+      ]
+    },
+    {
       "name": "BondBought",
       "discriminator": [
         19,
@@ -3107,6 +3149,26 @@
       }
     },
     {
+      "name": "AirdropRestToTreasury",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "epoch",
+            "type": "pubkey"
+          },
+          {
+            "name": "treasury",
+            "type": "pubkey"
+          },
+          {
+            "name": "amount",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
       "name": "BondBought",
       "type": {
         "kind": "struct",
@@ -3237,11 +3299,15 @@
             "type": "pubkey"
           },
           {
+            "name": "airdrop_bond_to_treasury",
+            "type": "u64"
+          },
+          {
             "name": "_reserved",
             "type": {
               "array": [
                 "u8",
-                216
+                208
               ]
             }
           }

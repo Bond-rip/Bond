@@ -46,6 +46,17 @@
       "hashSource": "not recorded",
       "programDataBytes": 1000000,
       "description": "Buyback and burn transactions are signed by a dedicated burner wallet."
+    },
+    {
+      "date": "2026-11-14T16:14:32Z",
+      "slot": 469391006,
+      "type": "upgrade",
+      "signature": "2xxnq16Lr2f6DaXSpEpqpANN4x3YRHHHMAA6kGMEh6kB6UX17mouKGGiqLhfszZ1JBEfUdXNkBFjYd4R3Jqwg5pX",
+      "buffer": "HTCARoU8GvTE61qHZoje4djnQNo3GL5dtLECbXo5EW9D",
+      "executableHash": "9f887128f820765e8967e58a3991001313aee8e94f3bc767f5d2efa98d2a597c",
+      "hashSource": "sha256 of the deployed build, recorded at the upgrade",
+      "programDataBytes": 1000000,
+      "description": "Unclaimed BOND of expired airdrop rounds goes to the treasury."
     }
   ]
 }
