@@ -35,6 +35,17 @@
       "hashSource": "not recorded",
       "programDataBytes": 1000000,
       "description": "Adopt: pools created on Raydium LaunchLab under a Bond config by external launch tools become Bond tokens."
+    },
+    {
+      "date": "2026-11-14T12:05:10Z",
+      "slot": 469321343,
+      "type": "upgrade",
+      "signature": "61Dv4A2aSaKm6XCVeCJNDqBkgC8A9V8sCzacB2MuaN8WDH5MdRedU5iDyYDL8BH77sjtnBjqn2h7cHdy35L5G4YV",
+      "buffer": "8fMtnwULoubHoYQv8GzAMRQRQvPT3pWfyNE4JQfgyX2t",
+      "executableHash": null,
+      "hashSource": "not recorded",
+      "programDataBytes": 1000000,
+      "description": "Buyback and burn transactions are signed by a dedicated burner wallet."
     }
   ]
 }
