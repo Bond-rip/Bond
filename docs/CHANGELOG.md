@@ -2,6 +2,10 @@
 
 What shipped on bond.rip and on-chain, newest first. Dates in UTC.
 
+## 2026-11-14
+
+- Buyback and burn transactions are signed by a dedicated burner wallet.
+
 ## 2026-11-13
 
 - Home: all-time-high column in the launches table.
