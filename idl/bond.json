@@ -1971,6 +1971,35 @@
       "args": []
     },
     {
+      "name": "set_burner",
+      "discriminator": [
+        170,
+        138,
+        105,
+        150,
+        88,
+        234,
+        64,
+        203
+      ],
+      "accounts": [
+        {
+          "name": "owner",
+          "s": 1
+        },
+        {
+          "name": "config",
+          "w": 1
+        }
+      ],
+      "args": [
+        {
+          "name": "burner",
+          "type": "pubkey"
+        }
+      ]
+    },
+    {
       "name": "set_convert_pool",
       "discriminator": [
         216,
@@ -2452,6 +2481,19 @@
         44,
         30,
         212
+      ]
+    },
+    {
+      "name": "BurnerUpdated",
+      "discriminator": [
+        99,
+        40,
+        134,
+        62,
+        210,
+        67,
+        64,
+        60
       ]
     },
     {
@@ -3191,11 +3233,15 @@
             "type": "i64"
           },
           {
+            "name": "burner",
+            "type": "pubkey"
+          },
+          {
             "name": "_reserved",
             "type": {
               "array": [
                 "u8",
-                248
+                216
               ]
             }
           }
@@ -3209,6 +3255,18 @@
         "fields": [
           {
             "name": "mint",
+            "type": "pubkey"
+          }
+        ]
+      }
+    },
+    {
+      "name": "BurnerUpdated",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "burner",
             "type": "pubkey"
           }
         ]
@@ -4763,6 +4821,11 @@
       "code": 6073,
       "name": "SweepTimelocked",
       "msg": "No sweep is pending, or its public delay is not over"
+    },
+    {
+      "code": 6074,
+      "name": "BurnerRequired",
+      "msg": "The buyback burn must be signed by the configured burner, with its BOND account"
     }
   ]
 }
