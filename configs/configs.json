@@ -45,5 +45,98 @@
       "cpmmIndex": 21
     }
   ],
-  "meteora": {}
+  "meteora": {
+    "normal": [
+      {
+        "kind": "normal",
+        "pair": "SOL",
+        "quoteMint": "So11111111111111111111111111111111111111112",
+        "tier": 0,
+        "dbcTierIndex": 0,
+        "totalFeeBps": 100,
+        "config": "3q9Dkwbohn6EX7L7psZrrWYp5o4PVNLjyevJA8y4oNTF"
+      },
+      {
+        "kind": "normal",
+        "pair": "SOL",
+        "quoteMint": "So11111111111111111111111111111111111111112",
+        "tier": 1,
+        "dbcTierIndex": 1,
+        "totalFeeBps": 150,
+        "config": "FLGjx88QHqhukDtSqLPNU8FpdQ7iAejpmdXjnQHBxJ5N"
+      },
+      {
+        "kind": "normal",
+        "pair": "SOL",
+        "quoteMint": "So11111111111111111111111111111111111111112",
+        "tier": 2,
+        "dbcTierIndex": 2,
+        "totalFeeBps": 200,
+        "config": "EniTmm56BW2HkLGxxHMt5t4Hvwe3tAPCZBZ5x1LEZiH7"
+      },
+      {
+        "kind": "normal",
+        "pair": "SOL",
+        "quoteMint": "So11111111111111111111111111111111111111112",
+        "tier": 3,
+        "dbcTierIndex": 3,
+        "totalFeeBps": 250,
+        "config": "4iLjaeY4MP7rmZrEw5XeKiWJhzGkqFW95C1s7fNUxBNa"
+      },
+      {
+        "kind": "normal",
+        "pair": "SOL",
+        "quoteMint": "So11111111111111111111111111111111111111112",
+        "tier": 4,
+        "dbcTierIndex": 4,
+        "totalFeeBps": 300,
+        "config": "4hfALAJRSR15BqhT9MWmXxLWWuimjb7vupr1yLEvu8iS"
+      },
+      {
+        "kind": "normal",
+        "pair": "USDC",
+        "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "tier": 0,
+        "dbcTierIndex": 0,
+        "totalFeeBps": 100,
+        "config": "BYx915YbXN3zVwzBy4hynkNAoHAQigf31JtMsfGmh6eJ"
+      },
+      {
+        "kind": "normal",
+        "pair": "USDC",
+        "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "tier": 1,
+        "dbcTierIndex": 1,
+        "totalFeeBps": 150,
+        "config": "AKBhfAL7foTT1NmvjzASCETmBKYnaYLZEsNf92zaXWY6"
+      },
+      {
+        "kind": "normal",
+        "pair": "USDC",
+        "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "tier": 2,
+        "dbcTierIndex": 2,
+        "totalFeeBps": 200,
+        "config": "8KTwMb2KjJ2g25GVaVAdZnef17Y54sgVmqhXcSVprnq6"
+      },
+      {
+        "kind": "normal",
+        "pair": "USDC",
+        "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "tier": 3,
+        "dbcTierIndex": 3,
+        "totalFeeBps": 250,
+        "config": "9gJeG41ox4Yybe2UWE5gtiKFRSaQtmK6jxVuCT1mbtZg"
+      },
+      {
+        "kind": "normal",
+        "pair": "USDC",
+        "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "tier": 4,
+        "dbcTierIndex": 4,
+        "totalFeeBps": 300,
+        "config": "F3KxKKcUuuNFuktHkSztmFdxiwp8v3gpcPzTY47679kG"
+      }
+    ]
+  }
 }
