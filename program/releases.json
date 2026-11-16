@@ -68,6 +68,22 @@
       "hashSource": "executable hash read from the chain after the upgrade",
       "programDataBytes": 1000000,
       "description": "Meteora Dynamic Bonding Curve launches (SOL and USDC pairs)."
+    },
+    {
+      "date": "2026-11-16T15:11:02Z",
+      "slot": 470177031,
+      "type": "upgrade",
+      "signature": "53N3qgfFzhxE7pJGomH1YqtAznmnAbNhPYLj9TveGPP1rRW5MZ5GLKwRf6rME31pBr7hAir1gJE4NR5xwMPXcDn9",
+      "buffer": "7AJHR5HtwHwkJJm9ZcbnuVQgAnpMRb65Cdxiy2C1vLRi",
+      "executableHash": "72af53e4c577edbf62b0e4a1b90430443d33c2e3f70da186e9af683f5e0fccb8",
+      "hashSource": "executable hash read from the chain after the upgrade",
+      "programDataBytes": 1035368,
+      "description": "Fee shares: a creator fee can be split between several wallets, with an optional buyback and burn line.",
+      "extend": {
+        "signature": "2bCnFcVKjVrzFC68dFUW3MZ8xbpFd5LWCEyLYUX1ffnwDc9yp6NesefcCvzgfAqQiwawNFsjX7RvnhJREUD6Ui5D",
+        "slot": 470175639,
+        "date": "2026-11-16T15:06:05Z"
+      }
     }
   ]
 }
