@@ -2,6 +2,10 @@
 
 What shipped on bond.rip and on-chain, newest first. Dates in UTC.
 
+## 2026-11-16
+
+- Meteora DBC added as a second launch venue, with SOL and USDC pairs.
+
 ## 2026-11-14
 
 - Unclaimed BOND of expired airdrop rounds goes to the treasury.
