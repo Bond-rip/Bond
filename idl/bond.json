@@ -117,6 +117,51 @@
       ]
     },
     {
+      "name": "adopt_dbc",
+      "discriminator": [
+        106,
+        190,
+        251,
+        118,
+        67,
+        175,
+        79,
+        23
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "w": 1,
+          "s": 1
+        },
+        {
+          "name": "config",
+          "w": 1
+        },
+        {
+          "name": "dbc_tier"
+        },
+        {
+          "name": "quote_config"
+        },
+        {
+          "name": "launch",
+          "w": 1
+        },
+        {
+          "name": "mint"
+        },
+        {
+          "name": "pool"
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": []
+    },
+    {
       "name": "airdrop_claim",
       "discriminator": [
         193,
@@ -952,6 +997,415 @@
       "args": []
     },
     {
+      "name": "claim_damm_fees",
+      "discriminator": [
+        221,
+        192,
+        167,
+        35,
+        180,
+        110,
+        107,
+        114
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "w": 1,
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "quote_config",
+          "w": 1
+        },
+        {
+          "name": "launch",
+          "w": 1
+        },
+        {
+          "name": "collector"
+        },
+        {
+          "name": "collector_quote",
+          "w": 1
+        },
+        {
+          "name": "treasury_quote",
+          "w": 1
+        },
+        {
+          "name": "airdrop_authority"
+        },
+        {
+          "name": "airdrop_vault",
+          "w": 1
+        },
+        {
+          "name": "buyback_authority"
+        },
+        {
+          "name": "buyback_vault",
+          "w": 1
+        },
+        {
+          "name": "treasury"
+        },
+        {
+          "name": "quote_mint"
+        },
+        {
+          "name": "quote_token_program"
+        },
+        {
+          "name": "associated_token_program",
+          "address": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL"
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        },
+        {
+          "name": "damm_pool_authority",
+          "address": "HLnpSz9h2S4hiLQ43rnSD9XkcUThA7B8hQMKmDaiTLcC"
+        },
+        {
+          "name": "damm_pool"
+        },
+        {
+          "name": "position",
+          "w": 1
+        },
+        {
+          "name": "position_nft_account"
+        },
+        {
+          "name": "token_a_vault",
+          "w": 1
+        },
+        {
+          "name": "token_b_vault",
+          "w": 1
+        },
+        {
+          "name": "base_mint"
+        },
+        {
+          "name": "token_base_program",
+          "address": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        },
+        {
+          "name": "damm_event_authority"
+        },
+        {
+          "name": "damm_program",
+          "address": "cpamdpZCGKUy5JxQXB4dcpGPiikHawvSWAd6mEn1sGG"
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "claim_dbc_fees",
+      "discriminator": [
+        162,
+        222,
+        128,
+        90,
+        59,
+        115,
+        34,
+        130
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "w": 1,
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "quote_config",
+          "w": 1
+        },
+        {
+          "name": "launch",
+          "w": 1
+        },
+        {
+          "name": "collector"
+        },
+        {
+          "name": "collector_quote",
+          "w": 1
+        },
+        {
+          "name": "treasury_quote",
+          "w": 1
+        },
+        {
+          "name": "airdrop_authority"
+        },
+        {
+          "name": "airdrop_vault",
+          "w": 1
+        },
+        {
+          "name": "buyback_authority"
+        },
+        {
+          "name": "buyback_vault",
+          "w": 1
+        },
+        {
+          "name": "treasury"
+        },
+        {
+          "name": "quote_mint"
+        },
+        {
+          "name": "quote_token_program"
+        },
+        {
+          "name": "associated_token_program",
+          "address": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL"
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        },
+        {
+          "name": "pool_authority",
+          "address": "FhVo3mqL8PW5pH5U2CN4XE33DokiyZnUwuGpH2hmHLuM"
+        },
+        {
+          "name": "dbc_config"
+        },
+        {
+          "name": "pool",
+          "w": 1
+        },
+        {
+          "name": "base_vault",
+          "w": 1
+        },
+        {
+          "name": "quote_vault",
+          "w": 1
+        },
+        {
+          "name": "base_mint"
+        },
+        {
+          "name": "token_base_program",
+          "address": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        },
+        {
+          "name": "dbc_event_authority"
+        },
+        {
+          "name": "dbc_program",
+          "address": "dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN"
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "claim_dbc_migration_fee",
+      "discriminator": [
+        26,
+        123,
+        236,
+        231,
+        16,
+        61,
+        101,
+        110
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "w": 1,
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "quote_config",
+          "w": 1
+        },
+        {
+          "name": "launch",
+          "w": 1
+        },
+        {
+          "name": "collector"
+        },
+        {
+          "name": "collector_quote",
+          "w": 1
+        },
+        {
+          "name": "treasury_quote",
+          "w": 1
+        },
+        {
+          "name": "airdrop_authority"
+        },
+        {
+          "name": "airdrop_vault",
+          "w": 1
+        },
+        {
+          "name": "buyback_authority"
+        },
+        {
+          "name": "buyback_vault",
+          "w": 1
+        },
+        {
+          "name": "treasury"
+        },
+        {
+          "name": "quote_mint"
+        },
+        {
+          "name": "quote_token_program"
+        },
+        {
+          "name": "associated_token_program",
+          "address": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL"
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        },
+        {
+          "name": "pool_authority",
+          "address": "FhVo3mqL8PW5pH5U2CN4XE33DokiyZnUwuGpH2hmHLuM"
+        },
+        {
+          "name": "dbc_config"
+        },
+        {
+          "name": "pool",
+          "w": 1
+        },
+        {
+          "name": "quote_vault",
+          "w": 1
+        },
+        {
+          "name": "dbc_event_authority"
+        },
+        {
+          "name": "dbc_program",
+          "address": "dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN"
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "claim_dbc_surplus",
+      "discriminator": [
+        115,
+        113,
+        64,
+        141,
+        153,
+        240,
+        40,
+        240
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "w": 1,
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "quote_config",
+          "w": 1
+        },
+        {
+          "name": "launch",
+          "w": 1
+        },
+        {
+          "name": "collector"
+        },
+        {
+          "name": "collector_quote",
+          "w": 1
+        },
+        {
+          "name": "treasury_quote",
+          "w": 1
+        },
+        {
+          "name": "airdrop_authority"
+        },
+        {
+          "name": "airdrop_vault",
+          "w": 1
+        },
+        {
+          "name": "buyback_authority"
+        },
+        {
+          "name": "buyback_vault",
+          "w": 1
+        },
+        {
+          "name": "treasury"
+        },
+        {
+          "name": "quote_mint"
+        },
+        {
+          "name": "quote_token_program"
+        },
+        {
+          "name": "associated_token_program",
+          "address": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL"
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        },
+        {
+          "name": "pool_authority",
+          "address": "FhVo3mqL8PW5pH5U2CN4XE33DokiyZnUwuGpH2hmHLuM"
+        },
+        {
+          "name": "dbc_config"
+        },
+        {
+          "name": "pool",
+          "w": 1
+        },
+        {
+          "name": "quote_vault",
+          "w": 1
+        },
+        {
+          "name": "dbc_event_authority"
+        },
+        {
+          "name": "dbc_program",
+          "address": "dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN"
+        }
+      ],
+      "args": []
+    },
+    {
       "name": "claim_lp_fees",
       "discriminator": [
         72,
@@ -1557,6 +2011,111 @@
       ]
     },
     {
+      "name": "launch_dbc",
+      "discriminator": [
+        24,
+        245,
+        223,
+        218,
+        117,
+        229,
+        27,
+        54
+      ],
+      "accounts": [
+        {
+          "name": "creator",
+          "w": 1,
+          "s": 1
+        },
+        {
+          "name": "mint",
+          "w": 1,
+          "s": 1
+        },
+        {
+          "name": "config",
+          "w": 1
+        },
+        {
+          "name": "quote_config"
+        },
+        {
+          "name": "dbc_tier"
+        },
+        {
+          "name": "launch",
+          "w": 1
+        },
+        {
+          "name": "dbc_config"
+        },
+        {
+          "name": "pool_authority",
+          "address": "FhVo3mqL8PW5pH5U2CN4XE33DokiyZnUwuGpH2hmHLuM"
+        },
+        {
+          "name": "quote_mint"
+        },
+        {
+          "name": "pool",
+          "w": 1
+        },
+        {
+          "name": "base_vault",
+          "w": 1
+        },
+        {
+          "name": "quote_vault",
+          "w": 1
+        },
+        {
+          "name": "mint_metadata",
+          "w": 1
+        },
+        {
+          "name": "metadata_program",
+          "address": "metaqbxxUerdq28cj1RbAWkYQm3ybzjb6a8bt518x1s"
+        },
+        {
+          "name": "quote_token_program"
+        },
+        {
+          "name": "token_program",
+          "address": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        },
+        {
+          "name": "dbc_event_authority"
+        },
+        {
+          "name": "dbc_program",
+          "address": "dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN"
+        }
+      ],
+      "args": [
+        {
+          "name": "tier",
+          "type": "u8"
+        },
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "symbol",
+          "type": "string"
+        },
+        {
+          "name": "uri",
+          "type": "string"
+        }
+      ]
+    },
+    {
       "name": "poke_price",
       "discriminator": [
         118,
@@ -1688,6 +2247,49 @@
         {
           "name": "amount",
           "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "register_dbc_tier",
+      "discriminator": [
+        73,
+        134,
+        69,
+        21,
+        204,
+        120,
+        181,
+        244
+      ],
+      "accounts": [
+        {
+          "name": "authority",
+          "w": 1,
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "quote_config"
+        },
+        {
+          "name": "dbc_config"
+        },
+        {
+          "name": "dbc_tier",
+          "w": 1
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "index",
+          "type": "u8"
         }
       ]
     },
@@ -2062,6 +2664,38 @@
       "args": []
     },
     {
+      "name": "set_dbc_tier_enabled",
+      "discriminator": [
+        70,
+        224,
+        205,
+        30,
+        198,
+        151,
+        35,
+        97
+      ],
+      "accounts": [
+        {
+          "name": "owner",
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "dbc_tier",
+          "w": 1
+        }
+      ],
+      "args": [
+        {
+          "name": "enabled",
+          "type": "bool"
+        }
+      ]
+    },
+    {
       "name": "set_launches_paused",
       "discriminator": [
         90,
@@ -2338,6 +2972,39 @@
           "type": "pubkey"
         }
       ]
+    },
+    {
+      "name": "update_dbc_tier",
+      "discriminator": [
+        171,
+        240,
+        41,
+        176,
+        81,
+        239,
+        87,
+        159
+      ],
+      "accounts": [
+        {
+          "name": "owner",
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "quote_config"
+        },
+        {
+          "name": "dbc_config"
+        },
+        {
+          "name": "dbc_tier",
+          "w": 1
+        }
+      ],
+      "args": []
     }
   ],
   "accounts": [
@@ -2365,6 +3032,19 @@
         142,
         247,
         125
+      ]
+    },
+    {
+      "name": "DbcTier",
+      "discriminator": [
+        14,
+        4,
+        47,
+        134,
+        94,
+        31,
+        56,
+        181
       ]
     },
     {
@@ -2614,6 +3294,84 @@
         44,
         182,
         66
+      ]
+    },
+    {
+      "name": "DbcAdopted",
+      "discriminator": [
+        247,
+        87,
+        59,
+        81,
+        11,
+        66,
+        230,
+        8
+      ]
+    },
+    {
+      "name": "DbcLaunched",
+      "discriminator": [
+        208,
+        93,
+        50,
+        12,
+        125,
+        79,
+        225,
+        30
+      ]
+    },
+    {
+      "name": "DbcMigrationFeeClaimed",
+      "discriminator": [
+        103,
+        153,
+        168,
+        143,
+        224,
+        165,
+        63,
+        185
+      ]
+    },
+    {
+      "name": "DbcTierEnabled",
+      "discriminator": [
+        3,
+        69,
+        165,
+        87,
+        14,
+        3,
+        110,
+        37
+      ]
+    },
+    {
+      "name": "DbcTierRegistered",
+      "discriminator": [
+        169,
+        105,
+        10,
+        39,
+        216,
+        120,
+        219,
+        239
+      ]
+    },
+    {
+      "name": "DbcTierUpdated",
+      "discriminator": [
+        239,
+        21,
+        95,
+        18,
+        161,
+        238,
+        86,
+        166
       ]
     },
     {
@@ -3463,6 +4221,327 @@
       }
     },
     {
+      "name": "DbcAdopted",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "launch",
+            "type": "pubkey"
+          },
+          {
+            "name": "mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "creator",
+            "type": "pubkey"
+          },
+          {
+            "name": "quote_mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "pool",
+            "type": "pubkey"
+          },
+          {
+            "name": "dbc_config",
+            "type": "pubkey"
+          },
+          {
+            "name": "tier",
+            "type": "u8"
+          },
+          {
+            "name": "creator_fee_bps",
+            "type": "u16"
+          },
+          {
+            "name": "total_fee_bps",
+            "type": "u16"
+          },
+          {
+            "name": "creator_pct",
+            "type": "u8"
+          },
+          {
+            "name": "bond_net_rate",
+            "type": "u64"
+          },
+          {
+            "name": "migration_progress",
+            "type": "u8"
+          },
+          {
+            "name": "adopted_by",
+            "type": "pubkey"
+          }
+        ]
+      }
+    },
+    {
+      "name": "DbcLaunched",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "launch",
+            "type": "pubkey"
+          },
+          {
+            "name": "mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "creator",
+            "type": "pubkey"
+          },
+          {
+            "name": "quote_mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "pool",
+            "type": "pubkey"
+          },
+          {
+            "name": "dbc_config",
+            "type": "pubkey"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "symbol",
+            "type": "string"
+          },
+          {
+            "name": "uri",
+            "type": "string"
+          },
+          {
+            "name": "tier",
+            "type": "u8"
+          },
+          {
+            "name": "creator_fee_bps",
+            "type": "u16"
+          },
+          {
+            "name": "total_fee_bps",
+            "type": "u16"
+          },
+          {
+            "name": "creator_pct",
+            "type": "u8"
+          },
+          {
+            "name": "bond_net_rate",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "DbcMigrationFeeClaimed",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "launch",
+            "type": "pubkey"
+          },
+          {
+            "name": "mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "quote_mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "amount",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "DbcTier",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "index",
+            "type": "u8"
+          },
+          {
+            "name": "quote_mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "dbc_config",
+            "type": "pubkey"
+          },
+          {
+            "name": "creator_fee_bps",
+            "type": "u16"
+          },
+          {
+            "name": "total_fee_bps",
+            "type": "u16"
+          },
+          {
+            "name": "creator_pct",
+            "type": "u8"
+          },
+          {
+            "name": "bond_net_rate",
+            "type": "u64"
+          },
+          {
+            "name": "enabled",
+            "type": "bool"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "migration_fee_pct",
+            "type": "u8"
+          },
+          {
+            "name": "creator_migration_fee_pct",
+            "type": "u8"
+          },
+          {
+            "name": "_reserved",
+            "type": {
+              "array": [
+                "u8",
+                62
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "DbcTierEnabled",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "dbc_tier",
+            "type": "pubkey"
+          },
+          {
+            "name": "index",
+            "type": "u8"
+          },
+          {
+            "name": "quote_mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "enabled",
+            "type": "bool"
+          }
+        ]
+      }
+    },
+    {
+      "name": "DbcTierRegistered",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "dbc_tier",
+            "type": "pubkey"
+          },
+          {
+            "name": "index",
+            "type": "u8"
+          },
+          {
+            "name": "quote_mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "dbc_config",
+            "type": "pubkey"
+          },
+          {
+            "name": "creator_fee_bps",
+            "type": "u16"
+          },
+          {
+            "name": "total_fee_bps",
+            "type": "u16"
+          },
+          {
+            "name": "creator_pct",
+            "type": "u8"
+          },
+          {
+            "name": "bond_net_rate",
+            "type": "u64"
+          },
+          {
+            "name": "registered_by",
+            "type": "pubkey"
+          },
+          {
+            "name": "migration_fee_pct",
+            "type": "u8"
+          },
+          {
+            "name": "creator_migration_fee_pct",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "DbcTierUpdated",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "dbc_tier",
+            "type": "pubkey"
+          },
+          {
+            "name": "index",
+            "type": "u8"
+          },
+          {
+            "name": "quote_mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "old_config",
+            "type": "pubkey"
+          },
+          {
+            "name": "new_config",
+            "type": "pubkey"
+          },
+          {
+            "name": "migration_fee_pct",
+            "type": "u8"
+          },
+          {
+            "name": "creator_migration_fee_pct",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
       "name": "DevBurned",
       "type": {
         "kind": "struct",
@@ -3878,11 +4957,15 @@
             "type": "u64"
           },
           {
+            "name": "venue",
+            "type": "u8"
+          },
+          {
             "name": "_reserved",
             "type": {
               "array": [
                 "u8",
-                167
+                166
               ]
             }
           }
@@ -4892,6 +5975,36 @@
       "code": 6074,
       "name": "BurnerRequired",
       "msg": "The buyback burn must be signed by the configured burner, with its BOND account"
+    },
+    {
+      "code": 6075,
+      "name": "BadDbcConfig",
+      "msg": "This DBC config does not match the tier: fee, fee claimer, curve, supply or migration settings"
+    },
+    {
+      "code": 6076,
+      "name": "DbcTierDisabled",
+      "msg": "This DBC tier is disabled"
+    },
+    {
+      "code": 6077,
+      "name": "NotOwnerOrKeeper",
+      "msg": "Only the owner or the keeper can do this"
+    },
+    {
+      "code": 6078,
+      "name": "WrongVenue",
+      "msg": "Wrong launch venue for this instruction"
+    },
+    {
+      "code": 6079,
+      "name": "BadDbcPool",
+      "msg": "This DBC pool is not a pool of the tier's config, or its accounts do not match"
+    },
+    {
+      "code": 6080,
+      "name": "BadDammPool",
+      "msg": "This DAMM v2 pool or position is not the token's migrated pool or Bond's position"
     }
   ]
 }
