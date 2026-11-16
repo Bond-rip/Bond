@@ -4,6 +4,7 @@ What shipped on bond.rip and on-chain, newest first. Dates in UTC.
 
 ## 2026-11-16
 
+- Fee shares: creators can split their creator fee between up to 10 wallets, add a buyback and burn line, or burn now from the creator dashboard.
 - Token page: candle chart, market cap by default.
 - Meteora DBC added as a second launch venue, with SOL and USDC pairs.
 
