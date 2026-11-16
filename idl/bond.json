@@ -2116,6 +2116,34 @@
       ]
     },
     {
+      "name": "lock_split",
+      "discriminator": [
+        75,
+        95,
+        192,
+        162,
+        156,
+        124,
+        147,
+        216
+      ],
+      "accounts": [
+        {
+          "name": "creator",
+          "s": 1
+        },
+        {
+          "name": "launch",
+          "w": 1
+        },
+        {
+          "name": "split",
+          "w": 1
+        }
+      ],
+      "args": []
+    },
+    {
       "name": "poke_price",
       "discriminator": [
         118,
@@ -2801,6 +2829,50 @@
       ]
     },
     {
+      "name": "set_split",
+      "discriminator": [
+        133,
+        67,
+        66,
+        245,
+        114,
+        175,
+        32,
+        51
+      ],
+      "accounts": [
+        {
+          "name": "creator",
+          "w": 1,
+          "s": 1
+        },
+        {
+          "name": "launch",
+          "w": 1
+        },
+        {
+          "name": "split",
+          "w": 1
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "lines",
+          "type": {
+            "vec": {
+              "defined": {
+                "name": "SplitLine"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
       "name": "set_tech_dev_enabled",
       "discriminator": [
         54,
@@ -3074,6 +3146,19 @@
       ]
     },
     {
+      "name": "Split",
+      "discriminator": [
+        166,
+        254,
+        141,
+        46,
+        23,
+        221,
+        129,
+        195
+      ]
+    },
+    {
       "name": "TierQuote",
       "discriminator": [
         204,
@@ -3268,6 +3353,19 @@
         217,
         103,
         87
+      ]
+    },
+    {
+      "name": "CreatorSharePaid",
+      "discriminator": [
+        128,
+        219,
+        34,
+        113,
+        217,
+        131,
+        164,
+        6
       ]
     },
     {
@@ -3580,6 +3678,32 @@
         170,
         41,
         164
+      ]
+    },
+    {
+      "name": "SplitLocked",
+      "discriminator": [
+        30,
+        169,
+        184,
+        249,
+        155,
+        246,
+        58,
+        65
+      ]
+    },
+    {
+      "name": "SplitUpdated",
+      "discriminator": [
+        110,
+        85,
+        143,
+        135,
+        98,
+        156,
+        185,
+        91
       ]
     },
     {
@@ -4176,6 +4300,50 @@
           {
             "name": "gap_cap",
             "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CreatorSharePaid",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "launch",
+            "type": "pubkey"
+          },
+          {
+            "name": "index",
+            "type": "u8"
+          },
+          {
+            "name": "kind",
+            "type": "u8"
+          },
+          {
+            "name": "recipient",
+            "type": "pubkey"
+          },
+          {
+            "name": "bps",
+            "type": "u16"
+          },
+          {
+            "name": "amount",
+            "type": "u64"
+          },
+          {
+            "name": "tokens_burned",
+            "type": "u64"
+          },
+          {
+            "name": "to_payout",
+            "type": "u64"
+          },
+          {
+            "name": "after_graduation",
+            "type": "bool"
           }
         ]
       }
@@ -4961,11 +5129,19 @@
             "type": "u8"
           },
           {
+            "name": "split_on",
+            "type": "bool"
+          },
+          {
+            "name": "split_locked",
+            "type": "bool"
+          },
+          {
             "name": "_reserved",
             "type": {
               "array": [
                 "u8",
-                166
+                164
               ]
             }
           }
@@ -5304,6 +5480,118 @@
           {
             "name": "at",
             "type": "i64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Split",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "launch",
+            "type": "pubkey"
+          },
+          {
+            "name": "count",
+            "type": "u8"
+          },
+          {
+            "name": "locked",
+            "type": "bool"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "updated_at",
+            "type": "i64"
+          },
+          {
+            "name": "lines",
+            "type": {
+              "array": [
+                {
+                  "defined": {
+                    "name": "SplitLine"
+                  }
+                },
+                10
+              ]
+            }
+          },
+          {
+            "name": "_reserved",
+            "type": {
+              "array": [
+                "u8",
+                64
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "SplitLine",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "recipient",
+            "type": "pubkey"
+          },
+          {
+            "name": "bps",
+            "type": "u16"
+          },
+          {
+            "name": "kind",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SplitLocked",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "launch",
+            "type": "pubkey"
+          },
+          {
+            "name": "by",
+            "type": "pubkey"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SplitUpdated",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "launch",
+            "type": "pubkey"
+          },
+          {
+            "name": "by",
+            "type": "pubkey"
+          },
+          {
+            "name": "lines",
+            "type": {
+              "vec": {
+                "defined": {
+                  "name": "SplitLine"
+                }
+              }
+            }
           }
         ]
       }
@@ -6005,6 +6293,31 @@
       "code": 6080,
       "name": "BadDammPool",
       "msg": "This DAMM v2 pool or position is not the token's migrated pool or Bond's position"
+    },
+    {
+      "code": 6081,
+      "name": "SplitLocked",
+      "msg": "The fee split is locked"
+    },
+    {
+      "code": 6082,
+      "name": "BadSplit",
+      "msg": "A fee split needs 1 to 10 lines summing to 100 %, distinct wallets, at most one burn line"
+    },
+    {
+      "code": 6083,
+      "name": "SplitRequired",
+      "msg": "This launch's creator share is split: pass the split account and its line accounts"
+    },
+    {
+      "code": 6084,
+      "name": "SplitAccountMismatch",
+      "msg": "A split line account does not match the split (order, wallet, mint or token program)"
+    },
+    {
+      "code": 6085,
+      "name": "SplitAccountMissing",
+      "msg": "A split recipient's token account does not exist yet: create it first"
     }
   ]
 }
