@@ -1,0 +1,11 @@
+{
+  "site": "https://bond.rip",
+  "note": "Production deployments of bond.rip (createdAt and readyAt, UTC). The hosting provider keeps this list from 2026-11-16; earlier deployments are not listed. The site does not expose a build id.",
+  "deployments": [
+    {
+      "n": 1,
+      "createdAt": "2026-11-16T12:46:36Z",
+      "readyAt": "2026-11-16T12:47:35Z"
+    }
+  ]
+}
