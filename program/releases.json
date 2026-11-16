@@ -57,6 +57,17 @@
       "hashSource": "sha256 of the deployed build, recorded at the upgrade",
       "programDataBytes": 1000000,
       "description": "Unclaimed BOND of expired airdrop rounds goes to the treasury."
+    },
+    {
+      "date": "2026-11-16T08:47:24Z",
+      "slot": 470069805,
+      "type": "upgrade",
+      "signature": "2s1pYg9aDkMzRaRDmNuTmG1zVuYMFwqAZAokBwEVZUcABQa8G69qQpN5faQUvAkq4hBvGU35iajVapj4eYiYeW2e",
+      "buffer": "EiQLUSgpqRLZJPqf34rdroTKjhjGQeAtfT94ZFY3Djpv",
+      "executableHash": "dab0b379c77cc3876f5775214f2ad3411fdf02e4f0632f6ab342be991bdf3f16",
+      "hashSource": "executable hash read from the chain after the upgrade",
+      "programDataBytes": 1000000,
+      "description": "Meteora Dynamic Bonding Curve launches (SOL and USDC pairs)."
     }
   ]
 }
