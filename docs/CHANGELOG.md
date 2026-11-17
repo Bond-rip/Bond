@@ -2,6 +2,10 @@
 
 What shipped on bond.rip and on-chain, newest first. Dates in UTC.
 
+## 2026-11-17
+
+- Builder mode (Raydium): the dev buy goes into an on-chain vault and is sold in small tranches at random moments over the vesting period the creator picks.
+
 ## 2026-11-16
 
 - New landing page. The app moves to bond.rip/app.
