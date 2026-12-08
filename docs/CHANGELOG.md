@@ -2,6 +2,10 @@
 
 What shipped on bond.rip and on-chain, newest first. Dates in UTC.
 
+## 2026-12-08
+
+- Creator dashboard: DexScreener token info kit and a one-click fill bookmark.
+
 ## 2026-11-19
 
 - Dev locked tag on Builder mode launches, and live Builder mode counters on the landing page.
