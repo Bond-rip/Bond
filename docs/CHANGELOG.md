@@ -2,6 +2,10 @@
 
 What shipped on bond.rip and on-chain, newest first. Dates in UTC.
 
+## 2026-12-09
+
+- Deep supply launch mode: the curve opens near $20K of market cap and graduates near $150K.
+
 ## 2026-12-08
 
 - Creator dashboard: DexScreener token info kit and a one-click fill bookmark.
