@@ -137,6 +137,113 @@
         "totalFeeBps": 300,
         "config": "F3KxKKcUuuNFuktHkSztmFdxiwp8v3gpcPzTY47679kG"
       }
+    ],
+    "deep": [
+      {
+        "kind": "deep",
+        "pair": "SOL",
+        "quoteMint": "So11111111111111111111111111111111111111112",
+        "tier": 0,
+        "dbcTierIndex": 16,
+        "totalFeeBps": 100,
+        "config": "rYLB1cu32aWBtKEamHHzZWXwBQx3vAvrbpqNf8mYg48"
+      },
+      {
+        "kind": "deep",
+        "pair": "SOL",
+        "quoteMint": "So11111111111111111111111111111111111111112",
+        "tier": 1,
+        "dbcTierIndex": 17,
+        "totalFeeBps": 150,
+        "config": "EpmeqxMPtfQ8LVFH6rxo8NZTHNmyRocW63Fd22LGAimR"
+      },
+      {
+        "kind": "deep",
+        "pair": "SOL",
+        "quoteMint": "So11111111111111111111111111111111111111112",
+        "tier": 2,
+        "dbcTierIndex": 18,
+        "totalFeeBps": 200,
+        "config": "BvxSK5Ckvp3YLJUL6fEtVnrtBEAdKW332W4P1CvfMJaV"
+      },
+      {
+        "kind": "deep",
+        "pair": "SOL",
+        "quoteMint": "So11111111111111111111111111111111111111112",
+        "tier": 3,
+        "dbcTierIndex": 19,
+        "totalFeeBps": 250,
+        "config": "F8bAgqzDrerGqbL9BRDQQSJraGTqXGjPmLstkpMnkqbF"
+      },
+      {
+        "kind": "deep",
+        "pair": "SOL",
+        "quoteMint": "So11111111111111111111111111111111111111112",
+        "tier": 4,
+        "dbcTierIndex": 20,
+        "totalFeeBps": 300,
+        "config": "GgasRgLhdTetxG15YLJXb7pCUDAUZuYd22EZdN5evYai"
+      },
+      {
+        "kind": "deep",
+        "pair": "USDC",
+        "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "tier": 0,
+        "dbcTierIndex": 16,
+        "totalFeeBps": 100,
+        "config": "4hb9yaxyGfhM4FR7YrrMjovxsyeTJ4sS4FrVoFsVoqXs"
+      },
+      {
+        "kind": "deep",
+        "pair": "USDC",
+        "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "tier": 1,
+        "dbcTierIndex": 17,
+        "totalFeeBps": 150,
+        "config": "C9kV5Afx7Gr9pD1SGjNJ8d9yEkKSdE5PhRV4FVT19q8Z"
+      },
+      {
+        "kind": "deep",
+        "pair": "USDC",
+        "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "tier": 2,
+        "dbcTierIndex": 18,
+        "totalFeeBps": 200,
+        "config": "87gDyConCuc7nYR1hdVqjJkh3N8cFyxTZ7BSMpsfXQ2d"
+      },
+      {
+        "kind": "deep",
+        "pair": "USDC",
+        "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "tier": 3,
+        "dbcTierIndex": 19,
+        "totalFeeBps": 250,
+        "config": "AbHDCUoReyPjVTJbFPYWD8euTwNNUVnFhUv3hvC8o4K3"
+      },
+      {
+        "kind": "deep",
+        "pair": "USDC",
+        "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "tier": 4,
+        "dbcTierIndex": 20,
+        "totalFeeBps": 300,
+        "config": "CAXhsrH6abbdaCcJSAYn2GuJauf63nuwvUdFsLtTSg2D"
+      }
     ]
+  },
+  "deepSupply": {
+    "SOL": {
+      "raise": 662,
+      "open": 330.039953872,
+      "graduation": 2474.766355140187
+    },
+    "USDC": {
+      "raise": 40116,
+      "open": 19999.822944,
+      "graduation": 149966.3551401869
+    },
+    "openUsd": "$20K",
+    "graduationUsd": "$150K",
+    "supplySoldPct": 73.25
   }
 }
