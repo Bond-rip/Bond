@@ -84,6 +84,22 @@
         "slot": 470175639,
         "date": "2026-11-16T15:06:05Z"
       }
+    },
+    {
+      "date": "2026-12-09T20:27:57Z",
+      "slot": 479530944,
+      "type": "upgrade",
+      "signature": "3mwoFHcfAasduvngNWQKnQsumF8RnizKnLHtCqycHruPkK4J4DK5efdEWreZdf9jrLfJgFXbpD7zL8Q2gKwP89WP",
+      "buffer": "6cbBs1HWEkPxRvfU4bgKcBcaFjv4b7mAjCu4Erdv9ct5",
+      "executableHash": "f43055baf74a7303c61bbe4bdc1adb7c62cfbaf038943fc43657367d23ba1302",
+      "hashSource": "executable hash read from the chain after the upgrade",
+      "programDataBytes": 1056232,
+      "description": "Deep supply launch curve, and the optional anti-sniper fee on Meteora launches.",
+      "extend": {
+        "signature": "Pu2dBMhgJDymLjUgg3qpcFJsrKiz7tN8c3LHzymJ7P9YXeXfACBfC8TZ8XLwaNLCDJ8BzorHW8GSFe9xCU8TMab",
+        "slot": 479529478,
+        "date": "2026-12-09T20:22:43Z"
+      }
     }
   ]
 }
