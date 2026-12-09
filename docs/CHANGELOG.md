@@ -4,6 +4,7 @@ What shipped on bond.rip and on-chain, newest first. Dates in UTC.
 
 ## 2026-12-09
 
+- Optional anti-sniper fee on Meteora launches: it starts at 50 % and falls to the tier fee within 30 seconds.
 - Deep supply launch mode: the curve opens near $20K of market cap and graduates near $150K.
 
 ## 2026-12-08
