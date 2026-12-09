@@ -321,6 +321,98 @@
         "totalFeeBps": 300,
         "config": "AqXFgzArPNzQzPBbJ3JPzvszNgZYviWhfUBLVCmWDfS4"
       }
+    ],
+    "deepSched": [
+      {
+        "kind": "deepSched",
+        "pair": "SOL",
+        "quoteMint": "So11111111111111111111111111111111111111112",
+        "tier": 0,
+        "dbcTierIndex": 16,
+        "totalFeeBps": 100,
+        "config": "HmgFWXCS8ejFkijerNsZLRADeqLPBURSkHzX8LhWSeDS"
+      },
+      {
+        "kind": "deepSched",
+        "pair": "SOL",
+        "quoteMint": "So11111111111111111111111111111111111111112",
+        "tier": 1,
+        "dbcTierIndex": 17,
+        "totalFeeBps": 150,
+        "config": "5okGfG1Mk5YLj66U8o99gdVgdKcUr1AuCigSqiBHn37j"
+      },
+      {
+        "kind": "deepSched",
+        "pair": "SOL",
+        "quoteMint": "So11111111111111111111111111111111111111112",
+        "tier": 2,
+        "dbcTierIndex": 18,
+        "totalFeeBps": 200,
+        "config": "2GN11jxhuW13aQDcifXv2XqqhiM3pgXiwHZLTeFwCw8Q"
+      },
+      {
+        "kind": "deepSched",
+        "pair": "SOL",
+        "quoteMint": "So11111111111111111111111111111111111111112",
+        "tier": 3,
+        "dbcTierIndex": 19,
+        "totalFeeBps": 250,
+        "config": "GcioeSSsjWhWXpZDjEf7qmW7Z9KHtu6k3dEyddrctuse"
+      },
+      {
+        "kind": "deepSched",
+        "pair": "SOL",
+        "quoteMint": "So11111111111111111111111111111111111111112",
+        "tier": 4,
+        "dbcTierIndex": 20,
+        "totalFeeBps": 300,
+        "config": "CSE1wGrq2CNurSXAMxBbW54NrodVDaGXKqp4KQYKzhHp"
+      },
+      {
+        "kind": "deepSched",
+        "pair": "USDC",
+        "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "tier": 0,
+        "dbcTierIndex": 16,
+        "totalFeeBps": 100,
+        "config": "JxZ8yg9vwcYGS3LX6gYaFxJRReUxRX1AnoVZSNrvLVW"
+      },
+      {
+        "kind": "deepSched",
+        "pair": "USDC",
+        "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "tier": 1,
+        "dbcTierIndex": 17,
+        "totalFeeBps": 150,
+        "config": "2La96NB7JREAEkvAqugBj5W3SaGFJgWtA9k8k1d5zC6U"
+      },
+      {
+        "kind": "deepSched",
+        "pair": "USDC",
+        "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "tier": 2,
+        "dbcTierIndex": 18,
+        "totalFeeBps": 200,
+        "config": "6N2NRTEgHXHxrx5JLz2roNDsz6jaGyGKfmEMKBeoqPGy"
+      },
+      {
+        "kind": "deepSched",
+        "pair": "USDC",
+        "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "tier": 3,
+        "dbcTierIndex": 19,
+        "totalFeeBps": 250,
+        "config": "Ce9bMyyY7M2X3jKVs1epdYzRi7TMRXj3EJs73UryAjkh"
+      },
+      {
+        "kind": "deepSched",
+        "pair": "USDC",
+        "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "tier": 4,
+        "dbcTierIndex": 20,
+        "totalFeeBps": 300,
+        "config": "3ra8HNVdcsZr7q8H26CvSrZ6Vx2SUXK12uXBeExM3Tgj"
+      }
     ]
   },
   "deepSupply": {
