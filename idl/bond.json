@@ -2692,6 +2692,39 @@
       "args": []
     },
     {
+      "name": "set_dbc_sched_config",
+      "discriminator": [
+        35,
+        31,
+        224,
+        162,
+        173,
+        93,
+        68,
+        73
+      ],
+      "accounts": [
+        {
+          "name": "owner",
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "quote_config"
+        },
+        {
+          "name": "dbc_config"
+        },
+        {
+          "name": "dbc_tier",
+          "w": 1
+        }
+      ],
+      "args": []
+    },
+    {
       "name": "set_dbc_tier_enabled",
       "discriminator": [
         70,
@@ -2720,6 +2753,41 @@
         {
           "name": "enabled",
           "type": "bool"
+        }
+      ]
+    },
+    {
+      "name": "set_deep_raise",
+      "discriminator": [
+        247,
+        90,
+        214,
+        83,
+        43,
+        86,
+        226,
+        203
+      ],
+      "accounts": [
+        {
+          "name": "owner",
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "quote_config",
+          "w": 1
+        },
+        {
+          "name": "global_config"
+        }
+      ],
+      "args": [
+        {
+          "name": "raise",
+          "type": "u64"
         }
       ]
     },
@@ -3460,6 +3528,19 @@
       ]
     },
     {
+      "name": "DbcTierSchedSet",
+      "discriminator": [
+        99,
+        206,
+        87,
+        25,
+        182,
+        164,
+        167,
+        72
+      ]
+    },
+    {
       "name": "DbcTierUpdated",
       "discriminator": [
         239,
@@ -3470,6 +3551,32 @@
         238,
         86,
         166
+      ]
+    },
+    {
+      "name": "DeepRaiseSet",
+      "discriminator": [
+        5,
+        246,
+        80,
+        181,
+        54,
+        41,
+        33,
+        45
+      ]
+    },
+    {
+      "name": "DeepSupplyLaunched",
+      "discriminator": [
+        214,
+        29,
+        41,
+        94,
+        177,
+        194,
+        195,
+        82
       ]
     },
     {
@@ -4586,13 +4693,21 @@
             "type": "u8"
           },
           {
+            "name": "sched_config",
+            "type": "pubkey"
+          },
+          {
             "name": "_reserved",
             "type": {
               "array": [
                 "u8",
-                62
+                29
               ]
             }
+          },
+          {
+            "name": "curve",
+            "type": "u8"
           }
         ]
       }
@@ -4674,6 +4789,34 @@
       }
     },
     {
+      "name": "DbcTierSchedSet",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "dbc_tier",
+            "type": "pubkey"
+          },
+          {
+            "name": "index",
+            "type": "u8"
+          },
+          {
+            "name": "quote_mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "old_config",
+            "type": "pubkey"
+          },
+          {
+            "name": "new_config",
+            "type": "pubkey"
+          }
+        ]
+      }
+    },
+    {
       "name": "DbcTierUpdated",
       "type": {
         "kind": "struct",
@@ -4705,6 +4848,58 @@
           {
             "name": "creator_migration_fee_pct",
             "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "DeepRaiseSet",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "quote_mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "old_raise",
+            "type": "u64"
+          },
+          {
+            "name": "new_raise",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "DeepSupplyLaunched",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "launch",
+            "type": "pubkey"
+          },
+          {
+            "name": "mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "quote_mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "venue",
+            "type": "u8"
+          },
+          {
+            "name": "total_base_sell",
+            "type": "u64"
+          },
+          {
+            "name": "raise",
+            "type": "u64"
           }
         ]
       }
@@ -5137,11 +5332,15 @@
             "type": "bool"
           },
           {
+            "name": "curve",
+            "type": "u8"
+          },
+          {
             "name": "_reserved",
             "type": {
               "array": [
                 "u8",
-                164
+                163
               ]
             }
           }
@@ -5409,11 +5608,15 @@
             "type": "i64"
           },
           {
+            "name": "deep_raise",
+            "type": "u64"
+          },
+          {
             "name": "_reserved",
             "type": {
               "array": [
                 "u8",
-                216
+                208
               ]
             }
           }
@@ -6318,6 +6521,16 @@
       "code": 6085,
       "name": "SplitAccountMissing",
       "msg": "A split recipient's token account does not exist yet: create it first"
+    },
+    {
+      "code": 6086,
+      "name": "DeepSupplyDisabled",
+      "msg": "Deep supply is not enabled for this quote (no deep raise set)"
+    },
+    {
+      "code": 6087,
+      "name": "BadDeepRaise",
+      "msg": "The deep raise is out of bounds: 0, or between the normal raise / 4 and × 32 and at least the LaunchLab minimum"
     }
   ]
 }
