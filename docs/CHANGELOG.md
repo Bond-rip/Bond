@@ -2,6 +2,10 @@
 
 What shipped on bond.rip and on-chain, newest first. Dates in UTC.
 
+## 2026-12-10
+
+- Home page reorganised around projects: trade projects, not just tickers.
+
 ## 2026-12-09
 
 - Every launch config published for terminals and indexers, also as JSON at bond.rip/api/integrators/configs.
