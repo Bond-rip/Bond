@@ -2,6 +2,10 @@
 
 What shipped on bond.rip and on-chain, newest first. Dates in UTC.
 
+## 2026-12-11
+
+- A creator claim after graduation also collects the curve fees still owed.
+
 ## 2026-12-10
 
 - Home page reorganised around projects: trade projects, not just tickers.
