@@ -4,6 +4,7 @@ What shipped on bond.rip and on-chain, newest first. Dates in UTC.
 
 ## 2026-12-12
 
+- Project pages can be updated from a script (REST API) or an AI assistant (MCP server) with a personal token.
 - Support for Raydium LaunchLab's new fee vault addresses.
 
 ## 2026-12-11
