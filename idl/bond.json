@@ -314,6 +314,36 @@
       "args": []
     },
     {
+      "name": "apply_recredit",
+      "discriminator": [
+        24,
+        64,
+        233,
+        231,
+        89,
+        98,
+        244,
+        151
+      ],
+      "accounts": [
+        {
+          "name": "launch",
+          "w": 1
+        },
+        {
+          "name": "tier_quote",
+          "w": 1
+        },
+        {
+          "name": "platform_fee_vault"
+        },
+        {
+          "name": "legacy_fee_vault"
+        }
+      ],
+      "args": []
+    },
+    {
       "name": "apply_sweep",
       "discriminator": [
         8,
@@ -731,6 +761,37 @@
         },
         {
           "name": "config",
+          "w": 1
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "cancel_recredit",
+      "discriminator": [
+        103,
+        129,
+        217,
+        130,
+        27,
+        37,
+        214,
+        82
+      ],
+      "accounts": [
+        {
+          "name": "owner",
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "launch",
+          "w": 1
+        },
+        {
+          "name": "tier_quote",
           "w": 1
         }
       ],
@@ -2243,6 +2304,48 @@
         {
           "name": "keeper",
           "type": "pubkey"
+        }
+      ]
+    },
+    {
+      "name": "propose_recredit",
+      "discriminator": [
+        147,
+        86,
+        53,
+        11,
+        61,
+        141,
+        186,
+        161
+      ],
+      "accounts": [
+        {
+          "name": "keeper",
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "launch",
+          "w": 1
+        },
+        {
+          "name": "tier_quote",
+          "w": 1
+        },
+        {
+          "name": "platform_fee_vault"
+        },
+        {
+          "name": "legacy_fee_vault"
+        }
+      ],
+      "args": [
+        {
+          "name": "amount",
+          "type": "u64"
         }
       ]
     },
@@ -3785,6 +3888,45 @@
         170,
         41,
         164
+      ]
+    },
+    {
+      "name": "RecreditApplied",
+      "discriminator": [
+        123,
+        71,
+        148,
+        79,
+        121,
+        153,
+        198,
+        79
+      ]
+    },
+    {
+      "name": "RecreditCancelled",
+      "discriminator": [
+        76,
+        115,
+        36,
+        186,
+        102,
+        74,
+        75,
+        157
+      ]
+    },
+    {
+      "name": "RecreditProposed",
+      "discriminator": [
+        95,
+        152,
+        206,
+        39,
+        151,
+        217,
+        52,
+        62
       ]
     },
     {
@@ -5336,11 +5478,23 @@
             "type": "u8"
           },
           {
+            "name": "recredit_amount",
+            "type": "u64"
+          },
+          {
+            "name": "recredit_eta",
+            "type": "i64"
+          },
+          {
+            "name": "curve_fees_recredited",
+            "type": "u64"
+          },
+          {
             "name": "_reserved",
             "type": {
               "array": [
                 "u8",
-                163
+                139
               ]
             }
           }
@@ -5672,6 +5826,74 @@
       }
     },
     {
+      "name": "RecreditApplied",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "launch",
+            "type": "pubkey"
+          },
+          {
+            "name": "proposed",
+            "type": "u64"
+          },
+          {
+            "name": "amount",
+            "type": "u64"
+          },
+          {
+            "name": "total_credited",
+            "type": "u64"
+          },
+          {
+            "name": "clipped_left",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "RecreditCancelled",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "launch",
+            "type": "pubkey"
+          },
+          {
+            "name": "amount",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "RecreditProposed",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "launch",
+            "type": "pubkey"
+          },
+          {
+            "name": "amount",
+            "type": "u64"
+          },
+          {
+            "name": "clipped",
+            "type": "u64"
+          },
+          {
+            "name": "eta",
+            "type": "i64"
+          }
+        ]
+      }
+    },
+    {
       "name": "Snapshot",
       "type": {
         "kind": "struct",
@@ -5953,11 +6175,15 @@
             "type": "u64"
           },
           {
+            "name": "recredited",
+            "type": "u64"
+          },
+          {
             "name": "_reserved",
             "type": {
               "array": [
                 "u8",
-                16
+                8
               ]
             }
           }
@@ -6531,6 +6757,31 @@
       "code": 6087,
       "name": "BadDeepRaise",
       "msg": "The deep raise is out of bounds: 0, or between the normal raise / 4 and × 32 and at least the LaunchLab minimum"
+    },
+    {
+      "code": 6088,
+      "name": "LegacyVaultMissing",
+      "msg": "Pass the tier's legacy LaunchLab platform fee vault [platform_config, quote_mint] as the first remaining account"
+    },
+    {
+      "code": 6089,
+      "name": "RecreditPending",
+      "msg": "A re-credit of clipped fees is already pending for this launch"
+    },
+    {
+      "code": 6090,
+      "name": "NoRecredit",
+      "msg": "No re-credit is pending for this launch"
+    },
+    {
+      "code": 6091,
+      "name": "RecreditTooLarge",
+      "msg": "Re-credit above the launch's clipped fees or the tier vault's unattributed balance"
+    },
+    {
+      "code": 6092,
+      "name": "RecreditTimelocked",
+      "msg": "The re-credit's public delay has not passed yet"
     }
   ]
 }
