@@ -2,6 +2,10 @@
 
 What shipped on bond.rip and on-chain, newest first. Dates in UTC.
 
+## 2026-12-12
+
+- Support for Raydium LaunchLab's new fee vault addresses.
+
 ## 2026-12-11
 
 - A creator claim after graduation also collects the curve fees still owed.
