@@ -116,6 +116,22 @@
         "slot": 480565432,
         "date": "2026-12-12T10:05:49Z"
       }
+    },
+    {
+      "date": "2026-12-13T20:09:04Z",
+      "slot": 481136467,
+      "type": "upgrade",
+      "signature": "4sPYjiuPXzabLo6taqG19XGEknLbcjRPz5HxRMfQoNzh4B4z51RWEvNTwKopZ2xW4kMXnxf5v68XwPZfWYvedHo7",
+      "buffer": "8QUy3zjbpcVNLixUatz8cE9mnL2DETiQRmw6tB6M63pY",
+      "executableHash": "a501edefc053d0800c57a3d3ca22f102b52e1476ac0ebb90e63aa81d49bbac57",
+      "hashSource": "executable hash read from the chain after the upgrade",
+      "programDataBytes": 1353752,
+      "description": "Holder rewards: a creator can send a share of the creator fee to the token's holders.",
+      "extend": {
+        "signature": "49J7VryewHE6JAukY26hckfFf9Z6JNELM9aMQQ5m7XZDLGKEBySPmfFs9LPb4LHpmwreGBL8cSDK6mM18cP9JpQC",
+        "slot": 481134658,
+        "date": "2026-12-13T20:02:35Z"
+      }
     }
   ]
 }

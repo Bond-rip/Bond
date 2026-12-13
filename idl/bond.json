@@ -294,6 +294,30 @@
       "args": []
     },
     {
+      "name": "apply_holder_keeper",
+      "discriminator": [
+        250,
+        179,
+        91,
+        35,
+        218,
+        67,
+        210,
+        59
+      ],
+      "accounts": [
+        {
+          "name": "signer",
+          "s": 1
+        },
+        {
+          "name": "config",
+          "w": 1
+        }
+      ],
+      "args": []
+    },
+    {
       "name": "apply_keeper",
       "discriminator": [
         207,
@@ -743,6 +767,40 @@
       "args": []
     },
     {
+      "name": "cancel_holder_round",
+      "discriminator": [
+        67,
+        243,
+        141,
+        145,
+        231,
+        47,
+        225,
+        0
+      ],
+      "accounts": [
+        {
+          "name": "signer",
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "launch"
+        },
+        {
+          "name": "holders",
+          "w": 1
+        },
+        {
+          "name": "round",
+          "w": 1
+        }
+      ],
+      "args": []
+    },
+    {
       "name": "cancel_keeper",
       "discriminator": [
         247,
@@ -1058,6 +1116,98 @@
       "args": []
     },
     {
+      "name": "claim_damm_creator_fees",
+      "discriminator": [
+        124,
+        154,
+        253,
+        52,
+        157,
+        91,
+        131,
+        140
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "w": 1,
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "launch"
+        },
+        {
+          "name": "holders",
+          "w": 1
+        },
+        {
+          "name": "holders_quote",
+          "w": 1
+        },
+        {
+          "name": "payout"
+        },
+        {
+          "name": "payout_quote",
+          "w": 1
+        },
+        {
+          "name": "quote_mint"
+        },
+        {
+          "name": "base_mint"
+        },
+        {
+          "name": "quote_token_program"
+        },
+        {
+          "name": "token_base_program",
+          "address": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        },
+        {
+          "name": "associated_token_program",
+          "address": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL"
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        },
+        {
+          "name": "damm_pool_authority",
+          "address": "HLnpSz9h2S4hiLQ43rnSD9XkcUThA7B8hQMKmDaiTLcC"
+        },
+        {
+          "name": "damm_pool"
+        },
+        {
+          "name": "position",
+          "w": 1
+        },
+        {
+          "name": "position_nft_account"
+        },
+        {
+          "name": "token_a_vault",
+          "w": 1
+        },
+        {
+          "name": "token_b_vault",
+          "w": 1
+        },
+        {
+          "name": "damm_event_authority"
+        },
+        {
+          "name": "damm_program",
+          "address": "cpamdpZCGKUy5JxQXB4dcpGPiikHawvSWAd6mEn1sGG"
+        }
+      ],
+      "args": []
+    },
+    {
       "name": "claim_damm_fees",
       "discriminator": [
         221,
@@ -1163,6 +1313,92 @@
         {
           "name": "damm_program",
           "address": "cpamdpZCGKUy5JxQXB4dcpGPiikHawvSWAd6mEn1sGG"
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "claim_dbc_creator_fees",
+      "discriminator": [
+        220,
+        187,
+        38,
+        250,
+        133,
+        9,
+        151,
+        160
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "w": 1,
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "launch"
+        },
+        {
+          "name": "holders",
+          "w": 1
+        },
+        {
+          "name": "holders_quote",
+          "w": 1
+        },
+        {
+          "name": "payout"
+        },
+        {
+          "name": "payout_quote",
+          "w": 1
+        },
+        {
+          "name": "quote_mint"
+        },
+        {
+          "name": "base_mint"
+        },
+        {
+          "name": "quote_token_program"
+        },
+        {
+          "name": "token_base_program",
+          "address": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        },
+        {
+          "name": "associated_token_program",
+          "address": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL"
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        },
+        {
+          "name": "pool_authority",
+          "address": "FhVo3mqL8PW5pH5U2CN4XE33DokiyZnUwuGpH2hmHLuM"
+        },
+        {
+          "name": "pool",
+          "w": 1
+        },
+        {
+          "name": "base_vault",
+          "w": 1
+        },
+        {
+          "name": "quote_vault",
+          "w": 1
+        },
+        {
+          "name": "dbc_event_authority"
+        },
+        {
+          "name": "dbc_program",
+          "address": "dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN"
         }
       ],
       "args": []
@@ -1659,6 +1895,38 @@
       "args": []
     },
     {
+      "name": "close_holder_round",
+      "discriminator": [
+        6,
+        146,
+        166,
+        213,
+        177,
+        221,
+        204,
+        247
+      ],
+      "accounts": [
+        {
+          "name": "signer",
+          "s": 1
+        },
+        {
+          "name": "rent_to",
+          "w": 1
+        },
+        {
+          "name": "holders",
+          "w": 1
+        },
+        {
+          "name": "round",
+          "w": 1
+        }
+      ],
+      "args": []
+    },
+    {
       "name": "commit",
       "discriminator": [
         223,
@@ -1692,6 +1960,74 @@
               32
             ]
           }
+        }
+      ]
+    },
+    {
+      "name": "commit_holder_round",
+      "discriminator": [
+        42,
+        113,
+        100,
+        92,
+        104,
+        65,
+        214,
+        242
+      ],
+      "accounts": [
+        {
+          "name": "keeper",
+          "w": 1,
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "holders",
+          "w": 1
+        },
+        {
+          "name": "round",
+          "w": 1
+        },
+        {
+          "name": "mint"
+        },
+        {
+          "name": "holders_token",
+          "w": 1
+        },
+        {
+          "name": "unwrap",
+          "w": 1
+        },
+        {
+          "name": "token_program"
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "root",
+          "type": {
+            "array": [
+              "u8",
+              32
+            ]
+          }
+        },
+        {
+          "name": "total",
+          "type": "u64"
+        },
+        {
+          "name": "recipients",
+          "type": "u32"
         }
       ]
     },
@@ -1845,6 +2181,212 @@
           "type": "u8"
         }
       ]
+    },
+    {
+      "name": "holder_heartbeat",
+      "discriminator": [
+        30,
+        3,
+        104,
+        170,
+        99,
+        147,
+        104,
+        113
+      ],
+      "accounts": [
+        {
+          "name": "keeper",
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "holders",
+          "w": 1
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "holder_swap_cpmm",
+      "discriminator": [
+        93,
+        253,
+        135,
+        68,
+        239,
+        248,
+        114,
+        211
+      ],
+      "accounts": [
+        {
+          "name": "keeper",
+          "w": 1,
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "launch"
+        },
+        {
+          "name": "holders",
+          "w": 1
+        },
+        {
+          "name": "holders_quote",
+          "w": 1
+        },
+        {
+          "name": "holders_base",
+          "w": 1
+        },
+        {
+          "name": "quote_mint"
+        },
+        {
+          "name": "base_mint",
+          "w": 1
+        },
+        {
+          "name": "quote_token_program"
+        },
+        {
+          "name": "token_program",
+          "address": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        },
+        {
+          "name": "ll_pool"
+        },
+        {
+          "name": "cp_pool",
+          "w": 1
+        },
+        {
+          "name": "cp_authority"
+        },
+        {
+          "name": "amm_config"
+        },
+        {
+          "name": "token_0_vault",
+          "w": 1
+        },
+        {
+          "name": "token_1_vault",
+          "w": 1
+        },
+        {
+          "name": "observation",
+          "w": 1
+        },
+        {
+          "name": "cpmm_program",
+          "address": "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C"
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "holder_swap_curve",
+      "discriminator": [
+        101,
+        89,
+        173,
+        37,
+        27,
+        182,
+        35,
+        132
+      ],
+      "accounts": [
+        {
+          "name": "keeper",
+          "w": 1,
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "launch"
+        },
+        {
+          "name": "holders",
+          "w": 1
+        },
+        {
+          "name": "holders_quote",
+          "w": 1
+        },
+        {
+          "name": "holders_base",
+          "w": 1
+        },
+        {
+          "name": "quote_mint"
+        },
+        {
+          "name": "base_mint",
+          "w": 1
+        },
+        {
+          "name": "quote_token_program"
+        },
+        {
+          "name": "token_program",
+          "address": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        },
+        {
+          "name": "ll_pool",
+          "w": 1
+        },
+        {
+          "name": "ll_authority"
+        },
+        {
+          "name": "global_config"
+        },
+        {
+          "name": "platform_config"
+        },
+        {
+          "name": "base_vault",
+          "w": 1
+        },
+        {
+          "name": "quote_vault",
+          "w": 1
+        },
+        {
+          "name": "event_authority"
+        },
+        {
+          "name": "platform_fee_vault",
+          "w": 1
+        },
+        {
+          "name": "creator_fee_vault",
+          "w": 1
+        },
+        {
+          "name": "launchlab_program",
+          "address": "LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj"
+        }
+      ],
+      "args": []
     },
     {
       "name": "init_config",
@@ -2177,6 +2719,154 @@
       ]
     },
     {
+      "name": "launch_dbc_holders",
+      "discriminator": [
+        21,
+        153,
+        205,
+        107,
+        246,
+        27,
+        177,
+        80
+      ],
+      "accounts": [
+        {
+          "name": "creator",
+          "w": 1,
+          "s": 1
+        },
+        {
+          "name": "mint",
+          "w": 1,
+          "s": 1
+        },
+        {
+          "name": "config",
+          "w": 1
+        },
+        {
+          "name": "quote_config"
+        },
+        {
+          "name": "dbc_tier"
+        },
+        {
+          "name": "launch",
+          "w": 1
+        },
+        {
+          "name": "holders",
+          "w": 1
+        },
+        {
+          "name": "dbc_config"
+        },
+        {
+          "name": "pool_authority",
+          "address": "FhVo3mqL8PW5pH5U2CN4XE33DokiyZnUwuGpH2hmHLuM"
+        },
+        {
+          "name": "quote_mint"
+        },
+        {
+          "name": "holders_quote",
+          "w": 1
+        },
+        {
+          "name": "pool",
+          "w": 1
+        },
+        {
+          "name": "base_vault",
+          "w": 1
+        },
+        {
+          "name": "quote_vault",
+          "w": 1
+        },
+        {
+          "name": "mint_metadata",
+          "w": 1
+        },
+        {
+          "name": "metadata_program",
+          "address": "metaqbxxUerdq28cj1RbAWkYQm3ybzjb6a8bt518x1s"
+        },
+        {
+          "name": "quote_token_program"
+        },
+        {
+          "name": "token_program",
+          "address": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        },
+        {
+          "name": "associated_token_program",
+          "address": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL"
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        },
+        {
+          "name": "dbc_event_authority"
+        },
+        {
+          "name": "dbc_program",
+          "address": "dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN"
+        }
+      ],
+      "args": [
+        {
+          "name": "tier",
+          "type": "u8"
+        },
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "symbol",
+          "type": "string"
+        },
+        {
+          "name": "uri",
+          "type": "string"
+        },
+        {
+          "name": "holder_bps",
+          "type": "u16"
+        }
+      ]
+    },
+    {
+      "name": "lock_holder_rewards",
+      "discriminator": [
+        86,
+        36,
+        143,
+        57,
+        127,
+        140,
+        46,
+        16
+      ],
+      "accounts": [
+        {
+          "name": "creator",
+          "s": 1
+        },
+        {
+          "name": "launch"
+        },
+        {
+          "name": "holders",
+          "w": 1
+        }
+      ],
+      "args": []
+    },
+    {
       "name": "lock_split",
       "discriminator": [
         75,
@@ -2203,6 +2893,75 @@
         }
       ],
       "args": []
+    },
+    {
+      "name": "pay_holder",
+      "discriminator": [
+        200,
+        10,
+        93,
+        192,
+        80,
+        148,
+        8,
+        75
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "s": 1
+        },
+        {
+          "name": "holders",
+          "w": 1
+        },
+        {
+          "name": "round",
+          "w": 1
+        },
+        {
+          "name": "recipient",
+          "w": 1
+        },
+        {
+          "name": "mint"
+        },
+        {
+          "name": "recipient_token",
+          "w": 1,
+          "o": 1
+        },
+        {
+          "name": "holders_token",
+          "w": 1,
+          "o": 1
+        },
+        {
+          "name": "token_program",
+          "o": 1
+        }
+      ],
+      "args": [
+        {
+          "name": "leaf_index",
+          "type": "u32"
+        },
+        {
+          "name": "amount",
+          "type": "u64"
+        },
+        {
+          "name": "proof",
+          "type": {
+            "vec": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          }
+        }
+      ]
     },
     {
       "name": "poke_price",
@@ -2275,6 +3034,35 @@
         {
           "name": "amount",
           "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "propose_holder_keeper",
+      "discriminator": [
+        121,
+        182,
+        127,
+        171,
+        49,
+        98,
+        128,
+        67
+      ],
+      "accounts": [
+        {
+          "name": "owner",
+          "s": 1
+        },
+        {
+          "name": "config",
+          "w": 1
+        }
+      ],
+      "args": [
+        {
+          "name": "holder_keeper",
+          "type": "pubkey"
         }
       ]
     },
@@ -2378,6 +3166,53 @@
         {
           "name": "amount",
           "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "publish_holder_leaves",
+      "discriminator": [
+        151,
+        111,
+        0,
+        172,
+        58,
+        159,
+        174,
+        165
+      ],
+      "accounts": [
+        {
+          "name": "keeper",
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "holders",
+          "w": 1
+        },
+        {
+          "name": "round"
+        }
+      ],
+      "args": [
+        {
+          "name": "start",
+          "type": "u32"
+        },
+        {
+          "name": "recipients",
+          "type": {
+            "vec": "pubkey"
+          }
+        },
+        {
+          "name": "amounts",
+          "type": {
+            "vec": "u64"
+          }
         }
       ]
     },
@@ -2706,6 +3541,78 @@
       ]
     },
     {
+      "name": "release_holder_vault",
+      "discriminator": [
+        123,
+        246,
+        251,
+        81,
+        7,
+        85,
+        146,
+        128
+      ],
+      "accounts": [
+        {
+          "name": "creator",
+          "w": 1,
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "launch"
+        },
+        {
+          "name": "holders",
+          "w": 1
+        },
+        {
+          "name": "quote_mint"
+        },
+        {
+          "name": "holders_quote",
+          "w": 1
+        },
+        {
+          "name": "payout",
+          "w": 1
+        },
+        {
+          "name": "payout_quote",
+          "w": 1
+        },
+        {
+          "name": "base_mint"
+        },
+        {
+          "name": "holders_base",
+          "w": 1
+        },
+        {
+          "name": "payout_base",
+          "w": 1
+        },
+        {
+          "name": "quote_token_program"
+        },
+        {
+          "name": "token_program",
+          "address": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        },
+        {
+          "name": "associated_token_program",
+          "address": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL"
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": []
+    },
+    {
       "name": "set_bond_mint",
       "discriminator": [
         32,
@@ -2891,6 +3798,133 @@
         {
           "name": "raise",
           "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "set_holder_fallback_days",
+      "discriminator": [
+        23,
+        99,
+        57,
+        215,
+        162,
+        19,
+        221,
+        25
+      ],
+      "accounts": [
+        {
+          "name": "owner",
+          "s": 1
+        },
+        {
+          "name": "config",
+          "w": 1
+        }
+      ],
+      "args": [
+        {
+          "name": "days",
+          "type": "u8"
+        }
+      ]
+    },
+    {
+      "name": "set_holder_rewards",
+      "discriminator": [
+        91,
+        116,
+        235,
+        66,
+        192,
+        120,
+        145,
+        66
+      ],
+      "accounts": [
+        {
+          "name": "creator",
+          "w": 1,
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "launch"
+        },
+        {
+          "name": "holders",
+          "w": 1
+        },
+        {
+          "name": "quote_mint"
+        },
+        {
+          "name": "holders_quote",
+          "w": 1
+        },
+        {
+          "name": "base_mint"
+        },
+        {
+          "name": "holders_base",
+          "w": 1
+        },
+        {
+          "name": "quote_token_program"
+        },
+        {
+          "name": "token_program",
+          "address": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        },
+        {
+          "name": "associated_token_program",
+          "address": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL"
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "asset_kind",
+          "type": "u8"
+        },
+        {
+          "name": "holder_bps",
+          "type": "u16"
+        }
+      ]
+    },
+    {
+      "name": "set_holder_rewards_enabled",
+      "discriminator": [
+        197,
+        209,
+        79,
+        207,
+        253,
+        44,
+        33,
+        69
+      ],
+      "accounts": [
+        {
+          "name": "owner",
+          "s": 1
+        },
+        {
+          "name": "config",
+          "w": 1
+        }
+      ],
+      "args": [
+        {
+          "name": "enabled",
+          "type": "bool"
         }
       ]
     },
@@ -3288,6 +4322,32 @@
         31,
         56,
         181
+      ]
+    },
+    {
+      "name": "HolderRewards",
+      "discriminator": [
+        54,
+        239,
+        47,
+        138,
+        212,
+        139,
+        61,
+        97
+      ]
+    },
+    {
+      "name": "HolderRound",
+      "discriminator": [
+        85,
+        230,
+        135,
+        83,
+        134,
+        238,
+        63,
+        97
       ]
     },
     {
@@ -3758,6 +4818,188 @@
         67,
         173,
         128
+      ]
+    },
+    {
+      "name": "HolderFallbackBurned",
+      "discriminator": [
+        5,
+        16,
+        158,
+        111,
+        179,
+        219,
+        37,
+        87
+      ]
+    },
+    {
+      "name": "HolderFallbackDaysSet",
+      "discriminator": [
+        119,
+        212,
+        243,
+        33,
+        194,
+        250,
+        4,
+        114
+      ]
+    },
+    {
+      "name": "HolderFeesReceived",
+      "discriminator": [
+        20,
+        149,
+        223,
+        145,
+        136,
+        0,
+        159,
+        97
+      ]
+    },
+    {
+      "name": "HolderKeeperChange",
+      "discriminator": [
+        171,
+        118,
+        25,
+        210,
+        33,
+        70,
+        186,
+        97
+      ]
+    },
+    {
+      "name": "HolderLeavesPublished",
+      "discriminator": [
+        97,
+        121,
+        36,
+        28,
+        108,
+        118,
+        127,
+        141
+      ]
+    },
+    {
+      "name": "HolderPaid",
+      "discriminator": [
+        123,
+        31,
+        51,
+        115,
+        81,
+        117,
+        179,
+        144
+      ]
+    },
+    {
+      "name": "HolderRewardsEnabled",
+      "discriminator": [
+        135,
+        17,
+        47,
+        133,
+        251,
+        118,
+        9,
+        106
+      ]
+    },
+    {
+      "name": "HolderRewardsLocked",
+      "discriminator": [
+        244,
+        26,
+        146,
+        60,
+        78,
+        2,
+        4,
+        244
+      ]
+    },
+    {
+      "name": "HolderRewardsSet",
+      "discriminator": [
+        215,
+        142,
+        103,
+        12,
+        30,
+        133,
+        94,
+        118
+      ]
+    },
+    {
+      "name": "HolderRoundCancelled",
+      "discriminator": [
+        55,
+        64,
+        66,
+        221,
+        78,
+        28,
+        189,
+        33
+      ]
+    },
+    {
+      "name": "HolderRoundClosed",
+      "discriminator": [
+        91,
+        103,
+        6,
+        211,
+        87,
+        75,
+        127,
+        226
+      ]
+    },
+    {
+      "name": "HolderRoundCommitted",
+      "discriminator": [
+        22,
+        221,
+        38,
+        196,
+        178,
+        78,
+        5,
+        79
+      ]
+    },
+    {
+      "name": "HolderSwapped",
+      "discriminator": [
+        29,
+        124,
+        167,
+        63,
+        242,
+        67,
+        200,
+        253
+      ]
+    },
+    {
+      "name": "HolderVaultReleased",
+      "discriminator": [
+        191,
+        139,
+        249,
+        77,
+        101,
+        68,
+        127,
+        37
       ]
     },
     {
@@ -4434,11 +5676,31 @@
             "type": "u64"
           },
           {
+            "name": "holder_rewards_enabled",
+            "type": "bool"
+          },
+          {
+            "name": "holder_keeper",
+            "type": "pubkey"
+          },
+          {
+            "name": "pending_holder_keeper",
+            "type": "pubkey"
+          },
+          {
+            "name": "holder_keeper_eta",
+            "type": "i64"
+          },
+          {
+            "name": "holder_fallback_days",
+            "type": "u8"
+          },
+          {
             "name": "_reserved",
             "type": {
               "array": [
                 "u8",
-                208
+                134
               ]
             }
           }
@@ -5191,6 +6453,550 @@
       }
     },
     {
+      "name": "HolderFallbackBurned",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "launch",
+            "type": "pubkey"
+          },
+          {
+            "name": "quote_in",
+            "type": "u64"
+          },
+          {
+            "name": "burned",
+            "type": "u64"
+          },
+          {
+            "name": "by",
+            "type": "pubkey"
+          }
+        ]
+      }
+    },
+    {
+      "name": "HolderFallbackDaysSet",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "days",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "HolderFeesReceived",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "launch",
+            "type": "pubkey"
+          },
+          {
+            "name": "amount",
+            "type": "u64"
+          },
+          {
+            "name": "to_creator",
+            "type": "u64"
+          },
+          {
+            "name": "to_holders",
+            "type": "u64"
+          },
+          {
+            "name": "after_graduation",
+            "type": "bool"
+          }
+        ]
+      }
+    },
+    {
+      "name": "HolderKeeperChange",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "holder_keeper",
+            "type": "pubkey"
+          },
+          {
+            "name": "eta",
+            "type": "i64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "HolderLeavesPublished",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "launch",
+            "type": "pubkey"
+          },
+          {
+            "name": "round",
+            "type": "pubkey"
+          },
+          {
+            "name": "index",
+            "type": "u32"
+          },
+          {
+            "name": "start",
+            "type": "u32"
+          },
+          {
+            "name": "recipients",
+            "type": {
+              "vec": "pubkey"
+            }
+          },
+          {
+            "name": "amounts",
+            "type": {
+              "vec": "u64"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "HolderPaid",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "launch",
+            "type": "pubkey"
+          },
+          {
+            "name": "round",
+            "type": "pubkey"
+          },
+          {
+            "name": "leaf_index",
+            "type": "u32"
+          },
+          {
+            "name": "recipient",
+            "type": "pubkey"
+          },
+          {
+            "name": "mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "amount",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "HolderRewards",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "launch",
+            "type": "pubkey"
+          },
+          {
+            "name": "quote_mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "asset_kind",
+            "type": "u8"
+          },
+          {
+            "name": "asset_mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "holder_bps",
+            "type": "u16"
+          },
+          {
+            "name": "locked",
+            "type": "bool"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "created_at",
+            "type": "i64"
+          },
+          {
+            "name": "updated_at",
+            "type": "i64"
+          },
+          {
+            "name": "rounds",
+            "type": "u32"
+          },
+          {
+            "name": "round_open",
+            "type": "bool"
+          },
+          {
+            "name": "round_mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "reserved",
+            "type": "u64"
+          },
+          {
+            "name": "last_round_at",
+            "type": "i64"
+          },
+          {
+            "name": "native_held",
+            "type": "u64"
+          },
+          {
+            "name": "received",
+            "type": "u64"
+          },
+          {
+            "name": "swapped_in",
+            "type": "u64"
+          },
+          {
+            "name": "swapped_out",
+            "type": "u64"
+          },
+          {
+            "name": "last_swap_at",
+            "type": "i64"
+          },
+          {
+            "name": "paid_quote",
+            "type": "u64"
+          },
+          {
+            "name": "paid_asset",
+            "type": "u64"
+          },
+          {
+            "name": "last_fallback_at",
+            "type": "i64"
+          },
+          {
+            "name": "fallback_burned",
+            "type": "u64"
+          },
+          {
+            "name": "keeper_seen_at",
+            "type": "i64"
+          },
+          {
+            "name": "_reserved",
+            "type": {
+              "array": [
+                "u8",
+                104
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "HolderRewardsEnabled",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "enabled",
+            "type": "bool"
+          }
+        ]
+      }
+    },
+    {
+      "name": "HolderRewardsLocked",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "launch",
+            "type": "pubkey"
+          }
+        ]
+      }
+    },
+    {
+      "name": "HolderRewardsSet",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "launch",
+            "type": "pubkey"
+          },
+          {
+            "name": "holders",
+            "type": "pubkey"
+          },
+          {
+            "name": "asset_kind",
+            "type": "u8"
+          },
+          {
+            "name": "asset_mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "holder_bps",
+            "type": "u16"
+          },
+          {
+            "name": "by",
+            "type": "pubkey"
+          }
+        ]
+      }
+    },
+    {
+      "name": "HolderRound",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "holders",
+            "type": "pubkey"
+          },
+          {
+            "name": "index",
+            "type": "u32"
+          },
+          {
+            "name": "mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "root",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "total",
+            "type": "u64"
+          },
+          {
+            "name": "paid",
+            "type": "u64"
+          },
+          {
+            "name": "recipients",
+            "type": "u32"
+          },
+          {
+            "name": "paid_count",
+            "type": "u32"
+          },
+          {
+            "name": "committed_at",
+            "type": "i64"
+          },
+          {
+            "name": "opens_at",
+            "type": "i64"
+          },
+          {
+            "name": "cancelled",
+            "type": "bool"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "payer",
+            "type": "pubkey"
+          },
+          {
+            "name": "_reserved",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "bitmap",
+            "type": "bytes"
+          }
+        ]
+      }
+    },
+    {
+      "name": "HolderRoundCancelled",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "launch",
+            "type": "pubkey"
+          },
+          {
+            "name": "round",
+            "type": "pubkey"
+          },
+          {
+            "name": "index",
+            "type": "u32"
+          },
+          {
+            "name": "released",
+            "type": "u64"
+          },
+          {
+            "name": "by",
+            "type": "pubkey"
+          }
+        ]
+      }
+    },
+    {
+      "name": "HolderRoundClosed",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "launch",
+            "type": "pubkey"
+          },
+          {
+            "name": "round",
+            "type": "pubkey"
+          },
+          {
+            "name": "index",
+            "type": "u32"
+          },
+          {
+            "name": "paid",
+            "type": "u64"
+          },
+          {
+            "name": "released",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "HolderRoundCommitted",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "launch",
+            "type": "pubkey"
+          },
+          {
+            "name": "round",
+            "type": "pubkey"
+          },
+          {
+            "name": "index",
+            "type": "u32"
+          },
+          {
+            "name": "mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "root",
+            "type": {
+              "array": [
+                "u8",
+                32
+              ]
+            }
+          },
+          {
+            "name": "total",
+            "type": "u64"
+          },
+          {
+            "name": "recipients",
+            "type": "u32"
+          },
+          {
+            "name": "opens_at",
+            "type": "i64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "HolderSwapped",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "launch",
+            "type": "pubkey"
+          },
+          {
+            "name": "quote_in",
+            "type": "u64"
+          },
+          {
+            "name": "asset_out",
+            "type": "u64"
+          },
+          {
+            "name": "after_graduation",
+            "type": "bool"
+          }
+        ]
+      }
+    },
+    {
+      "name": "HolderVaultReleased",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "launch",
+            "type": "pubkey"
+          },
+          {
+            "name": "quote",
+            "type": "u64"
+          },
+          {
+            "name": "asset",
+            "type": "u64"
+          },
+          {
+            "name": "native",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
       "name": "KeeperChangeCancelled",
       "type": {
         "kind": "struct",
@@ -5490,11 +7296,15 @@
             "type": "u64"
           },
           {
+            "name": "holders_mode",
+            "type": "u8"
+          },
+          {
             "name": "_reserved",
             "type": {
               "array": [
                 "u8",
-                139
+                138
               ]
             }
           }
@@ -6782,6 +8592,66 @@
       "code": 6092,
       "name": "RecreditTimelocked",
       "msg": "The re-credit's public delay has not passed yet"
+    },
+    {
+      "code": 6093,
+      "name": "HolderRewardsDisabled",
+      "msg": "Holder rewards are switched off by the owner"
+    },
+    {
+      "code": 6094,
+      "name": "BadHolderRewards",
+      "msg": "Bad holder rewards settings (asset kind, share, venue) or the launch's holder rewards account is missing"
+    },
+    {
+      "code": 6095,
+      "name": "HolderRewardsLocked",
+      "msg": "Holder rewards settings are locked"
+    },
+    {
+      "code": 6096,
+      "name": "HolderRoundTooSoon",
+      "msg": "A holder round is already open for this launch, or the last one was less than 6 h ago"
+    },
+    {
+      "code": 6097,
+      "name": "BadHolderRound",
+      "msg": "Bad holder round (recipients, total above the vault's free balance, mint)"
+    },
+    {
+      "code": 6098,
+      "name": "HolderRoundNotOpen",
+      "msg": "This holder round's payouts are not open yet (public delay)"
+    },
+    {
+      "code": 6099,
+      "name": "HolderRoundClosed",
+      "msg": "This holder round is cancelled or closed"
+    },
+    {
+      "code": 6100,
+      "name": "HolderCancelTooLate",
+      "msg": "A holder round can be cancelled by the creator only during its public delay"
+    },
+    {
+      "code": 6101,
+      "name": "HolderRoundRunning",
+      "msg": "This holder round is still running"
+    },
+    {
+      "code": 6102,
+      "name": "HolderReleaseRefused",
+      "msg": "The vault can be released to the payout only while holder rewards are switched off and no round is open"
+    },
+    {
+      "code": 6103,
+      "name": "HolderFallbackNotDue",
+      "msg": "The holder vault's fallback is not due: a round was committed recently, a round is open, or the launch is not on Raydium"
+    },
+    {
+      "code": 6104,
+      "name": "HolderKeeperNotDue",
+      "msg": "No holder rewards backup keeper is pending, or its public delay has not passed yet"
     }
   ]
 }
