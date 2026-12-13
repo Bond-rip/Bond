@@ -2,6 +2,10 @@
 
 What shipped on bond.rip and on-chain, newest first. Dates in UTC.
 
+## 2026-12-13
+
+- Holder rewards: a creator can send a share of the creator fee to the token's holders, in proportion to what they hold, every 6 hours.
+
 ## 2026-12-12
 
 - Project pages can be updated from a script (REST API) or an AI assistant (MCP server) with a personal token.
