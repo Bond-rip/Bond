@@ -148,6 +148,22 @@
         "slot": 481278669,
         "date": "2026-12-14T04:37:46Z"
       }
+    },
+    {
+      "date": "2026-12-14T06:38:17Z",
+      "slot": 481312330,
+      "type": "upgrade",
+      "signature": "5AbjfDTpn6wJt34FJXEUTZiGQXyViCTohZ7DPssbsFc5L8476LyE4AexT4ZcctzSU5jbsHJfvPXXg8DiZxxF3Mbp",
+      "buffer": "FQLMb5J9tbNiG5ZDfWTJADwZ7oUDwvDoHbhoeUqPsED8",
+      "executableHash": "bdd32e5bcfd19794ca0567cd81cfe4203c83907b413a354461e42d1cbaacbd26",
+      "hashSource": "executable hash read from the chain after the upgrade",
+      "programDataBytes": 1848040,
+      "description": "Elastic fee split for new launches. Other instructions added in this upgrade are not enabled.",
+      "extend": {
+        "signature": "A5KCns9TfLkovwpZvfoW1ajZ5o7xdRRTVjkuADNyMHHpkJpoZdK4qijm7FfjL6xXgZ1cCVVKUtduygNj2j7uFTo",
+        "slot": 481309744,
+        "date": "2026-12-14T06:28:55Z"
+      }
     }
   ]
 }

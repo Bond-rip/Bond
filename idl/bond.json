@@ -368,6 +368,26 @@
       "args": []
     },
     {
+      "name": "apply_social_attester",
+      "discriminator": [
+        155,
+        164,
+        156,
+        200,
+        75,
+        211,
+        60,
+        83
+      ],
+      "accounts": [
+        {
+          "name": "social_config",
+          "w": 1
+        }
+      ],
+      "args": []
+    },
+    {
       "name": "apply_sweep",
       "discriminator": [
         8,
@@ -458,6 +478,84 @@
         }
       ],
       "args": []
+    },
+    {
+      "name": "attach_referrer",
+      "discriminator": [
+        104,
+        255,
+        94,
+        250,
+        90,
+        14,
+        250,
+        16
+      ],
+      "accounts": [
+        {
+          "name": "creator",
+          "s": 1
+        },
+        {
+          "name": "launch",
+          "w": 1
+        },
+        {
+          "name": "referrer",
+          "w": 1
+        },
+        {
+          "name": "referral_config",
+          "w": 1
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "bind_social",
+      "discriminator": [
+        194,
+        37,
+        14,
+        56,
+        57,
+        171,
+        17,
+        141
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "w": 1,
+          "s": 1
+        },
+        {
+          "name": "social_config",
+          "w": 1
+        },
+        {
+          "name": "social_account",
+          "w": 1
+        },
+        {
+          "name": "instructions",
+          "address": "Sysvar1nstructions1111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "wallet",
+          "type": "pubkey"
+        },
+        {
+          "name": "nonce",
+          "type": "u64"
+        },
+        {
+          "name": "expires_at",
+          "type": "i64"
+        }
+      ]
     },
     {
       "name": "bond_buy_cpmm",
@@ -850,6 +948,36 @@
         },
         {
           "name": "tier_quote",
+          "w": 1
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "cancel_social_bind",
+      "discriminator": [
+        88,
+        178,
+        136,
+        180,
+        212,
+        54,
+        60,
+        15
+      ],
+      "accounts": [
+        {
+          "name": "authority",
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "social_config"
+        },
+        {
+          "name": "social_account",
           "w": 1
         }
       ],
@@ -1837,6 +1965,108 @@
       ]
     },
     {
+      "name": "claim_referral",
+      "discriminator": [
+        219,
+        247,
+        18,
+        148,
+        63,
+        247,
+        112,
+        198
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "w": 1,
+          "s": 1
+        },
+        {
+          "name": "referrer"
+        },
+        {
+          "name": "vault",
+          "w": 1
+        },
+        {
+          "name": "payout"
+        },
+        {
+          "name": "payout_quote",
+          "w": 1
+        },
+        {
+          "name": "quote_mint"
+        },
+        {
+          "name": "token_program"
+        },
+        {
+          "name": "associated_token_program",
+          "address": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL"
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "claim_social",
+      "discriminator": [
+        16,
+        217,
+        169,
+        64,
+        212,
+        252,
+        96,
+        109
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "w": 1,
+          "s": 1
+        },
+        {
+          "name": "social_config"
+        },
+        {
+          "name": "social_account",
+          "w": 1
+        },
+        {
+          "name": "wallet"
+        },
+        {
+          "name": "mint"
+        },
+        {
+          "name": "vault",
+          "w": 1
+        },
+        {
+          "name": "wallet_token",
+          "w": 1
+        },
+        {
+          "name": "token_program"
+        },
+        {
+          "name": "associated_token_program",
+          "address": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL"
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": []
+    },
+    {
       "name": "close_airdrop_epoch",
       "discriminator": [
         11,
@@ -2213,6 +2443,63 @@
       ]
     },
     {
+      "name": "create_partner",
+      "discriminator": [
+        220,
+        20,
+        67,
+        171,
+        205,
+        106,
+        128,
+        56
+      ],
+      "accounts": [
+        {
+          "name": "owner",
+          "w": 1,
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "referral_config",
+          "w": 1
+        },
+        {
+          "name": "referrer",
+          "w": 1
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "code",
+          "type": "string"
+        },
+        {
+          "name": "authority",
+          "type": "pubkey"
+        },
+        {
+          "name": "payout",
+          "type": "pubkey"
+        },
+        {
+          "name": "bps",
+          "type": "u16"
+        },
+        {
+          "name": "duration",
+          "type": "u32"
+        }
+      ]
+    },
+    {
       "name": "create_tier",
       "discriminator": [
         64,
@@ -2523,6 +2810,117 @@
         },
         {
           "name": "keeper",
+          "type": "pubkey"
+        }
+      ]
+    },
+    {
+      "name": "init_referral_config",
+      "discriminator": [
+        145,
+        155,
+        38,
+        84,
+        247,
+        132,
+        242,
+        131
+      ],
+      "accounts": [
+        {
+          "name": "owner",
+          "w": 1,
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "referral_config",
+          "w": 1
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "init_social_account",
+      "discriminator": [
+        253,
+        200,
+        224,
+        65,
+        243,
+        37,
+        6,
+        59
+      ],
+      "accounts": [
+        {
+          "name": "payer",
+          "w": 1,
+          "s": 1
+        },
+        {
+          "name": "social_account",
+          "w": 1
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "platform",
+          "type": "u8"
+        },
+        {
+          "name": "id",
+          "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "init_social_config",
+      "discriminator": [
+        64,
+        77,
+        48,
+        253,
+        179,
+        21,
+        67,
+        252
+      ],
+      "accounts": [
+        {
+          "name": "owner",
+          "w": 1,
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "social_config",
+          "w": 1
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "attester",
+          "type": "pubkey"
+        },
+        {
+          "name": "guardian",
           "type": "pubkey"
         }
       ]
@@ -3302,6 +3700,38 @@
       ]
     },
     {
+      "name": "propose_social_attester",
+      "discriminator": [
+        38,
+        139,
+        119,
+        178,
+        80,
+        22,
+        205,
+        95
+      ],
+      "accounts": [
+        {
+          "name": "owner",
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "social_config",
+          "w": 1
+        }
+      ],
+      "args": [
+        {
+          "name": "attester",
+          "type": "pubkey"
+        }
+      ]
+    },
+    {
       "name": "propose_sweep",
       "discriminator": [
         238,
@@ -3516,6 +3946,44 @@
         {
           "name": "total_quote_fund_raising",
           "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "register_referrer",
+      "discriminator": [
+        122,
+        229,
+        215,
+        169,
+        100,
+        145,
+        198,
+        120
+      ],
+      "accounts": [
+        {
+          "name": "authority",
+          "w": 1,
+          "s": 1
+        },
+        {
+          "name": "referral_config",
+          "w": 1
+        },
+        {
+          "name": "referrer",
+          "w": 1
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "code",
+          "type": "string"
         }
       ]
     },
@@ -3882,6 +4350,33 @@
         {
           "name": "system_program",
           "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "revoke_social_attester",
+      "discriminator": [
+        58,
+        41,
+        115,
+        52,
+        159,
+        194,
+        124,
+        239
+      ],
+      "accounts": [
+        {
+          "name": "authority",
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "social_config",
+          "w": 1
         }
       ],
       "args": []
@@ -4649,6 +5144,231 @@
       ]
     },
     {
+      "name": "set_referral_config",
+      "discriminator": [
+        114,
+        36,
+        32,
+        209,
+        207,
+        21,
+        21,
+        247
+      ],
+      "accounts": [
+        {
+          "name": "owner",
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "referral_config",
+          "w": 1
+        }
+      ],
+      "args": [
+        {
+          "name": "enabled",
+          "type": "bool"
+        },
+        {
+          "name": "open_bps",
+          "type": "u16"
+        },
+        {
+          "name": "open_duration",
+          "type": "u32"
+        }
+      ]
+    },
+    {
+      "name": "set_referrer_terms",
+      "discriminator": [
+        119,
+        169,
+        95,
+        76,
+        123,
+        82,
+        53,
+        51
+      ],
+      "accounts": [
+        {
+          "name": "owner",
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "referral_config",
+          "w": 1
+        },
+        {
+          "name": "referrer",
+          "w": 1
+        }
+      ],
+      "args": [
+        {
+          "name": "tier",
+          "type": "u8"
+        },
+        {
+          "name": "status",
+          "type": "u8"
+        },
+        {
+          "name": "bps",
+          "type": "u16"
+        },
+        {
+          "name": "duration",
+          "type": "u32"
+        }
+      ]
+    },
+    {
+      "name": "set_referrer_wallets",
+      "discriminator": [
+        126,
+        188,
+        76,
+        177,
+        10,
+        223,
+        164,
+        14
+      ],
+      "accounts": [
+        {
+          "name": "authority",
+          "s": 1
+        },
+        {
+          "name": "referrer",
+          "w": 1
+        }
+      ],
+      "args": [
+        {
+          "name": "authority",
+          "type": "pubkey"
+        },
+        {
+          "name": "payout",
+          "type": "pubkey"
+        }
+      ]
+    },
+    {
+      "name": "set_social_enabled",
+      "discriminator": [
+        75,
+        135,
+        108,
+        152,
+        114,
+        94,
+        243,
+        246
+      ],
+      "accounts": [
+        {
+          "name": "authority",
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "social_config",
+          "w": 1
+        }
+      ],
+      "args": [
+        {
+          "name": "enabled",
+          "type": "bool"
+        }
+      ]
+    },
+    {
+      "name": "set_social_guardian",
+      "discriminator": [
+        236,
+        146,
+        68,
+        48,
+        18,
+        162,
+        192,
+        51
+      ],
+      "accounts": [
+        {
+          "name": "owner",
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "social_config",
+          "w": 1
+        }
+      ],
+      "args": [
+        {
+          "name": "guardian",
+          "type": "pubkey"
+        }
+      ]
+    },
+    {
+      "name": "set_social_params",
+      "discriminator": [
+        5,
+        189,
+        253,
+        27,
+        228,
+        4,
+        115,
+        16
+      ],
+      "accounts": [
+        {
+          "name": "owner",
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "social_config",
+          "w": 1
+        }
+      ],
+      "args": [
+        {
+          "name": "bind_delay",
+          "type": "u32"
+        },
+        {
+          "name": "rebind_delay",
+          "type": "u32"
+        },
+        {
+          "name": "unclaimed_days",
+          "type": "u16"
+        }
+      ]
+    },
+    {
       "name": "set_split",
       "discriminator": [
         133,
@@ -4693,6 +5413,54 @@
       ]
     },
     {
+      "name": "set_split_capped",
+      "discriminator": [
+        194,
+        35,
+        214,
+        172,
+        118,
+        166,
+        1,
+        224
+      ],
+      "accounts": [
+        {
+          "name": "creator",
+          "w": 1,
+          "s": 1
+        },
+        {
+          "name": "launch",
+          "w": 1
+        },
+        {
+          "name": "split",
+          "w": 1
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "lines",
+          "type": {
+            "vec": {
+              "defined": {
+                "name": "SplitLine"
+              }
+            }
+          }
+        },
+        {
+          "name": "cap",
+          "type": "u64"
+        }
+      ]
+    },
+    {
       "name": "set_tech_dev_enabled",
       "discriminator": [
         54,
@@ -4718,6 +5486,42 @@
         {
           "name": "enabled",
           "type": "bool"
+        }
+      ]
+    },
+    {
+      "name": "set_tier_bond_rate",
+      "discriminator": [
+        162,
+        99,
+        7,
+        197,
+        145,
+        187,
+        181,
+        135
+      ],
+      "accounts": [
+        {
+          "name": "owner",
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "tier_state",
+          "w": 1
+        }
+      ],
+      "args": [
+        {
+          "name": "index",
+          "type": "u8"
+        },
+        {
+          "name": "bond_fee_rate",
+          "type": "u64"
         }
       ]
     },
@@ -5205,6 +6009,58 @@
       ]
     },
     {
+      "name": "ReferralConfig",
+      "discriminator": [
+        102,
+        148,
+        171,
+        235,
+        148,
+        83,
+        250,
+        140
+      ]
+    },
+    {
+      "name": "Referrer",
+      "discriminator": [
+        99,
+        150,
+        214,
+        66,
+        111,
+        120,
+        49,
+        126
+      ]
+    },
+    {
+      "name": "SocialAccount",
+      "discriminator": [
+        173,
+        250,
+        164,
+        54,
+        240,
+        147,
+        197,
+        199
+      ]
+    },
+    {
+      "name": "SocialConfig",
+      "discriminator": [
+        124,
+        151,
+        0,
+        201,
+        144,
+        9,
+        106,
+        215
+      ]
+    },
+    {
       "name": "Split",
       "discriminator": [
         166,
@@ -5503,6 +6359,19 @@
         3,
         110,
         37
+      ]
+    },
+    {
+      "name": "DbcTierRatesSet",
+      "discriminator": [
+        166,
+        182,
+        12,
+        98,
+        129,
+        15,
+        205,
+        193
       ]
     },
     {
@@ -6000,6 +6869,19 @@
       ]
     },
     {
+      "name": "LaunchFeeRates",
+      "discriminator": [
+        158,
+        244,
+        147,
+        55,
+        17,
+        67,
+        70,
+        98
+      ]
+    },
+    {
       "name": "Launched",
       "discriminator": [
         209,
@@ -6130,6 +7012,188 @@
       ]
     },
     {
+      "name": "ReferralAttached",
+      "discriminator": [
+        68,
+        145,
+        54,
+        91,
+        185,
+        90,
+        44,
+        80
+      ]
+    },
+    {
+      "name": "ReferralConfigUpdated",
+      "discriminator": [
+        97,
+        103,
+        139,
+        190,
+        11,
+        212,
+        97,
+        58
+      ]
+    },
+    {
+      "name": "ReferralPaid",
+      "discriminator": [
+        70,
+        190,
+        133,
+        42,
+        145,
+        213,
+        87,
+        197
+      ]
+    },
+    {
+      "name": "ReferralWithdrawn",
+      "discriminator": [
+        62,
+        189,
+        164,
+        241,
+        219,
+        179,
+        40,
+        82
+      ]
+    },
+    {
+      "name": "ReferrerUpdated",
+      "discriminator": [
+        93,
+        92,
+        217,
+        183,
+        151,
+        78,
+        43,
+        114
+      ]
+    },
+    {
+      "name": "SocialAccountCreated",
+      "discriminator": [
+        190,
+        203,
+        38,
+        20,
+        188,
+        114,
+        50,
+        249
+      ]
+    },
+    {
+      "name": "SocialAttesterProposed",
+      "discriminator": [
+        115,
+        86,
+        106,
+        56,
+        97,
+        180,
+        227,
+        196
+      ]
+    },
+    {
+      "name": "SocialBindCancelled",
+      "discriminator": [
+        176,
+        131,
+        149,
+        252,
+        148,
+        83,
+        97,
+        8
+      ]
+    },
+    {
+      "name": "SocialBindRequested",
+      "discriminator": [
+        185,
+        64,
+        15,
+        63,
+        186,
+        195,
+        247,
+        238
+      ]
+    },
+    {
+      "name": "SocialBound",
+      "discriminator": [
+        82,
+        20,
+        169,
+        25,
+        241,
+        115,
+        39,
+        222
+      ]
+    },
+    {
+      "name": "SocialClaimed",
+      "discriminator": [
+        32,
+        238,
+        131,
+        62,
+        140,
+        107,
+        80,
+        27
+      ]
+    },
+    {
+      "name": "SocialConfigUpdated",
+      "discriminator": [
+        107,
+        20,
+        237,
+        238,
+        127,
+        217,
+        118,
+        228
+      ]
+    },
+    {
+      "name": "SplitCapReached",
+      "discriminator": [
+        182,
+        232,
+        69,
+        193,
+        188,
+        141,
+        170,
+        10
+      ]
+    },
+    {
+      "name": "SplitCapSet",
+      "discriminator": [
+        66,
+        98,
+        211,
+        104,
+        45,
+        58,
+        171,
+        152
+      ]
+    },
+    {
       "name": "SplitLocked",
       "discriminator": [
         30,
@@ -6192,6 +7256,19 @@
         44,
         218,
         212
+      ]
+    },
+    {
+      "name": "TierBondRateSet",
+      "discriminator": [
+        52,
+        236,
+        23,
+        127,
+        232,
+        116,
+        167,
+        63
       ]
     },
     {
@@ -7123,6 +8200,34 @@
           {
             "name": "enabled",
             "type": "bool"
+          }
+        ]
+      }
+    },
+    {
+      "name": "DbcTierRatesSet",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "dbc_tier",
+            "type": "pubkey"
+          },
+          {
+            "name": "index",
+            "type": "u8"
+          },
+          {
+            "name": "quote_mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "creator_pct",
+            "type": "u8"
+          },
+          {
+            "name": "bond_net_rate",
+            "type": "u64"
           }
         ]
       }
@@ -8814,13 +9919,57 @@
             "type": "u8"
           },
           {
+            "name": "bond_fee_rate",
+            "type": "u64"
+          },
+          {
+            "name": "referrer",
+            "type": "pubkey"
+          },
+          {
+            "name": "referral_bps",
+            "type": "u16"
+          },
+          {
+            "name": "referral_until",
+            "type": "i64"
+          },
+          {
             "name": "_reserved",
             "type": {
               "array": [
                 "u8",
-                138
+                88
               ]
             }
+          }
+        ]
+      }
+    },
+    {
+      "name": "LaunchFeeRates",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "launch",
+            "type": "pubkey"
+          },
+          {
+            "name": "mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "tier",
+            "type": "u8"
+          },
+          {
+            "name": "creator_fee_rate",
+            "type": "u64"
+          },
+          {
+            "name": "bond_fee_rate",
+            "type": "u64"
           }
         ]
       }
@@ -9218,6 +10367,273 @@
       }
     },
     {
+      "name": "ReferralAttached",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "launch",
+            "type": "pubkey"
+          },
+          {
+            "name": "mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "referrer",
+            "type": "pubkey"
+          },
+          {
+            "name": "code",
+            "type": "string"
+          },
+          {
+            "name": "tier",
+            "type": "u8"
+          },
+          {
+            "name": "bps",
+            "type": "u16"
+          },
+          {
+            "name": "until",
+            "type": "i64"
+          },
+          {
+            "name": "creator",
+            "type": "pubkey"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ReferralConfig",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "enabled",
+            "type": "bool"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "open_bps",
+            "type": "u16"
+          },
+          {
+            "name": "open_duration",
+            "type": "u32"
+          },
+          {
+            "name": "referrers",
+            "type": "u32"
+          },
+          {
+            "name": "partners",
+            "type": "u32"
+          },
+          {
+            "name": "attached",
+            "type": "u64"
+          },
+          {
+            "name": "_reserved",
+            "type": {
+              "array": [
+                "u8",
+                64
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "ReferralConfigUpdated",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "enabled",
+            "type": "bool"
+          },
+          {
+            "name": "open_bps",
+            "type": "u16"
+          },
+          {
+            "name": "open_duration",
+            "type": "u32"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ReferralPaid",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "launch",
+            "type": "pubkey"
+          },
+          {
+            "name": "referrer",
+            "type": "pubkey"
+          },
+          {
+            "name": "quote_mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "amount",
+            "type": "u64"
+          },
+          {
+            "name": "bond_part",
+            "type": "u64"
+          },
+          {
+            "name": "after_graduation",
+            "type": "bool"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ReferralWithdrawn",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "referrer",
+            "type": "pubkey"
+          },
+          {
+            "name": "payout",
+            "type": "pubkey"
+          },
+          {
+            "name": "mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "amount",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Referrer",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "code",
+            "type": {
+              "array": [
+                "u8",
+                16
+              ]
+            }
+          },
+          {
+            "name": "code_len",
+            "type": "u8"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "tier",
+            "type": "u8"
+          },
+          {
+            "name": "status",
+            "type": "u8"
+          },
+          {
+            "name": "authority",
+            "type": "pubkey"
+          },
+          {
+            "name": "payout",
+            "type": "pubkey"
+          },
+          {
+            "name": "bps",
+            "type": "u16"
+          },
+          {
+            "name": "duration",
+            "type": "u32"
+          },
+          {
+            "name": "launches",
+            "type": "u32"
+          },
+          {
+            "name": "created_at",
+            "type": "i64"
+          },
+          {
+            "name": "_reserved",
+            "type": {
+              "array": [
+                "u8",
+                64
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "ReferrerUpdated",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "referrer",
+            "type": "pubkey"
+          },
+          {
+            "name": "code",
+            "type": "string"
+          },
+          {
+            "name": "tier",
+            "type": "u8"
+          },
+          {
+            "name": "status",
+            "type": "u8"
+          },
+          {
+            "name": "bps",
+            "type": "u16"
+          },
+          {
+            "name": "duration",
+            "type": "u32"
+          },
+          {
+            "name": "authority",
+            "type": "pubkey"
+          },
+          {
+            "name": "payout",
+            "type": "pubkey"
+          }
+        ]
+      }
+    },
+    {
       "name": "Snapshot",
       "type": {
         "kind": "struct",
@@ -9229,6 +10645,312 @@
           {
             "name": "at",
             "type": "i64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SocialAccount",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "platform",
+            "type": "u8"
+          },
+          {
+            "name": "id",
+            "type": "u64"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "wallet",
+            "type": "pubkey"
+          },
+          {
+            "name": "bound_at",
+            "type": "i64"
+          },
+          {
+            "name": "pending_wallet",
+            "type": "pubkey"
+          },
+          {
+            "name": "pending_at",
+            "type": "i64"
+          },
+          {
+            "name": "nonce",
+            "type": "u64"
+          },
+          {
+            "name": "created_at",
+            "type": "i64"
+          },
+          {
+            "name": "claims",
+            "type": "u32"
+          },
+          {
+            "name": "_reserved",
+            "type": {
+              "array": [
+                "u8",
+                64
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "SocialAccountCreated",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "social",
+            "type": "pubkey"
+          },
+          {
+            "name": "platform",
+            "type": "u8"
+          },
+          {
+            "name": "id",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SocialAttesterProposed",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "attester",
+            "type": "pubkey"
+          },
+          {
+            "name": "eta",
+            "type": "i64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SocialBindCancelled",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "social",
+            "type": "pubkey"
+          },
+          {
+            "name": "platform",
+            "type": "u8"
+          },
+          {
+            "name": "id",
+            "type": "u64"
+          },
+          {
+            "name": "wallet",
+            "type": "pubkey"
+          },
+          {
+            "name": "by",
+            "type": "pubkey"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SocialBindRequested",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "social",
+            "type": "pubkey"
+          },
+          {
+            "name": "platform",
+            "type": "u8"
+          },
+          {
+            "name": "id",
+            "type": "u64"
+          },
+          {
+            "name": "wallet",
+            "type": "pubkey"
+          },
+          {
+            "name": "previous",
+            "type": "pubkey"
+          },
+          {
+            "name": "active_at",
+            "type": "i64"
+          },
+          {
+            "name": "nonce",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SocialBound",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "social",
+            "type": "pubkey"
+          },
+          {
+            "name": "platform",
+            "type": "u8"
+          },
+          {
+            "name": "id",
+            "type": "u64"
+          },
+          {
+            "name": "wallet",
+            "type": "pubkey"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SocialClaimed",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "social",
+            "type": "pubkey"
+          },
+          {
+            "name": "platform",
+            "type": "u8"
+          },
+          {
+            "name": "id",
+            "type": "u64"
+          },
+          {
+            "name": "wallet",
+            "type": "pubkey"
+          },
+          {
+            "name": "mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "amount",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SocialConfig",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "enabled",
+            "type": "bool"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          },
+          {
+            "name": "attester",
+            "type": "pubkey"
+          },
+          {
+            "name": "pending_attester",
+            "type": "pubkey"
+          },
+          {
+            "name": "attester_eta",
+            "type": "i64"
+          },
+          {
+            "name": "guardian",
+            "type": "pubkey"
+          },
+          {
+            "name": "bind_delay",
+            "type": "u32"
+          },
+          {
+            "name": "rebind_delay",
+            "type": "u32"
+          },
+          {
+            "name": "unclaimed_days",
+            "type": "u16"
+          },
+          {
+            "name": "accounts",
+            "type": "u64"
+          },
+          {
+            "name": "binds",
+            "type": "u64"
+          },
+          {
+            "name": "_reserved",
+            "type": {
+              "array": [
+                "u8",
+                128
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "SocialConfigUpdated",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "enabled",
+            "type": "bool"
+          },
+          {
+            "name": "attester",
+            "type": "pubkey"
+          },
+          {
+            "name": "guardian",
+            "type": "pubkey"
+          },
+          {
+            "name": "bind_delay",
+            "type": "u32"
+          },
+          {
+            "name": "rebind_delay",
+            "type": "u32"
+          },
+          {
+            "name": "unclaimed_days",
+            "type": "u16"
           }
         ]
       }
@@ -9272,13 +10994,65 @@
             }
           },
           {
+            "name": "cap",
+            "type": "u64"
+          },
+          {
+            "name": "cap_paid",
+            "type": "u64"
+          },
+          {
             "name": "_reserved",
             "type": {
               "array": [
                 "u8",
-                64
+                48
               ]
             }
+          }
+        ]
+      }
+    },
+    {
+      "name": "SplitCapReached",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "launch",
+            "type": "pubkey"
+          },
+          {
+            "name": "recipient",
+            "type": "pubkey"
+          },
+          {
+            "name": "cap",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SplitCapSet",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "launch",
+            "type": "pubkey"
+          },
+          {
+            "name": "recipient",
+            "type": "pubkey"
+          },
+          {
+            "name": "bps",
+            "type": "u16"
+          },
+          {
+            "name": "cap",
+            "type": "u64"
           }
         ]
       }
@@ -9413,6 +11187,30 @@
           {
             "name": "enabled",
             "type": "bool"
+          }
+        ]
+      }
+    },
+    {
+      "name": "TierBondRateSet",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "index",
+            "type": "u8"
+          },
+          {
+            "name": "bond_fee_rate",
+            "type": "u64"
+          },
+          {
+            "name": "creator_fee_rate",
+            "type": "u64"
+          },
+          {
+            "name": "platform_fee_rate",
+            "type": "u64"
           }
         ]
       }
@@ -9556,11 +11354,15 @@
             "type": "u8"
           },
           {
+            "name": "bond_fee_rate",
+            "type": "u64"
+          },
+          {
             "name": "_reserved",
             "type": {
               "array": [
                 "u8",
-                128
+                120
               ]
             }
           }
@@ -10231,6 +12033,116 @@
       "code": 6117,
       "name": "UnpricedGlobalCap",
       "msg": "Unpriced buys over the global 24 h cap"
+    },
+    {
+      "code": 6500,
+      "name": "SocialDisabled",
+      "msg": "Social fees are switched off by the owner, or no attester key is set"
+    },
+    {
+      "code": 6501,
+      "name": "BadSocialAccount",
+      "msg": "Bad social account (platform, id, address, or not a SocialAccount)"
+    },
+    {
+      "code": 6502,
+      "name": "BadAttestation",
+      "msg": "Missing or invalid attestation (ed25519 instruction, key or message)"
+    },
+    {
+      "code": 6503,
+      "name": "AttestationExpired",
+      "msg": "The attestation has expired or its expiry is too far ahead"
+    },
+    {
+      "code": 6504,
+      "name": "AttestationReplayed",
+      "msg": "The attestation was already used (nonce not above the last one)"
+    },
+    {
+      "code": 6505,
+      "name": "SocialNotBound",
+      "msg": "This social account has no active wallet yet"
+    },
+    {
+      "code": 6506,
+      "name": "NothingToClaim",
+      "msg": "Nothing to claim in this vault"
+    },
+    {
+      "code": 6507,
+      "name": "BadSocialParams",
+      "msg": "Social settings out of bounds"
+    },
+    {
+      "code": 6508,
+      "name": "SocialTimelock",
+      "msg": "The new attester key's public delay has not passed, or none is proposed"
+    },
+    {
+      "code": 6509,
+      "name": "NotSocialAuthority",
+      "msg": "Only the owner, the guardian or the bound wallet may do this"
+    },
+    {
+      "code": 6510,
+      "name": "NoPendingBind",
+      "msg": "No pending bind on this social account"
+    },
+    {
+      "code": 6511,
+      "name": "SameWallet",
+      "msg": "This wallet is already bound to the account"
+    },
+    {
+      "code": 6600,
+      "name": "ReferralDisabled",
+      "msg": "Referrals are switched off by the owner"
+    },
+    {
+      "code": 6601,
+      "name": "BadReferralCode",
+      "msg": "Bad referral code: 3 to 16 characters, a-z and 0-9 only"
+    },
+    {
+      "code": 6602,
+      "name": "BadReferralTerms",
+      "msg": "Referral terms out of bounds (share of Bond's part, duration, tier or status)"
+    },
+    {
+      "code": 6603,
+      "name": "ReferrerInactive",
+      "msg": "This referral code is closed or suspended"
+    },
+    {
+      "code": 6604,
+      "name": "SelfReferral",
+      "msg": "A creator cannot refer its own launch"
+    },
+    {
+      "code": 6605,
+      "name": "ReferralNotAtLaunch",
+      "msg": "A referrer can only be recorded in the launch's own transaction, on a launch made through Bond"
+    },
+    {
+      "code": 6606,
+      "name": "ReferralAlreadySet",
+      "msg": "This launch already has a referrer"
+    },
+    {
+      "code": 6607,
+      "name": "ReferralAccountsMissing",
+      "msg": "This launch has a referrer: the claim must end with the Referrer account and its vault"
+    },
+    {
+      "code": 6608,
+      "name": "NotReferrerAuthority",
+      "msg": "Only the referrer's own wallet may do this"
+    },
+    {
+      "code": 6609,
+      "name": "ReferralNothingToClaim",
+      "msg": "Nothing to withdraw from this referral vault"
     }
   ]
 }
