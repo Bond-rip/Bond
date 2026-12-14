@@ -54,7 +54,7 @@
         "tier": 0,
         "dbcTierIndex": 0,
         "totalFeeBps": 100,
-        "config": "3q9Dkwbohn6EX7L7psZrrWYp5o4PVNLjyevJA8y4oNTF"
+        "config": "43dApJzJPvMqXAZhvukbQuJNVdCWSXGZL158LY42AczB"
       },
       {
         "kind": "normal",
@@ -63,7 +63,7 @@
         "tier": 1,
         "dbcTierIndex": 1,
         "totalFeeBps": 150,
-        "config": "FLGjx88QHqhukDtSqLPNU8FpdQ7iAejpmdXjnQHBxJ5N"
+        "config": "54ByJumtgCeEQYa3NotH1DwwR2f6BGatV4M4Y3n8Gmsf"
       },
       {
         "kind": "normal",
@@ -72,7 +72,7 @@
         "tier": 2,
         "dbcTierIndex": 2,
         "totalFeeBps": 200,
-        "config": "EniTmm56BW2HkLGxxHMt5t4Hvwe3tAPCZBZ5x1LEZiH7"
+        "config": "FdFhZ3gCzyNmBX84fyDRtP5vT5f2pLZwm2rcTHksAwrb"
       },
       {
         "kind": "normal",
@@ -81,7 +81,7 @@
         "tier": 3,
         "dbcTierIndex": 3,
         "totalFeeBps": 250,
-        "config": "4iLjaeY4MP7rmZrEw5XeKiWJhzGkqFW95C1s7fNUxBNa"
+        "config": "BT3v3od4WnsPF6woA75adXLUbbDhmKpXTge4D2NR3cFh"
       },
       {
         "kind": "normal",
@@ -90,7 +90,7 @@
         "tier": 4,
         "dbcTierIndex": 4,
         "totalFeeBps": 300,
-        "config": "4hfALAJRSR15BqhT9MWmXxLWWuimjb7vupr1yLEvu8iS"
+        "config": "AgWE2iGA128NX7FNAceG1uW1F2Q4Kkhq1UfU5oY3DyTZ"
       },
       {
         "kind": "normal",
@@ -99,7 +99,7 @@
         "tier": 0,
         "dbcTierIndex": 0,
         "totalFeeBps": 100,
-        "config": "BYx915YbXN3zVwzBy4hynkNAoHAQigf31JtMsfGmh6eJ"
+        "config": "2Hgx4zmvpsu3bKhtebXiR2vfCgmXLCdyYpUA67Crf7ZB"
       },
       {
         "kind": "normal",
@@ -108,7 +108,7 @@
         "tier": 1,
         "dbcTierIndex": 1,
         "totalFeeBps": 150,
-        "config": "AKBhfAL7foTT1NmvjzASCETmBKYnaYLZEsNf92zaXWY6"
+        "config": "8NkkrVzkhDeePkjji9SHBrqXTtU6kAvsbbuAKpJ1PduZ"
       },
       {
         "kind": "normal",
@@ -117,7 +117,7 @@
         "tier": 2,
         "dbcTierIndex": 2,
         "totalFeeBps": 200,
-        "config": "8KTwMb2KjJ2g25GVaVAdZnef17Y54sgVmqhXcSVprnq6"
+        "config": "8o2x3JbE3J4PkRtxBizko3CC3NMyJQLGraiHDT7hamLk"
       },
       {
         "kind": "normal",
@@ -126,7 +126,7 @@
         "tier": 3,
         "dbcTierIndex": 3,
         "totalFeeBps": 250,
-        "config": "9gJeG41ox4Yybe2UWE5gtiKFRSaQtmK6jxVuCT1mbtZg"
+        "config": "DMrfEgZycGrPe8hD8NszPWEYfgHqQowdWTfAo14AbwdF"
       },
       {
         "kind": "normal",
@@ -135,7 +135,7 @@
         "tier": 4,
         "dbcTierIndex": 4,
         "totalFeeBps": 300,
-        "config": "F3KxKKcUuuNFuktHkSztmFdxiwp8v3gpcPzTY47679kG"
+        "config": "8jWWw8xYM73D9Z1fAy6iFZkckmR9CE7pbBqqexoqk9tP"
       }
     ],
     "deep": [
@@ -146,7 +146,7 @@
         "tier": 0,
         "dbcTierIndex": 16,
         "totalFeeBps": 100,
-        "config": "rYLB1cu32aWBtKEamHHzZWXwBQx3vAvrbpqNf8mYg48"
+        "config": "3cJ7VWdCeBJNdgS7SwRMLrdGiqbADDCCYscabJBrDK5b"
       },
       {
         "kind": "deep",
@@ -155,7 +155,7 @@
         "tier": 1,
         "dbcTierIndex": 17,
         "totalFeeBps": 150,
-        "config": "EpmeqxMPtfQ8LVFH6rxo8NZTHNmyRocW63Fd22LGAimR"
+        "config": "udUKBc7WH36TiyDkBWvEVk7VVjamYeAuFmRCAU33mQo"
       },
       {
         "kind": "deep",
@@ -164,7 +164,7 @@
         "tier": 2,
         "dbcTierIndex": 18,
         "totalFeeBps": 200,
-        "config": "BvxSK5Ckvp3YLJUL6fEtVnrtBEAdKW332W4P1CvfMJaV"
+        "config": "5PBT8CbpHSymF16WNRLJuBk3vwDkz19xd7GHP5NjzfU6"
       },
       {
         "kind": "deep",
@@ -173,7 +173,7 @@
         "tier": 3,
         "dbcTierIndex": 19,
         "totalFeeBps": 250,
-        "config": "F8bAgqzDrerGqbL9BRDQQSJraGTqXGjPmLstkpMnkqbF"
+        "config": "9x28g1QgzSBikfcVwSHBdVn2uYTaCpTY7cZZ6XPSq6vn"
       },
       {
         "kind": "deep",
@@ -182,7 +182,7 @@
         "tier": 4,
         "dbcTierIndex": 20,
         "totalFeeBps": 300,
-        "config": "GgasRgLhdTetxG15YLJXb7pCUDAUZuYd22EZdN5evYai"
+        "config": "FhboG3J9L9iVFuzcsDgcU4YtU84zvcwYdu35bNWLXZ88"
       },
       {
         "kind": "deep",
@@ -191,7 +191,7 @@
         "tier": 0,
         "dbcTierIndex": 16,
         "totalFeeBps": 100,
-        "config": "4hb9yaxyGfhM4FR7YrrMjovxsyeTJ4sS4FrVoFsVoqXs"
+        "config": "qPzw4fkzj7nP3oZyaAMv71DwR1pQCyQr373utrvdvs6"
       },
       {
         "kind": "deep",
@@ -200,7 +200,7 @@
         "tier": 1,
         "dbcTierIndex": 17,
         "totalFeeBps": 150,
-        "config": "C9kV5Afx7Gr9pD1SGjNJ8d9yEkKSdE5PhRV4FVT19q8Z"
+        "config": "AWv44B7KBCZFEYfEzQ3Y3TjG8mB4z1cfuQVDPbYB2hvC"
       },
       {
         "kind": "deep",
@@ -209,7 +209,7 @@
         "tier": 2,
         "dbcTierIndex": 18,
         "totalFeeBps": 200,
-        "config": "87gDyConCuc7nYR1hdVqjJkh3N8cFyxTZ7BSMpsfXQ2d"
+        "config": "EDEanFNgYZtjo7dx2AG6KtgitwMhQkZou7SYnexjpAKa"
       },
       {
         "kind": "deep",
@@ -218,7 +218,7 @@
         "tier": 3,
         "dbcTierIndex": 19,
         "totalFeeBps": 250,
-        "config": "AbHDCUoReyPjVTJbFPYWD8euTwNNUVnFhUv3hvC8o4K3"
+        "config": "ENjGNK87NmUfPkhbMdP6JtXb88u8HcKeVgFJkU2yLBWJ"
       },
       {
         "kind": "deep",
@@ -227,7 +227,7 @@
         "tier": 4,
         "dbcTierIndex": 20,
         "totalFeeBps": 300,
-        "config": "CAXhsrH6abbdaCcJSAYn2GuJauf63nuwvUdFsLtTSg2D"
+        "config": "A1Fh7E7hmaBiML2KWyyzcYmoAiVc8TDn2g7FJYSFXLTx"
       }
     ],
     "sched": [
@@ -238,7 +238,7 @@
         "tier": 0,
         "dbcTierIndex": 0,
         "totalFeeBps": 100,
-        "config": "GKnqXnmzMK6KvcaLDmLHDUgduCG7tWLop8nNLee4tYt8"
+        "config": "7wHRmC7RN2uZmyomC1HEJCz6o3XztCijPyzkWkBDvvPf"
       },
       {
         "kind": "sched",
@@ -247,7 +247,7 @@
         "tier": 1,
         "dbcTierIndex": 1,
         "totalFeeBps": 150,
-        "config": "HvTxqqtepUF46dYzcRGgE5foLa4Ntc9GVCrEYzjHMWma"
+        "config": "5tA3pLvqKGMZVUknVhaH7X83v2GQqwvdAmnrueuC7H5j"
       },
       {
         "kind": "sched",
@@ -256,7 +256,7 @@
         "tier": 2,
         "dbcTierIndex": 2,
         "totalFeeBps": 200,
-        "config": "Cz4VoxYfdD6spDjB7JrHB2SkF7DZV16LaurbYvfba2XY"
+        "config": "5jxLZ1y7AKHrPwQhjspr9jqJZatfHdKqbqpSoMrkq2C7"
       },
       {
         "kind": "sched",
@@ -265,7 +265,7 @@
         "tier": 3,
         "dbcTierIndex": 3,
         "totalFeeBps": 250,
-        "config": "HK8hbmgkFkh67sTibDeUSMbGAbAAGbqqHMHbHsenhTvD"
+        "config": "71RYnXgf93zLhyGECZ28BBEAJqqE2t3HhUzuGVNnBrHg"
       },
       {
         "kind": "sched",
@@ -274,7 +274,7 @@
         "tier": 4,
         "dbcTierIndex": 4,
         "totalFeeBps": 300,
-        "config": "C8z8kMwHq9YDUvasxwRN25VFBLcbNpx9AkgYgYNow4DL"
+        "config": "CmAi9Vjm5fPJr5AStgo4x3HYTQBvU2tpnqC3SGgxrcMe"
       },
       {
         "kind": "sched",
@@ -283,7 +283,7 @@
         "tier": 0,
         "dbcTierIndex": 0,
         "totalFeeBps": 100,
-        "config": "Frgus5pDL82iNefbWhQRfDHmiDCYF9fWZB9x4pKwpj7J"
+        "config": "8TNgGUQDc9eTNCzMr7NjBPb2LpezgVEPmYgmGWPMG1D5"
       },
       {
         "kind": "sched",
@@ -292,7 +292,7 @@
         "tier": 1,
         "dbcTierIndex": 1,
         "totalFeeBps": 150,
-        "config": "GTtkLgtC6qTTRRtgq3SFNytR3GCFBd8u5LSrx2mTBUob"
+        "config": "4oihqNxRtgNjqNQqV6Jqzuqbkmgy37isRs9zHnwyvFQZ"
       },
       {
         "kind": "sched",
@@ -301,7 +301,7 @@
         "tier": 2,
         "dbcTierIndex": 2,
         "totalFeeBps": 200,
-        "config": "HXWdbQ7FCxBhwtig7yAxpA9rPBh3u9RkvLvw6nVJfqiY"
+        "config": "Gp3Rq4LyBiFqUM8sWtjRWdYSenYxzuCZVbxWBnvTsWGc"
       },
       {
         "kind": "sched",
@@ -310,7 +310,7 @@
         "tier": 3,
         "dbcTierIndex": 3,
         "totalFeeBps": 250,
-        "config": "3bXRW9kTR4rUcUvjgkBXc1jVfzj4xn9qJsB7rLZPwSPD"
+        "config": "Z3Y6VXyPeszKSUWMQiWLJiiwBEUPX9BjtpWBqBvZLqR"
       },
       {
         "kind": "sched",
@@ -319,7 +319,7 @@
         "tier": 4,
         "dbcTierIndex": 4,
         "totalFeeBps": 300,
-        "config": "AqXFgzArPNzQzPBbJ3JPzvszNgZYviWhfUBLVCmWDfS4"
+        "config": "Bktim9ZpopyaVptctkYty1b6t3E7paENX3wfVn6CHR8p"
       }
     ],
     "deepSched": [
@@ -330,7 +330,7 @@
         "tier": 0,
         "dbcTierIndex": 16,
         "totalFeeBps": 100,
-        "config": "HmgFWXCS8ejFkijerNsZLRADeqLPBURSkHzX8LhWSeDS"
+        "config": "FUTqtjxvAVgkd7VpMgAbH6Jyn1mVevTxiYUB3Qs6cgZt"
       },
       {
         "kind": "deepSched",
@@ -339,7 +339,7 @@
         "tier": 1,
         "dbcTierIndex": 17,
         "totalFeeBps": 150,
-        "config": "5okGfG1Mk5YLj66U8o99gdVgdKcUr1AuCigSqiBHn37j"
+        "config": "6S69braNvnsxagocbuE7bWaR8RfZSGaJPnRvED3Ggqy6"
       },
       {
         "kind": "deepSched",
@@ -348,7 +348,7 @@
         "tier": 2,
         "dbcTierIndex": 18,
         "totalFeeBps": 200,
-        "config": "2GN11jxhuW13aQDcifXv2XqqhiM3pgXiwHZLTeFwCw8Q"
+        "config": "2rkiAbRJuSFimVbaBkNpWtgGjELprbKbMoLSyGvMz6hY"
       },
       {
         "kind": "deepSched",
@@ -357,7 +357,7 @@
         "tier": 3,
         "dbcTierIndex": 19,
         "totalFeeBps": 250,
-        "config": "GcioeSSsjWhWXpZDjEf7qmW7Z9KHtu6k3dEyddrctuse"
+        "config": "76XDXD9sFyT18sJkBMKKRzFTZP85tLJSJ2QfSVu9fTEr"
       },
       {
         "kind": "deepSched",
@@ -366,7 +366,7 @@
         "tier": 4,
         "dbcTierIndex": 20,
         "totalFeeBps": 300,
-        "config": "CSE1wGrq2CNurSXAMxBbW54NrodVDaGXKqp4KQYKzhHp"
+        "config": "7YzGd56mtjck3JN9MhzZihdYYzpm8gj6N6J8eT21BeFb"
       },
       {
         "kind": "deepSched",
@@ -375,7 +375,7 @@
         "tier": 0,
         "dbcTierIndex": 16,
         "totalFeeBps": 100,
-        "config": "JxZ8yg9vwcYGS3LX6gYaFxJRReUxRX1AnoVZSNrvLVW"
+        "config": "mJCVSetDpRGTQ2Pp1jyFPnRwEiq1FPz6WeXUcaGX3jm"
       },
       {
         "kind": "deepSched",
@@ -384,7 +384,7 @@
         "tier": 1,
         "dbcTierIndex": 17,
         "totalFeeBps": 150,
-        "config": "2La96NB7JREAEkvAqugBj5W3SaGFJgWtA9k8k1d5zC6U"
+        "config": "yHmuZGWNzMZ4GdmQf7KefzGGYVqrmiHgZr5SQoMS7K4"
       },
       {
         "kind": "deepSched",
@@ -393,7 +393,7 @@
         "tier": 2,
         "dbcTierIndex": 18,
         "totalFeeBps": 200,
-        "config": "6N2NRTEgHXHxrx5JLz2roNDsz6jaGyGKfmEMKBeoqPGy"
+        "config": "65Se4XvdbshtbhLvwXJiqw5eykQW2o9WCcbKjTEUaYEi"
       },
       {
         "kind": "deepSched",
@@ -402,7 +402,7 @@
         "tier": 3,
         "dbcTierIndex": 19,
         "totalFeeBps": 250,
-        "config": "Ce9bMyyY7M2X3jKVs1epdYzRi7TMRXj3EJs73UryAjkh"
+        "config": "EsVisx2PLrHQzFwKG3aZmjBDBt3rZkCZBZ8Fs5Ntb9ve"
       },
       {
         "kind": "deepSched",
@@ -411,7 +411,7 @@
         "tier": 4,
         "dbcTierIndex": 20,
         "totalFeeBps": 300,
-        "config": "3ra8HNVdcsZr7q8H26CvSrZ6Vx2SUXK12uXBeExM3Tgj"
+        "config": "9swxFoyryUBwwqQDwWBrNBK92TmHibvqngwwoo24JnaY"
       }
     ]
   },

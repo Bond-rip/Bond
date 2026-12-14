@@ -59,7 +59,8 @@
       "createdAt": "2026-11-16T08:47:38Z",
       "createSig": "2yz3oY8KX1dqqUnw82ADY1jWm47F3prsMUtpQ9VnaDCuFv7PNkAXkbz4yvA5F7geX8Ghrn7UhFGfyRtzAqH3Z9nR",
       "registerSig": "4zbjua14YorMikDEvfUWUr6p5p8tNQdveaJEdKguju4iAPPx45yypk53dDRLesi92or2HZm39tZUA4XzjnoBiEAc",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -74,7 +75,8 @@
       "createdAt": "2026-11-16T08:47:40Z",
       "createSig": "4hxQCRwPMbokCtPZqm9oRaCM2U7HSYBer8zKNLRW2Dd1zdeYMP99gHcMMC6ENFFiUDr46ThwrP79NfiwxtSMDZ3R",
       "registerSig": "gCJh28Vf87BjJGgcsEVdHTqnyAdZPn8soYuQa53TfThP4yPSHx4Y5u3pQUtgP7C6CxuPb3KDV4wCoMrs3oz5vrJ",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -89,7 +91,8 @@
       "createdAt": "2026-11-16T08:47:43Z",
       "createSig": "63amQtyqhCUr7A9mND5qMWxdVsdyQPYgQyZ8R6JnEA4J7fnMETzpq9FRMR6Q9gh2x7ui8ew7HpeUuDn9Z2FyDD5G",
       "registerSig": "5tBKVSX7FZwd93YKA3R5pLuWE9SAfwgkdsJNe41NAuuXSMRhEP1iVBDJgnS1xc2d8tHNBwfziFGYkedkQWNrLhoE",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -104,7 +107,8 @@
       "createdAt": "2026-11-16T08:47:45Z",
       "createSig": "2saUe5QJJbLHKsp75ug1sp6jsnJPyk27nbfwPDbTUWuzYWtnsvYES3AFzspDq93jQJNbwxiNoSYngRr2zwngkFpW",
       "registerSig": "55SA8cmyaFa2YvnSbZYj7Dj4tNPyVFCHi1d3YYuXMPb2vnfz8K8Aa3TeMfUxaNw23nrd9B4B8BpJT3TZFq9NYRC4",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -119,7 +123,8 @@
       "createdAt": "2026-11-16T08:47:47Z",
       "createSig": "3SEp3PvnGJJeL7mrz9hpjaqUR9eRDDVaE7wTegn1nqYidbfsm153U8jjtADTbiVi6n89c19RLxKvAPzAYUNuhB4R",
       "registerSig": "5GVZ8p4JsfFHMbSa7DEz2uu79RGTJDs8riPRuMSpgsyfJ46Mt1eoyM1AuZ8Jico5cFZvSTiBVfBxqBJ8YKbby7PG",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -134,7 +139,8 @@
       "createdAt": "2026-11-16T08:47:49Z",
       "createSig": "4YbNd9A1rVsWFshurNPZ9YKim5hnBMUFhLdABhbGbsG9jKkCwtkUBoFx5gPoDEUq5PPo9Li2kvPz5RP3EHfv2NiM",
       "registerSig": "44eL5z7qK7iGo7T4Jonp3eZJjCAjtp7mZWFCTJw3ALgZgxZZznGcgQ3zfyhmf2nF53M6Xnmx76zbA1xrWW2ykJgp",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -149,7 +155,8 @@
       "createdAt": "2026-11-16T08:47:52Z",
       "createSig": "4yL2Hp4oMm987W5W6R63giqJn31VxrgQD26CsAkkVKTQ6HSZ4jh7inh8qT16UxA26pDHDRhyTJwEUip6ok2RdeFZ",
       "registerSig": "2QBh4Rd9aRjqY7W9GMJ6RJ9sUWPSxrNCCQnF7q4M9K1SsjCCDCHkFuM9Qi9Kxsi8Qd1J7tYxkuikAUa2fvLJxMo6",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -164,7 +171,8 @@
       "createdAt": "2026-11-16T08:47:54Z",
       "createSig": "Yb8nhxxtNRRYq1RvHTDRH7yP5YpSYHj3BC3Ge965fFor6ouWEunxMVpq4LrCciUbnVS18S6PTsEVksgAJNtf7UK",
       "registerSig": "5UKvSC2MwGWCYgZnsDqXWDh2DeeAepXsYrDyHTpvgAojXQRDN2SvwPYibi4hFVdeqgrGuUdPpLaoRMpJVgeRkPbc",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -179,7 +187,8 @@
       "createdAt": "2026-11-16T08:47:57Z",
       "createSig": "5YaVdMtdqdvqRkk6ThrXkox5Ezt3A7X3bDsjvXaxNkSpuDYK9uZwqj9wpgqhLt3YLgqz7Y9d8cU4MDcd6AG8PRMR",
       "registerSig": "3wZwLBLTozcDnmy49Ux5AoEH4ztMTAzZ3F2RPUcbLKjdaKvxWR7TjfZv8oVoDHDQuND1mwJvDgJTHTBvrTKsrjqs",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -194,7 +203,8 @@
       "createdAt": "2026-11-16T08:47:59Z",
       "createSig": "4AKyDymkhxeKxHB5BE33JtiUDQFyatRxwT2XkaS27TzwCF7nRcAe7aecTzTWN2SK9pc4xRqH27ss3JqrfzZoz1zN",
       "registerSig": "3Rap9CJjq81GEiajJZxdkJ1ojfZUx3iLP1hmtAzHch2vYqVE6V8xmsJAfzWFjhG6k3SweorvEtXr1eSxkNwB6oxn",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -209,7 +219,8 @@
       "createdAt": "2026-12-09T20:35:36Z",
       "createSig": "3m5P55ceKwR99XpSkuLdAYMVRamFrTG37QLGpmBn78eCY5SbDhBeeJEuYoipfyNfoHE2k6MHRbRQJEDMxy6n9y7T",
       "registerSig": "4jBKY3yYWEF3C2mLm58kJVJJFpfjW6gUDDFAZdzWEsRH9Z1xPRSYUkgQtDB8kQE4YG7tsViHuvkCfd4PvFXRHURF",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -224,7 +235,8 @@
       "createdAt": "2026-12-09T20:35:38Z",
       "createSig": "51Dssr1x9ixhhEhUGJfDf526TaHi34tJoVMKCGvjwmjtmuSDr1kCLjiadk1UD4z8S2hLxhLt1L3cRPh4J9CckspD",
       "registerSig": "5S9PqU1iHmjv14z6ZcuyGHHfFiDyiWcXAC2ka3MPy7qrwX7Te1RsNn98jmvFuHpbDvHjcpWh3iPuKwgYcX8n3pJE",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -239,7 +251,8 @@
       "createdAt": "2026-12-09T20:35:40Z",
       "createSig": "2HyQSHaWZXExdHTaMGw5JNmQ3nSos2erCqdYM6uuCiqzvDKy7bAyyHJSujCAvogwnksGb4mzTK1UgDW5cuEH2nXY",
       "registerSig": "2a18LdwFmp6HCoqg16ExTQc8MWdbzR5rN7bU197t2F3MYn5v7Uamra5LYxVcNEYt7Am15DNC7QrjbLNP41eJd8fb",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -254,7 +267,8 @@
       "createdAt": "2026-12-09T20:35:42Z",
       "createSig": "3DBWAf5yCojma8rLqYQwGjffZvhSMEYLzf6dK3shkfcCmcfdKjjeEE972oi3sw2LurdnPYJDEGRjYGo5hbU94t3M",
       "registerSig": "5UCMJnrpiciMFdtoNM58bzL5xV6VtK2wqNnzM3ZB6YLfz1bRztqjKamP7tMAReZhszyVWG2RKEWBs67GkwEEkPFR",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -269,7 +283,8 @@
       "createdAt": "2026-12-09T20:35:44Z",
       "createSig": "5rBJ6ghFJBx98Biwwrs51mxKRQvui1fxuvSKWiqqRBL8T17b6CyDp7ZyrVdpiZVd7budxEgDsSg7vmrnkzsh8xjk",
       "registerSig": "njF6VnCmifbkwGzAkgv4prATwHcFrr3AmdkhgiuogdzZLeGMShn2buywCtJVE2mxEfDWnZRey7GDUUpnCexX5qY",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -284,7 +299,8 @@
       "createdAt": "2026-12-09T20:35:47Z",
       "createSig": "2xBzW6kYjnpcDzrSvCaJ5CEqPkFv2ynTBenEuqcwQ3Rok4Cimqhe3aYviDGwq21RZRQ7CM3hdAZWSRvrKUrxXJEp",
       "registerSig": "PJg7kW9uyHZEtGdpAzcmN2LjbnPjpzRuoqDLAH4aNo6cgxNFKyfBa23GVKqD2FVjHN6tHuXcrgncVRm2jNEASPj",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -299,7 +315,8 @@
       "createdAt": "2026-12-09T20:35:49Z",
       "createSig": "9rbWNx9XNEPkftN47DfjM9XbZg212qq7mAGnMeXaAsqTxew9bNVcBroXhhhRPT44GnEgkcQ8q2J5zzsZSSme7bS",
       "registerSig": "5HnBARWhxVCuqpKNieuh6vdAGSQ1qT2HHjKKiRBMZw7bpFC3Q9puTUcZKCcYWNyqb82AETASz6LraEaRiuyjgjyr",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -314,7 +331,8 @@
       "createdAt": "2026-12-09T20:35:51Z",
       "createSig": "671QWFzH7HUjaX8xPdLPZmrMUyKtxbgED52aySqzffcNgFyW9ceXptoZcHWf9oQHP4dRn2HUvZR4sHP6sVM4em2j",
       "registerSig": "5eekwvVNy8ziE7v5PPcEkGf92EkYdhn7R3N1gbpL1hLZ3rswCfxEJpYjEFwtEYskRNdHpUuDK7ovQc5rLib3zLdt",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -329,7 +347,8 @@
       "createdAt": "2026-12-09T20:35:53Z",
       "createSig": "3ymh6fVnyNSdzaGzynHMEffzV8NscxDZoMMvFe9MyfaZcdmgmT3a1eeB4ioMk2VfocSnsNM75xkcQKL8bsF7uUoQ",
       "registerSig": "2mQbPP56HgqHgFMcLJZZvhq6gp76pZukZAS9FFzoC1CCbNyDeTcg1Hum6mRTfPA5ms1XsAESou6AbN6ReqUCzWm2",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -344,7 +363,8 @@
       "createdAt": "2026-12-09T20:35:55Z",
       "createSig": "2vTi1Msq7KrMgJASfi49pWD3KXWc27RiVbjAjgoLtHn72GsUiiu7WRRV2brFUAtNWDXdJexp7NHvgRrabPToXWH4",
       "registerSig": "G6N22RqfaK7HHc23ST1mShViELLynCy3oMrtZ2tCN434joDxjDSVHA8UtS3RGoU1SxXjooegN7zwkcL77pv17zL",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -359,7 +379,8 @@
       "createdAt": "2026-12-09T20:36:13Z",
       "createSig": "4YAUka63pekFMFay2FMJp49g3CGG8dMSfEj7L3hz3bSkPFfSCUTLY7BH6XqsG3CcAkm8fMncfVfiK3NSs1szjhTg",
       "registerSig": "WCXURX6QdzRN96vdwxN8XapdKnk6Lz9E8euQkRxXSGQLYjDmtxgGZrQS1FNuFHnDsogwQvMoqcdguDMn8NFFvrH",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -374,7 +395,8 @@
       "createdAt": "2026-12-09T20:36:15Z",
       "createSig": "2cTyVpaNsUb7SRBKKn1DbhsrKZMkkSAN6uJs4rsGUbAYvapWhHkWSgJAbn2TQU3qM1wYmR1csDRn3GCFzqADBCTg",
       "registerSig": "2TKFJqmFFfaMgg2fcD1EscddF4th4q5qBwqmHbjFYrD9HbPcUbJVyXGhoNZd2GWhhM5SRkzgeKsmkrjAnATp1aa2",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -389,7 +411,8 @@
       "createdAt": "2026-12-09T20:36:17Z",
       "createSig": "4EPjZTvKwish3iniojHzoh4td58k9dz9ZMWc2a2G8XJ4xF7nhJNxeT5RRmuhWQ8Mj1Dxp2k7cnvN25xKzs7Fcyzm",
       "registerSig": "5CPFt3nVpujmTnFjYz9ZtQzwgCGdn6whmKodQ4rY48YAEULRCumrdgAd8tT4envFDm76k5sna4wqCx43SZHkskqX",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -404,7 +427,8 @@
       "createdAt": "2026-12-09T20:36:19Z",
       "createSig": "27LV5yh3HZfVK4feYU6VtUqjSND89wAPrBwYcC48gg83nY8JPzVpJFCovTjUpka57PP8AqaznNReN1uMnmtPMJpP",
       "registerSig": "5MVhLbBjnaVJLYa2ku7mXm6RzQLt93xeReMX4WcLVEjB8CKEpA6DSWtWw2oGZKxHzzxKVep4u2GCkJs5ZgR3Cnr6",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -419,7 +443,8 @@
       "createdAt": "2026-12-09T20:36:22Z",
       "createSig": "267w2KEnWse4YhbquPmDUoUP6qnmBukgufZFsENtJNm4hB9fkjGTsE8HeL5ieELmR47t2yapqgG5UhQbDc9VMfmW",
       "registerSig": "KSuk9Fek5sHFzLFtehJcQh2YDB9td8Vzd9Rp3nn1cjpE6RZouZoSXpysAR2zjNvqUZ9Ef3D74FByedc1Z8cerbW",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -434,7 +459,8 @@
       "createdAt": "2026-12-09T20:36:24Z",
       "createSig": "2vZrGyRgXCmCzRZJeBTy2JXmdqYvVumrFstzX8ygsKU98tyWR2UnnDbGvQFvJ7yAqUV17TNGjwtyvcfmEv2rErH5",
       "registerSig": "3dQCUhUrv8pGwddTzLWAC2s5uS4dpN5LZh1pu1PJFx9FxgQp4KoA35amS8FNFszdDnVdmekKbxawR9ZXsFqtBeRV",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -449,7 +475,8 @@
       "createdAt": "2026-12-09T20:36:26Z",
       "createSig": "4dr7kUjVCqyXZcjgUm3nHUT1rr8So5KB4b7ysjsZbJfUGLhADRkSkaQwKc4V81JpnTiLszazQc4JB5rrqTfefkio",
       "registerSig": "57WjKfR3TKN3baAGZ45JdgYfV57MZ2i85ABxBFFXsKxb9xPJBQDB2SU3f2MvPQEkxVDzCSa3fv7hKtot84ySpvZp",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -464,7 +491,8 @@
       "createdAt": "2026-12-09T20:36:28Z",
       "createSig": "5g2RswcNwgLWfz9dZ183TyFbgCc7XnoaxyewSHHciZ8tMET5fMQ5n6aUKT9yyDNGyajm2oQXKP55ik5kUBm6KX1v",
       "registerSig": "329xhib16HXR7fyZSJeJeb1vfvA3BKLzrRsMLmNsfq7maiTupBYwFvWLaAr2BATVG92pw9rsnFuSvGmBTZps8KqF",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -479,7 +507,8 @@
       "createdAt": "2026-12-09T20:36:30Z",
       "createSig": "3iZ4Qts549zXwAWUXmyVE9cuzyMCfBudm3rw3Na1rHW22LSRgJRBaqZboWedRWSoJpn4d24VgusxUhH2NqSsGtho",
       "registerSig": "3NFeWCsAjpc4wHgPYEERH12waDk3U2o5LvMY7pFzwQNSWKiSuDHJCdMs33Jg7wjKDAaeGZBvkUm7mDrca7LAH2E2",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -494,7 +523,8 @@
       "createdAt": "2026-12-09T20:36:32Z",
       "createSig": "3NKwMrd3eD4V891CCLf6HKcJYzzAzs3DttSFPExTby32BRtwF5VNxQhkph3t85cQ5Dads2MFsHAjYZbMZdCTjGbd",
       "registerSig": "2GM5K4853Z5jbhv4P3iA8bCRwzgemBGyieisx3YEMqfjUKjNRjVRtCMx5XwoCEDc9SUSRehFjphq8qHVPanWno6u",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -509,7 +539,8 @@
       "createdAt": "2026-12-09T20:36:48Z",
       "createSig": "3VZUYGBFD2tcRhQpWBFjN5U6SFypksKfRxQRkiT6dd6VH8CbobSZzTBAYvXf51fH4KNXcDPi4cHhbGLtQUhn6Wr5",
       "registerSig": "ckswMjw67FNdTRJMQZ5pv9B3VqNPB1E7cyZySWhoZgCKNZhh7SCYQu3TbRLUfDHSZkz3EWFNZmq2ZEK9QcjTquo",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -524,7 +555,8 @@
       "createdAt": "2026-12-09T20:36:51Z",
       "createSig": "42HMz22x8CbUsk6jy6hLiUhmA62J53PgoSPpUiY95j77QKWTSLEbmsNREeUeitkf7sdyfW4Q2BoLjRYHL7v71kim",
       "registerSig": "5zGxVArgkR3JteoddM6nE2Wu59Yktpk9L3CRoRRVqAt7bqwsx8D6E1G5pxfYYZaeJYz2ER4YJxFx57M7vDdBLtnG",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -539,7 +571,8 @@
       "createdAt": "2026-12-09T20:36:53Z",
       "createSig": "262zLwCUsoBrvywMyqm2zXWoBVbm5JEjNkUH88VpeNa8cSW9qJvJwJo75p7gcHfxVjbRPQMprjbSij6eqNrspTEP",
       "registerSig": "4aAhkTPJZ8KBAY3aT8cyHCgHWx2867HuVrnH28UCkhqkaRBzsJz8wKSgmGxzyRdxjnSLPrkhandg2MZzLkBJTQPh",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -554,7 +587,8 @@
       "createdAt": "2026-12-09T20:36:55Z",
       "createSig": "5RvJdpXkRpXPwTkxe7AFCpMsLnHLA5Ktb716AB9m1GCTaTmTdRYArPfmM6sWkSmM2z4EYQwz4Vx4jsskWyLtcYH3",
       "registerSig": "RLdcuoCeBvgQs5P6mtJ2ykXXXqeLRwYULJspAbPYDdwPYsfmZiu194kE2jrDgjNL8tq6G3FNV3LL8xHM4uCHoEt",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -569,7 +603,8 @@
       "createdAt": "2026-12-09T20:36:57Z",
       "createSig": "9WkZLef2jzYsJgGu7g23qEmywVBPvAQ3T8mYB8QABuU4C5oTw7kKjhWpFcH9PavCzdjvq3rHA315SbbMEZBxVjU",
       "registerSig": "6GAP4zvWZXg8jLpen3VorshuvRqkQN5opcqbYABoEcrHo5srdNSxwPsSj9AU1wfJbLq5tPHuF6vVeAYymv6bFrz",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -584,7 +619,8 @@
       "createdAt": "2026-12-09T20:36:59Z",
       "createSig": "cQfKVSt1A2Q4nnpsNPFb7H6RambPXJHfJW7Lf1kmHoTX6piccaeJczPC3ZEvMDhhmVVXTVzbo9zFus7JGmNL5eF",
       "registerSig": "3jSNXdTNhG1tR3J9ZwKyXTiFDbbHgMoRHqdWQbyV7fjqM87p9DwkwC6Ko8p2AUrYNxtSeaGHS3mAv7fwL15Uasmi",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -599,7 +635,8 @@
       "createdAt": "2026-12-09T20:37:01Z",
       "createSig": "3eDM1Z49QYs1uAxhvpCBDwzLud8ZeaJynNpsFhRpvTKe3at63mzE2Nr5Jj949UcHoZSh3KqHdeMQ3rzrJUSZ5pDn",
       "registerSig": "4dUCxMYJv7HE7ynUAZj7oyLCFKzzNzjM75PqTsB6AvuQ33dayAopLjAogovV3pePyt73zyPU7oqDUM5WCtDf2K6V",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -614,7 +651,8 @@
       "createdAt": "2026-12-09T20:37:03Z",
       "createSig": "2H6xyXSrNj9CTD3oJjSNJD5HvjFhM85YXEhzZE9t7Tt6K4USa6tKoy5cav3izx4YKe51fzc9otpndVEJUDEw6js6",
       "registerSig": "2abt3K9dKyC5m5tHeTcKFocjxciVsgX2THjuW65sgAh1P3bsAFJGa1ZxUeV6z6NYyghRWe3BFSHuoPknFzqxU8KM",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -629,7 +667,8 @@
       "createdAt": "2026-12-09T20:37:06Z",
       "createSig": "3JtziGGxMuJFrjDk7B7vbFs7LJyHG1ejHe5oCK8CvLtD2CxnQFcpxjcptnA3LWDKi5QG6bePdaS6zbTsKFDxFXd7",
       "registerSig": "2hkZoPeixn54p5vgWLWKKhNk1m2H95R9UrSUQ5G2q9R3bM3f5PjJsw6TheXcYByPz8NhA7zi82yaJSx8ro7dGpch",
-      "status": "current"
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
     },
     {
       "venue": "meteora-dbc",
@@ -644,6 +683,567 @@
       "createdAt": "2026-12-09T20:37:08Z",
       "createSig": "4FcMywciZDbY2BecuB1a1am8TBWfxaYAQDpMUWPkTeJd6bwM9AUoMYGa2efDpcNGJqPPZZeKRNwws3oFqMxEijt2",
       "registerSig": "3ajKAfheKwQhF517DxCKaXzCpwzTWGtMYkohCtF2CM3idAWpb4vF1CRB5uC1ydWBZcNE7mC9V62uXmEQm6irX7M7",
+      "status": "superseded",
+      "supersededAt": "2026-12-14T06:38:17Z"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "normal",
+      "split": "elastic",
+      "pair": "SOL",
+      "quoteMint": "So11111111111111111111111111111111111111112",
+      "tier": 0,
+      "dbcTierIndex": 0,
+      "totalFeeBps": 100,
+      "config": "43dApJzJPvMqXAZhvukbQuJNVdCWSXGZL158LY42AczB",
+      "createdAt": "2026-12-14T06:36:18Z",
+      "createSig": "258smVjkAeDTRnenzYq2JE8uurNicB9CErC8NGaDsas7dsJhcNaYzoMPZWcRVePXDLdSyxu184GQhtoEuwTqKMWK",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "normal",
+      "split": "elastic",
+      "pair": "SOL",
+      "quoteMint": "So11111111111111111111111111111111111111112",
+      "tier": 1,
+      "dbcTierIndex": 1,
+      "totalFeeBps": 150,
+      "config": "54ByJumtgCeEQYa3NotH1DwwR2f6BGatV4M4Y3n8Gmsf",
+      "createdAt": "2026-12-14T06:36:20Z",
+      "createSig": "QyYTwhKvmVjk8cEqfyjhkofTSC2CftdgZH9MmjvPvjZWVZvdvdDcpTNCnWuTSeHrS915pYHSjitZ2iKyhVnXYWU",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "normal",
+      "split": "elastic",
+      "pair": "SOL",
+      "quoteMint": "So11111111111111111111111111111111111111112",
+      "tier": 2,
+      "dbcTierIndex": 2,
+      "totalFeeBps": 200,
+      "config": "FdFhZ3gCzyNmBX84fyDRtP5vT5f2pLZwm2rcTHksAwrb",
+      "createdAt": "2026-12-14T06:36:21Z",
+      "createSig": "3ndy4sKtTttb5vMnxDJhamRfJSpkmzPtVpooxcWeQA7tdtHsnPJtLyzf7FFpYveQRic5Hbk8wbTVqcUCthNBqLGw",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "normal",
+      "split": "elastic",
+      "pair": "SOL",
+      "quoteMint": "So11111111111111111111111111111111111111112",
+      "tier": 3,
+      "dbcTierIndex": 3,
+      "totalFeeBps": 250,
+      "config": "BT3v3od4WnsPF6woA75adXLUbbDhmKpXTge4D2NR3cFh",
+      "createdAt": "2026-12-14T06:36:22Z",
+      "createSig": "zTuzXbSAhM2CFLzk6RjEv9um2h7pZAtrpUBibZoiX26H4pRgUoncEcZ1J4uVNBgereDmffdiVJPAfVAxD64FH8v",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "normal",
+      "split": "elastic",
+      "pair": "SOL",
+      "quoteMint": "So11111111111111111111111111111111111111112",
+      "tier": 4,
+      "dbcTierIndex": 4,
+      "totalFeeBps": 300,
+      "config": "AgWE2iGA128NX7FNAceG1uW1F2Q4Kkhq1UfU5oY3DyTZ",
+      "createdAt": "2026-12-14T06:36:23Z",
+      "createSig": "3Ewhoy6JTNzKdwGgc3L3TfXQHoUqsRxMhksg6UtP3XYabcDNFTnqgyRKCLWJtm2AhYoGAC8BXx2Gn2vuki8hctbK",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "normal",
+      "split": "elastic",
+      "pair": "USDC",
+      "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "tier": 0,
+      "dbcTierIndex": 0,
+      "totalFeeBps": 100,
+      "config": "2Hgx4zmvpsu3bKhtebXiR2vfCgmXLCdyYpUA67Crf7ZB",
+      "createdAt": "2026-12-14T06:36:55Z",
+      "createSig": "otF8fGEoCxxubH4v3EsGpughUfta4Hv1wzUnK9F6kATCorA2n8PTXxKdaTGxHfQPzYqdkmfPxeyapPSHDF6YBWn",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "normal",
+      "split": "elastic",
+      "pair": "USDC",
+      "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "tier": 1,
+      "dbcTierIndex": 1,
+      "totalFeeBps": 150,
+      "config": "8NkkrVzkhDeePkjji9SHBrqXTtU6kAvsbbuAKpJ1PduZ",
+      "createdAt": "2026-12-14T06:36:56Z",
+      "createSig": "2NBkxfX9FL6Q8JapD5DbkRQUhLpwtqN27kR5C2zFfmbJvk5r8zUsDvASBbJ3FLhP7Szzeu8KFQwtLXFzvqwotG4Y",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "normal",
+      "split": "elastic",
+      "pair": "USDC",
+      "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "tier": 2,
+      "dbcTierIndex": 2,
+      "totalFeeBps": 200,
+      "config": "8o2x3JbE3J4PkRtxBizko3CC3NMyJQLGraiHDT7hamLk",
+      "createdAt": "2026-12-14T06:36:57Z",
+      "createSig": "64i3HZViccmq5E7xdRafGNrDRUXsb5zuRZHLBozhueNfe3rgj74G8WzhUcULJZ2gLvZHQzbNYQupw7CCWZS4123R",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "normal",
+      "split": "elastic",
+      "pair": "USDC",
+      "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "tier": 3,
+      "dbcTierIndex": 3,
+      "totalFeeBps": 250,
+      "config": "DMrfEgZycGrPe8hD8NszPWEYfgHqQowdWTfAo14AbwdF",
+      "createdAt": "2026-12-14T06:36:59Z",
+      "createSig": "3ugLF2gNUZdGbWye395nfMMfwcYqWYwdeEtDGwtcEetp4V7TGWi2f9BSGzKFubvntW3jSExQqYQtgBUyiWQCgrUe",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "normal",
+      "split": "elastic",
+      "pair": "USDC",
+      "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "tier": 4,
+      "dbcTierIndex": 4,
+      "totalFeeBps": 300,
+      "config": "8jWWw8xYM73D9Z1fAy6iFZkckmR9CE7pbBqqexoqk9tP",
+      "createdAt": "2026-12-14T06:37:00Z",
+      "createSig": "3h2giweQVXi47JJTx3wYUWSzfoQJaYDnStmU6U1U2NvFs1DEZVMCVxtxhv5hgwkDhfgQxCqSpMQ2euxZNEzC946n",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "deep",
+      "split": "elastic",
+      "pair": "SOL",
+      "quoteMint": "So11111111111111111111111111111111111111112",
+      "tier": 0,
+      "dbcTierIndex": 16,
+      "totalFeeBps": 100,
+      "config": "3cJ7VWdCeBJNdgS7SwRMLrdGiqbADDCCYscabJBrDK5b",
+      "createdAt": "2026-12-14T06:37:05Z",
+      "createSig": "5RP5f4yVxFGiFRnkxmfSdmS7Z6w9GBNRmmBfAiv69z4oEbRecMx4BwHcdKky9281gohLMxdyewHk7jEiTdBckDrT",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "deep",
+      "split": "elastic",
+      "pair": "SOL",
+      "quoteMint": "So11111111111111111111111111111111111111112",
+      "tier": 1,
+      "dbcTierIndex": 17,
+      "totalFeeBps": 150,
+      "config": "udUKBc7WH36TiyDkBWvEVk7VVjamYeAuFmRCAU33mQo",
+      "createdAt": "2026-12-14T06:37:06Z",
+      "createSig": "5iBQM5HMKVBUaiAZUD3Qd271TVe39XPn4nDCaKFKgYUXhoNwToTmAKtGnrNVqBBspaxkX6MEyTz5ZME65LQivHkN",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "deep",
+      "split": "elastic",
+      "pair": "SOL",
+      "quoteMint": "So11111111111111111111111111111111111111112",
+      "tier": 2,
+      "dbcTierIndex": 18,
+      "totalFeeBps": 200,
+      "config": "5PBT8CbpHSymF16WNRLJuBk3vwDkz19xd7GHP5NjzfU6",
+      "createdAt": "2026-12-14T06:37:07Z",
+      "createSig": "3FopCSaiTM6tBsgC5pZYD7eaAzRmwyVcgrBx6iTDSUtrwQtWnCYvqoRr4PzB9j1psqVfL1kjMLKh9FYHpgJ9s2jm",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "deep",
+      "split": "elastic",
+      "pair": "SOL",
+      "quoteMint": "So11111111111111111111111111111111111111112",
+      "tier": 3,
+      "dbcTierIndex": 19,
+      "totalFeeBps": 250,
+      "config": "9x28g1QgzSBikfcVwSHBdVn2uYTaCpTY7cZZ6XPSq6vn",
+      "createdAt": "2026-12-14T06:37:08Z",
+      "createSig": "4sCEL8GsaKtykhNzgKszozix8puDofcQ5vYSJsQyjM19wEZhAxgpCKaMCDnuomHEwieWf3mHid3c1SShUpniFzJC",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "deep",
+      "split": "elastic",
+      "pair": "SOL",
+      "quoteMint": "So11111111111111111111111111111111111111112",
+      "tier": 4,
+      "dbcTierIndex": 20,
+      "totalFeeBps": 300,
+      "config": "FhboG3J9L9iVFuzcsDgcU4YtU84zvcwYdu35bNWLXZ88",
+      "createdAt": "2026-12-14T06:37:09Z",
+      "createSig": "3cZsNN18GZr3QE7boYdsvnyuFQYTa4NpDDK4787Deu1VPfztLrNDzXVyJrPJy6iLxFrVWn2RApTj3xtAerVAUwZb",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "deep",
+      "split": "elastic",
+      "pair": "USDC",
+      "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "tier": 0,
+      "dbcTierIndex": 16,
+      "totalFeeBps": 100,
+      "config": "qPzw4fkzj7nP3oZyaAMv71DwR1pQCyQr373utrvdvs6",
+      "createdAt": "2026-12-14T06:37:10Z",
+      "createSig": "3xVPSv7SXfJxaVKNp6u3eVF17y8AHgkKVdnRvoCiCcYRC9zxdgPBGYK99uEEznXMrHctGJwHQnTPfVy8fvTzE3N",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "deep",
+      "split": "elastic",
+      "pair": "USDC",
+      "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "tier": 1,
+      "dbcTierIndex": 17,
+      "totalFeeBps": 150,
+      "config": "AWv44B7KBCZFEYfEzQ3Y3TjG8mB4z1cfuQVDPbYB2hvC",
+      "createdAt": "2026-12-14T06:37:11Z",
+      "createSig": "3npE4Y1tWu11k1KTezKv3qiFf5bmTWgMtX7SzVYKBaGywUKeMr5pyFX8FUvtkxuxa9YekDmBTW3CSoHcX2h7rkfH",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "deep",
+      "split": "elastic",
+      "pair": "USDC",
+      "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "tier": 2,
+      "dbcTierIndex": 18,
+      "totalFeeBps": 200,
+      "config": "EDEanFNgYZtjo7dx2AG6KtgitwMhQkZou7SYnexjpAKa",
+      "createdAt": "2026-12-14T06:37:12Z",
+      "createSig": "2c2vvKUSZeVC7LYPZV2rjUjv99cMDouqDwTdj6QmALPmhjqHPNcmGffpF6gXeTU9EFuJmRzXQFgS8Df4va7na4cp",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "deep",
+      "split": "elastic",
+      "pair": "USDC",
+      "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "tier": 3,
+      "dbcTierIndex": 19,
+      "totalFeeBps": 250,
+      "config": "ENjGNK87NmUfPkhbMdP6JtXb88u8HcKeVgFJkU2yLBWJ",
+      "createdAt": "2026-12-14T06:37:13Z",
+      "createSig": "3h8sx7XDq63YsUcFXXcXP1tCjxrFrNfh6D1L7R7NV838ufgRCjMevWY7eJu8asDwZZMgDgPyifczHigV89suS1U3",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "deep",
+      "split": "elastic",
+      "pair": "USDC",
+      "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "tier": 4,
+      "dbcTierIndex": 20,
+      "totalFeeBps": 300,
+      "config": "A1Fh7E7hmaBiML2KWyyzcYmoAiVc8TDn2g7FJYSFXLTx",
+      "createdAt": "2026-12-14T06:37:14Z",
+      "createSig": "51myC5aiF3AuTJwPp3kMZTJUuqfgcLBC2zfE8iCxhPTE99XadaFVa8p8ye2kkndsfYi8T44Y2vDzXAVYum7ndYeX",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "sched",
+      "split": "elastic",
+      "pair": "SOL",
+      "quoteMint": "So11111111111111111111111111111111111111112",
+      "tier": 0,
+      "dbcTierIndex": 0,
+      "totalFeeBps": 100,
+      "config": "7wHRmC7RN2uZmyomC1HEJCz6o3XztCijPyzkWkBDvvPf",
+      "createdAt": "2026-12-14T06:37:19Z",
+      "createSig": "5Ynec5Z9DigLJvUiZoRL8UqxTr5ja9nESNZEpiK5AJ2WKqmNiu56KcA3wZJtP5p2zQHwd6UJf7pMXsN47fZWBdEf",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "sched",
+      "split": "elastic",
+      "pair": "SOL",
+      "quoteMint": "So11111111111111111111111111111111111111112",
+      "tier": 1,
+      "dbcTierIndex": 1,
+      "totalFeeBps": 150,
+      "config": "5tA3pLvqKGMZVUknVhaH7X83v2GQqwvdAmnrueuC7H5j",
+      "createdAt": "2026-12-14T06:37:19Z",
+      "createSig": "Ei6L9DWPUq4VHPX93cTcT8tu4GbAYTj87LG7mv3KAgSBWPeWngGyuXMnRTywunNdDvbDswGsbx1yN4oxVGkDxSn",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "sched",
+      "split": "elastic",
+      "pair": "SOL",
+      "quoteMint": "So11111111111111111111111111111111111111112",
+      "tier": 2,
+      "dbcTierIndex": 2,
+      "totalFeeBps": 200,
+      "config": "5jxLZ1y7AKHrPwQhjspr9jqJZatfHdKqbqpSoMrkq2C7",
+      "createdAt": "2026-12-14T06:37:49Z",
+      "createSig": "5L1VwMQgFZRo5zNUApDT5nVmUUhRB7tQwWPUPDN6TJ2obcD45WoxUwhRhLBBoSSvX3VoezzPwgkfQ2yXVKVNCv3K",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "sched",
+      "split": "elastic",
+      "pair": "SOL",
+      "quoteMint": "So11111111111111111111111111111111111111112",
+      "tier": 3,
+      "dbcTierIndex": 3,
+      "totalFeeBps": 250,
+      "config": "71RYnXgf93zLhyGECZ28BBEAJqqE2t3HhUzuGVNnBrHg",
+      "createdAt": "2026-12-14T06:37:50Z",
+      "createSig": "4NjuqN9Abwa23C29vMiGRfoeZkJXsVZJT5M7ogf5aQBC6egmwDqHTcB1RBwbqH6W8ecYHbeYgSuBXRNMUETzEmQ3",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "sched",
+      "split": "elastic",
+      "pair": "SOL",
+      "quoteMint": "So11111111111111111111111111111111111111112",
+      "tier": 4,
+      "dbcTierIndex": 4,
+      "totalFeeBps": 300,
+      "config": "CmAi9Vjm5fPJr5AStgo4x3HYTQBvU2tpnqC3SGgxrcMe",
+      "createdAt": "2026-12-14T06:37:51Z",
+      "createSig": "2uG9aF5HQWGfHGGARtiuS8ph1tToUzbKjgNwqkXLwD5TKwzb9LyrxDFYcHrXLYch6SoLrSUJ3kyx6mGkjhzwS67N",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "sched",
+      "split": "elastic",
+      "pair": "USDC",
+      "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "tier": 0,
+      "dbcTierIndex": 0,
+      "totalFeeBps": 100,
+      "config": "8TNgGUQDc9eTNCzMr7NjBPb2LpezgVEPmYgmGWPMG1D5",
+      "createdAt": "2026-12-14T06:37:52Z",
+      "createSig": "4sQS3uWc2ftFhYwE2ud1dAv6H5XqBvJwuJKyw4HTugXVPShEej5xuGPiRZSykzowLEuyXEZPWs14Ub2zFVf8kTeN",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "sched",
+      "split": "elastic",
+      "pair": "USDC",
+      "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "tier": 1,
+      "dbcTierIndex": 1,
+      "totalFeeBps": 150,
+      "config": "4oihqNxRtgNjqNQqV6Jqzuqbkmgy37isRs9zHnwyvFQZ",
+      "createdAt": "2026-12-14T06:37:53Z",
+      "createSig": "YTahhKD19TYZG1ewxmJLWQQPhhoXAgojZvf6AqKFcPV6Zs8PhR85t29JTgYbPETbGyBynts5ePoL2V3N9Hq1AnL",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "sched",
+      "split": "elastic",
+      "pair": "USDC",
+      "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "tier": 2,
+      "dbcTierIndex": 2,
+      "totalFeeBps": 200,
+      "config": "Gp3Rq4LyBiFqUM8sWtjRWdYSenYxzuCZVbxWBnvTsWGc",
+      "createdAt": "2026-12-14T06:37:54Z",
+      "createSig": "65cXTAsUk9qA7eXJF3Uqz8BVNXCwhtR9m5KKDhTniH5dHieopHKjT1BdoTUCr1LFzZmFRpGLPvQRaytuywJi1rGN",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "sched",
+      "split": "elastic",
+      "pair": "USDC",
+      "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "tier": 3,
+      "dbcTierIndex": 3,
+      "totalFeeBps": 250,
+      "config": "Z3Y6VXyPeszKSUWMQiWLJiiwBEUPX9BjtpWBqBvZLqR",
+      "createdAt": "2026-12-14T06:37:56Z",
+      "createSig": "3dpK4qE4dqmfNHFumqrUCgsFLnij6j5MccV9pd5CQACEZHkDKLMArBq7PdjRrYq16M5iSovp3WaQHGjgKq4SoSJ9",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "sched",
+      "split": "elastic",
+      "pair": "USDC",
+      "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "tier": 4,
+      "dbcTierIndex": 4,
+      "totalFeeBps": 300,
+      "config": "Bktim9ZpopyaVptctkYty1b6t3E7paENX3wfVn6CHR8p",
+      "createdAt": "2026-12-14T06:37:57Z",
+      "createSig": "5NVDoLx6PF9boJEBZAC8Kn41dDWCuqCm1sEBWujoPv5xGhXs7gweW8d9TZSCfXCvRh7TKz9ebyf1cgCxEQGTecYF",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "deepSched",
+      "split": "elastic",
+      "pair": "SOL",
+      "quoteMint": "So11111111111111111111111111111111111111112",
+      "tier": 0,
+      "dbcTierIndex": 16,
+      "totalFeeBps": 100,
+      "config": "FUTqtjxvAVgkd7VpMgAbH6Jyn1mVevTxiYUB3Qs6cgZt",
+      "createdAt": "2026-12-14T06:36:34Z",
+      "createSig": "57hh4ENVdsB8nB4QXB2wT4Vsh6sxSQ9NijiV3N3zAkvKqrYPX45iLceqeq3udbjBVf9z9wbP1881ox65z61QyUQH",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "deepSched",
+      "split": "elastic",
+      "pair": "SOL",
+      "quoteMint": "So11111111111111111111111111111111111111112",
+      "tier": 1,
+      "dbcTierIndex": 17,
+      "totalFeeBps": 150,
+      "config": "6S69braNvnsxagocbuE7bWaR8RfZSGaJPnRvED3Ggqy6",
+      "createdAt": "2026-12-14T06:36:35Z",
+      "createSig": "3m2yhHfxxcCo5okJm4GoebbFnMgHvCPzyXLv4SjKWJvhFVoawP1PKciiyFf4qko7mvxnTeCzMo2wQ5TBKVYQKAmr",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "deepSched",
+      "split": "elastic",
+      "pair": "SOL",
+      "quoteMint": "So11111111111111111111111111111111111111112",
+      "tier": 2,
+      "dbcTierIndex": 18,
+      "totalFeeBps": 200,
+      "config": "2rkiAbRJuSFimVbaBkNpWtgGjELprbKbMoLSyGvMz6hY",
+      "createdAt": "2026-12-14T06:36:36Z",
+      "createSig": "Hca6qZ7XR1rVyotDuYwrBRuhSt58GSS2GTqhF3JfSz3BeykoDPtmnpDqM4zZRSrhhnVbPj3S8QqdMocgVEa57g5",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "deepSched",
+      "split": "elastic",
+      "pair": "SOL",
+      "quoteMint": "So11111111111111111111111111111111111111112",
+      "tier": 3,
+      "dbcTierIndex": 19,
+      "totalFeeBps": 250,
+      "config": "76XDXD9sFyT18sJkBMKKRzFTZP85tLJSJ2QfSVu9fTEr",
+      "createdAt": "2026-12-14T06:36:38Z",
+      "createSig": "2qSNroN4HB54rwM4viDyqpTk8q3zT85apJJqmaTyNgVo7jZjPQMTJsdScFDEeMbgUzPLyGtPaG6G322TNMS6pfT6",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "deepSched",
+      "split": "elastic",
+      "pair": "SOL",
+      "quoteMint": "So11111111111111111111111111111111111111112",
+      "tier": 4,
+      "dbcTierIndex": 20,
+      "totalFeeBps": 300,
+      "config": "7YzGd56mtjck3JN9MhzZihdYYzpm8gj6N6J8eT21BeFb",
+      "createdAt": "2026-12-14T06:36:39Z",
+      "createSig": "623mCMqQba27Mxtp8Hz63PQeATJEYXE4J5cCkD3GEDLzXKoVfxFUM5aSA7cW9tCH6qfDenDfcYKxcugoFtBPWvRy",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "deepSched",
+      "split": "elastic",
+      "pair": "USDC",
+      "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "tier": 0,
+      "dbcTierIndex": 16,
+      "totalFeeBps": 100,
+      "config": "mJCVSetDpRGTQ2Pp1jyFPnRwEiq1FPz6WeXUcaGX3jm",
+      "createdAt": "2026-12-14T06:37:29Z",
+      "createSig": "5xvn6vx19w6ftndY5egA3L9zfgnJBFnedRVcwj3Yg6uJfp77bh1fzmisvgBg1La2KqVPMzYqKNtCFGQAkAx2NUDK",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "deepSched",
+      "split": "elastic",
+      "pair": "USDC",
+      "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "tier": 1,
+      "dbcTierIndex": 17,
+      "totalFeeBps": 150,
+      "config": "yHmuZGWNzMZ4GdmQf7KefzGGYVqrmiHgZr5SQoMS7K4",
+      "createdAt": "2026-12-14T06:37:29Z",
+      "createSig": "fB9g5D1gAYviKdPrkzpnBaei6RuZNpGodsXqGTzaivSGQKhUmD3BccU9kDQytHSJFUdfJdanNymsEccaeEPFf22",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "deepSched",
+      "split": "elastic",
+      "pair": "USDC",
+      "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "tier": 2,
+      "dbcTierIndex": 18,
+      "totalFeeBps": 200,
+      "config": "65Se4XvdbshtbhLvwXJiqw5eykQW2o9WCcbKjTEUaYEi",
+      "createdAt": "2026-12-14T06:37:30Z",
+      "createSig": "cRbrCEX6T5d2d9CB3qfs9sDWU26JTjReiy9vrJp9yoB9Dqc8EG5EVfpttTa5Wp4K6XG4NMs2cmmxi6ZPG1WqVmF",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "deepSched",
+      "split": "elastic",
+      "pair": "USDC",
+      "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "tier": 3,
+      "dbcTierIndex": 19,
+      "totalFeeBps": 250,
+      "config": "EsVisx2PLrHQzFwKG3aZmjBDBt3rZkCZBZ8Fs5Ntb9ve",
+      "createdAt": "2026-12-14T06:37:31Z",
+      "createSig": "3eC29hbiPHB768LfdDcHLTr5o1ZSY4W59VMaoXeTWBm4ErUqtQt7zamsEfH4Gpq1fY667xeSWx3UNcmgNpye2xtA",
+      "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "deepSched",
+      "split": "elastic",
+      "pair": "USDC",
+      "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "tier": 4,
+      "dbcTierIndex": 20,
+      "totalFeeBps": 300,
+      "config": "9swxFoyryUBwwqQDwWBrNBK92TmHibvqngwwoo24JnaY",
+      "createdAt": "2026-12-14T06:37:32Z",
+      "createSig": "4bA8GyTxJUCuSjxdaDChZwijLXcCyTLKDwhZ7TJsYoTPe1DFEdrcsFb3F2hqX5vwK6xfy6PhHag9NNotGb97ouUA",
       "status": "current"
     }
   ]
