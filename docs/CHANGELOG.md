@@ -2,6 +2,10 @@
 
 What shipped on bond.rip and on-chain, newest first. Dates in UTC.
 
+## 2026-12-14
+
+- Documentation at bond.rip/docs.
+
 ## 2026-12-13
 
 - Holder rewards: a creator can send a share of the creator fee to the token's holders, in proportion to what they hold, every 6 hours.
