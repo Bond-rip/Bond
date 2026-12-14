@@ -4,6 +4,7 @@ What shipped on bond.rip and on-chain, newest first. Dates in UTC.
 
 ## 2026-12-14
 
+- Website and X icons on token pages and in the tokens table.
 - Holder rewards in any single token, bought through Jupiter.
 - External tools page: every launch config for terminals, aggregators, bots and indexers.
 - Elastic fee split on new launches: each tier is set by the total fee a trade pays (1 to 3 %), and the creator's share grows with the tier.
