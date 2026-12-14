@@ -4,6 +4,7 @@ What shipped on bond.rip and on-chain, newest first. Dates in UTC.
 
 ## 2026-12-14
 
+- Fee claim transactions are smaller, so wallets can add their own security checks.
 - Website and X icons on token pages and in the tokens table.
 - Holder rewards in any single token, bought through Jupiter.
 - External tools page: every launch config for terminals, aggregators, bots and indexers.
