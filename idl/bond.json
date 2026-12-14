@@ -5068,6 +5068,41 @@
       ]
     },
     {
+      "name": "set_partner_rate",
+      "discriminator": [
+        157,
+        210,
+        250,
+        36,
+        188,
+        125,
+        12,
+        109
+      ],
+      "accounts": [
+        {
+          "name": "owner",
+          "s": 1
+        },
+        {
+          "name": "config"
+        },
+        {
+          "name": "launch",
+          "w": 1
+        },
+        {
+          "name": "pool_state"
+        }
+      ],
+      "args": [
+        {
+          "name": "new_bond_fee_rate",
+          "type": "u64"
+        }
+      ]
+    },
+    {
       "name": "set_payout",
       "discriminator": [
         55,
@@ -6918,6 +6953,19 @@
         91,
         163,
         215
+      ]
+    },
+    {
+      "name": "PartnerRateSet",
+      "discriminator": [
+        253,
+        97,
+        77,
+        125,
+        74,
+        208,
+        16,
+        148
       ]
     },
     {
@@ -9935,11 +9983,35 @@
             "type": "i64"
           },
           {
+            "name": "partner_on",
+            "type": "bool"
+          },
+          {
+            "name": "partner_bond_rate",
+            "type": "u64"
+          },
+          {
+            "name": "partner_prev_bond_rate",
+            "type": "u64"
+          },
+          {
+            "name": "partner_pre_curve",
+            "type": "u64"
+          },
+          {
+            "name": "partner_pre_cpmm",
+            "type": "u64"
+          },
+          {
+            "name": "partner_at",
+            "type": "i64"
+          },
+          {
             "name": "_reserved",
             "type": {
               "array": [
                 "u8",
-                88
+                47
               ]
             }
           }
@@ -10103,6 +10175,42 @@
           },
           {
             "name": "quote_amount",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "PartnerRateSet",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "launch",
+            "type": "pubkey"
+          },
+          {
+            "name": "mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "old",
+            "type": "u64"
+          },
+          {
+            "name": "new",
+            "type": "u64"
+          },
+          {
+            "name": "creator_fee_rate",
+            "type": "u64"
+          },
+          {
+            "name": "pre_curve",
+            "type": "u64"
+          },
+          {
+            "name": "pre_cpmm",
             "type": "u64"
           }
         ]
@@ -12143,6 +12251,31 @@
       "code": 6609,
       "name": "ReferralNothingToClaim",
       "msg": "Nothing to withdraw from this referral vault"
+    },
+    {
+      "code": 6800,
+      "name": "PartnerRateTooHigh",
+      "msg": "A partner rate can only lower Bond's current rate on this launch"
+    },
+    {
+      "code": 6801,
+      "name": "PartnerClaimFirst",
+      "msg": "Claim the fees owed at the previous partner rate first"
+    },
+    {
+      "code": 6802,
+      "name": "PartnerProposalPending",
+      "msg": "A gap-fill or re-credit is pending on this launch: apply or cancel it first"
+    },
+    {
+      "code": 6803,
+      "name": "PartnerCheckpointFirst",
+      "msg": "Checkpoint the launch's fees in the same transaction first"
+    },
+    {
+      "code": 6804,
+      "name": "PartnerCpmmPoolMissing",
+      "msg": "A migrated launch needs its CPMM pool (created by Bond's collector) as the first remaining account"
     }
   ]
 }
