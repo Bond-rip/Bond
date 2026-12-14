@@ -175,6 +175,22 @@
       "hashSource": "executable hash read from the chain after the upgrade",
       "programDataBytes": 1846976,
       "description": "Holder rewards in any single token, bought through Jupiter."
+    },
+    {
+      "date": "2026-12-14T22:45:23Z",
+      "slot": 481579964,
+      "type": "upgrade",
+      "signature": "2Go6erGZh3c2XbixyjSgeig9PH1GLjaJs4aM9bXrLgzaq7AzPprbV9QixsHLpom2GDsYRUbGjLf9K6BchGgZ87Xp",
+      "buffer": "784NcTbCZW95cK4vaRZFMHJ4Wwd3HwZA1mp3Qa5bShRZ",
+      "executableHash": "773d45ac7e2225b6639f6841fa1a69d06c44ffd81b232352f979a013aaedcd3f",
+      "hashSource": "executable hash read from the chain after the upgrade",
+      "programDataBytes": 1860432,
+      "description": "Owner-side settings for individual Raydium launches. No change for traders.",
+      "extend": {
+        "signature": "2iuhMoirDwyoPmecPFUKLz3PLHrbC5Vjzczmok1rS5JR79kUyxqCW94Xod4huGyP8mqKro4tCKfTzBdZj21Qjush",
+        "slot": 481442648,
+        "date": "2026-12-14T14:28:04Z"
+      }
     }
   ]
 }
