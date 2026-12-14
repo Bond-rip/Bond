@@ -4,6 +4,7 @@ What shipped on bond.rip and on-chain, newest first. Dates in UTC.
 
 ## 2026-12-14
 
+- Elastic fee split on new launches: each tier is set by the total fee a trade pays (1 to 3 %), and the creator's share grows with the tier.
 - Team accounts: several wallets can manage one project page, with roles and an audit log.
 - Holder rewards can be paid in other tokens, such as cbBTC or wETH.
 - Scheduled launches: sign a launch now and it goes out at the time you pick. The funds stay in your wallet until then.
