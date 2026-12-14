@@ -164,6 +164,17 @@
         "slot": 481309744,
         "date": "2026-12-14T06:28:55Z"
       }
+    },
+    {
+      "date": "2026-12-14T10:43:35Z",
+      "slot": 481380188,
+      "type": "upgrade",
+      "signature": "2syMYqZ5xNY5YkcgQ5QyA2bUmqqPwzM1dMUAavCMF1jw81pSLpm7H5pSr7xVSuGhaZDfNMDYYxPmuBmZAxhGTVyp",
+      "buffer": "FiSxFVfwNKKTPrmaxn4hWGdZJ8etT5YxU7N3bgoHcvL3",
+      "executableHash": "330c93df9a76b78c6b01c9898b779b9e7423345cecd21980dc626e62503144ae",
+      "hashSource": "executable hash read from the chain after the upgrade",
+      "programDataBytes": 1846976,
+      "description": "Holder rewards in any single token, bought through Jupiter."
     }
   ]
 }
