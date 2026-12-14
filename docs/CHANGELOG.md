@@ -4,6 +4,7 @@ What shipped on bond.rip and on-chain, newest first. Dates in UTC.
 
 ## 2026-12-14
 
+- Holder rewards can be paid in other tokens, such as cbBTC or wETH.
 - Scheduled launches: sign a launch now and it goes out at the time you pick. The funds stay in your wallet until then.
 - Documentation at bond.rip/docs.
 
