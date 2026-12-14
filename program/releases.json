@@ -132,6 +132,22 @@
         "slot": 481134658,
         "date": "2026-12-13T20:02:35Z"
       }
+    },
+    {
+      "date": "2026-12-14T04:46:33Z",
+      "slot": 481281115,
+      "type": "upgrade",
+      "signature": "4ZWheyB1Va1i4fSCaNbzhs5ng4FerYbRm7TYHb1Sf4UXTkU7cX63VUPPMTh6XjCTCAySa72mLu5k9NR3jvJNPgDp",
+      "buffer": "kQAvfkj7GFZkTyGsCjJP19Mij6tYjrbqUULPy2VF3FT",
+      "executableHash": "6599fbff11a82894276f80ad3963dc94fd4254609844ca32149d7412eb9bf4f5",
+      "hashSource": "executable hash read from the chain after the upgrade",
+      "programDataBytes": 1614080,
+      "description": "Holder rewards in other tokens.",
+      "extend": {
+        "signature": "kKxzBNZKcp3P8Ecnu3xNJqh9b3kQ8LhGCvEqQwbcATNyn8Kj3qDAde3fbbBKeGzmzLtic9EYxLDYGAD7dPsQKmQ",
+        "slot": 481278669,
+        "date": "2026-12-14T04:37:46Z"
+      }
     }
   ]
 }
