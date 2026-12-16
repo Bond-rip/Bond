@@ -191,6 +191,22 @@
         "slot": 481442648,
         "date": "2026-12-14T14:28:04Z"
       }
+    },
+    {
+      "date": "2026-12-16T15:38:07Z",
+      "slot": 482257252,
+      "type": "upgrade",
+      "signature": "3uTcCnNPLUTwncwUrKjc4WRccQx82mmJ7k4VkLXrzEqn653A9fnUgxmgYRxQjZWbYPTBBUkXZrL4FpQNGt2jqkP8",
+      "buffer": "9mvQGGkFQ7hiKz4bVijEGAfx5p9KG3FNCxRvXFBWUXZ3",
+      "executableHash": "3d60b80f9311bbe88da83f37c9f5ce23194e1a70cda356fa2704646c3f52324f",
+      "hashSource": "executable hash read from the chain after the upgrade",
+      "programDataBytes": 1864120,
+      "description": "Program upgrade. Existing launch modes unchanged.",
+      "extend": {
+        "signature": "33nHNSt1TsEdaZofgccZEjU4BiNrexmbynCKsoGSCQafQ9W1UeXpWFQi3SfZioQgA3J53gxEsVwxGcRfMZVJrXVy",
+        "slot": 482257248,
+        "date": "2026-12-16T15:38:06Z"
+      }
     }
   ]
 }
