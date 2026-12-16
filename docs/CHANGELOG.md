@@ -2,6 +2,10 @@
 
 What shipped on bond.rip and on-chain, newest first. Dates in UTC.
 
+## 2026-12-16
+
+- Home: grid view and all-time-high sort by default.
+
 ## 2026-12-14
 
 - Fee claim transactions are smaller, so wallets can add their own security checks.
