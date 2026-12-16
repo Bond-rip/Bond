@@ -1245,6 +1245,21 @@
       "createdAt": "2026-12-14T06:37:32Z",
       "createSig": "4bA8GyTxJUCuSjxdaDChZwijLXcCyTLKDwhZ7TJsYoTPe1DFEdrcsFb3F2hqX5vwK6xfy6PhHag9NNotGb97ouUA",
       "status": "current"
+    },
+    {
+      "venue": "meteora-dbc",
+      "kind": "micro",
+      "split": "elastic",
+      "pair": "SOL",
+      "quoteMint": "So11111111111111111111111111111111111111112",
+      "tier": 4,
+      "dbcTierIndex": 36,
+      "totalFeeBps": 300,
+      "config": "DPcNoTbrhrNMuMAq9eQaKabnEifVqyxUbNrzrGWkbiLS",
+      "createdAt": "2026-12-16T16:45:16Z",
+      "createSig": "2xfJ61hrdQ1YrSA655JFgFtJDP7y7ghzP73K2MXf1DrtpieffzZzprTEMNdw2Xb47exNHQrVqiejRyWzApgq1641",
+      "registerSig": "4z8NE3vKJqwRBpLCyGz5rLMyQub1podAfCWMeUXGJ53VDcRWyChgHDGqUWsk7JGxzk1FJMo2XCG3zUnewZcskD3i",
+      "status": "registered, not offered on bond.rip"
     }
   ]
 }
