@@ -4,6 +4,7 @@ What shipped on bond.rip and on-chain, newest first. Dates in UTC.
 
 ## 2026-12-16
 
+- Public GitHub linked from the site. Verified projects whose liquidity is gone now show a grey Unverified mark. The project strip is sorted by market cap and the token page shows its project's card, links and latest updates.
 - Home: grid view and all-time-high sort by default.
 
 ## 2026-12-14
