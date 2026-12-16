@@ -1,0 +1,33 @@
+{
+  "name": "@bond-rip/sdk",
+  "version": "0.1.0",
+  "description": "Integration kit for the Bond launchpad on Solana (bond.rip): addresses, PDAs, account decoders and instruction builders for @solana/kit.",
+  "license": "MIT",
+  "private": false,
+  "type": "module",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "import": "./dist/src/index.js"
+    }
+  },
+  "files": [
+    "dist/src",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc && node --test dist/test/*.test.js"
+  },
+  "keywords": ["solana", "bond", "launchpad", "raydium", "launchlab", "meteora"],
+  "homepage": "https://bond.rip/docs/integrators",
+  "dependencies": {
+    "@solana/kit": "8.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.5",
+    "typescript": "5.9.3"
+  }
+}
