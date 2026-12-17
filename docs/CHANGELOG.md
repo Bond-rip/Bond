@@ -2,6 +2,10 @@
 
 What shipped on bond.rip and on-chain, newest first. Dates in UTC.
 
+## 2026-12-17
+
+- Launches page: a Graduated row and tab for launches that completed their curve, a simpler table (token, pair, graph, all-time high, market cap) shown by default, square artwork on cards.
+
 ## 2026-12-16
 
 - Public GitHub linked from the site. Verified projects whose liquidity is gone now show a grey Unverified mark. The project strip is sorted by market cap and the token page shows its project's card, links and latest updates.
