@@ -218,6 +218,17 @@
       "hashSource": "executable hash of the live program, checked 2026-12-16",
       "programDataBytes": 1867224,
       "description": "Program upgrade. Existing launch modes unchanged."
+    },
+    {
+      "date": "2026-12-18T19:09:55Z",
+      "slot": 483114988,
+      "type": "upgrade",
+      "signature": "QwTuxEPaSBrGbyJSGd1VNoj4oTroA18qkczBd5SRGkswFGupQrhPorTmFoNooA6JBPWBUsrtjjLAW4kZxW6q9Q6",
+      "buffer": "92M2DoiYLHj5cJPRCmJ89s8nDWa5kpQPnvvxpVbYJvxw",
+      "executableHash": "3102a7df1af0cf4092b9ec40ec98141e2fd9e9da4c4ff565a9a45be9dd2af1c7",
+      "hashSource": "executable hash read from the chain after the upgrade",
+      "programDataBytes": 1905352,
+      "description": "Pools launched outside Bond and adopted later are credited their earlier fees at once. After migration, fees are shared between the creator and Bond in the same proportion as on the curve, and each fee tier can move new migrations to the Raydium pool config closest to the curve's total."
     }
   ]
 }
