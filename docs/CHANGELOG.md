@@ -4,6 +4,7 @@ What shipped on bond.rip and on-chain, newest first. Dates in UTC.
 
 ## 2026-12-19
 
+- Airdrop page tidied up, with buyback and burn next to the board. Verified projects on the launches page link to their GitHub. Project pages show the five latest commits.
 - Creator dashboard: a wallet set as payout address now sees those launches and can claim their fees itself.
 - Launches page: Verified projects come first, with a featured project card, its live GitHub activity and a selector; the list is split into Graduated and On the curve.
 - Clearer transaction errors: a SOL check before the wallet opens, every Solana, wallet and program error explained in plain words, wallet account switches detected.
