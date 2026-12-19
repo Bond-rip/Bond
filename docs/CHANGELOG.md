@@ -2,6 +2,10 @@
 
 What shipped on bond.rip and on-chain, newest first. Dates in UTC.
 
+## 2026-12-19
+
+- Clearer transaction errors: a SOL check before the wallet opens, every Solana, wallet and program error explained in plain words, wallet account switches detected.
+
 ## 2026-12-17
 
 - Launches page: a Graduated row and tab for launches that completed their curve, a simpler table (token, pair, graph, all-time high, market cap) shown by default, square artwork on cards.
