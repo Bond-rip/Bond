@@ -4,6 +4,7 @@ What shipped on bond.rip and on-chain, newest first. Dates in UTC.
 
 ## 2026-12-19
 
+- Launches page: Verified projects come first, with a featured project card, its live GitHub activity and a selector; the list is split into Graduated and On the curve.
 - Clearer transaction errors: a SOL check before the wallet opens, every Solana, wallet and program error explained in plain words, wallet account switches detected.
 
 ## 2026-12-17
