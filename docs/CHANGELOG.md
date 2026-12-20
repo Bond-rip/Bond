@@ -4,6 +4,7 @@ What shipped on bond.rip and on-chain, newest first. Dates in UTC.
 
 ## 2026-12-20
 
+- Token page with a project: the token header (name, mode, watchlist star, ticker and CA, link icons) sits under the banner, on both tabs
 - New home page: live figures in colour tiles, the Verified mark first (Anyone can launch. Only serious projects get Verified.), Verified projects with their GitHub activity, the week's commits, the airdrop board, Builder mode, the toolbox and a FAQ
 - Project pages by AI: a new tool, link_launched_token, lets an AI assistant publish the page of a token that is already launched (only a token launched by the page owner's wallet).
 - Token pages show everything burned, read from the on-chain supply. GitHub and Discord sit next to the website and X. Charts keep one scale.
