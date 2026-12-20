@@ -4,6 +4,7 @@ What shipped on bond.rip and on-chain, newest first. Dates in UTC.
 
 ## 2026-12-20
 
+- Project pages by AI: a new tool, link_launched_token, lets an AI assistant publish the page of a token that is already launched (only a token launched by the page owner's wallet).
 - Token pages show everything burned, read from the on-chain supply. GitHub and Discord sit next to the website and X. Charts keep one scale.
 
 ## 2026-12-19
