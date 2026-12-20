@@ -2,6 +2,10 @@
 
 What shipped on bond.rip and on-chain, newest first. Dates in UTC.
 
+## 2026-12-20
+
+- Token pages show everything burned, read from the on-chain supply. GitHub and Discord sit next to the website and X. Charts keep one scale.
+
 ## 2026-12-19
 
 - Airdrop page tidied up, with buyback and burn next to the board. Verified projects on the launches page link to their GitHub. Project pages show the five latest commits.
