@@ -4,6 +4,7 @@ What shipped on bond.rip and on-chain, newest first. Dates in UTC.
 
 ## 2026-12-20
 
+- Home page: the commits of last week count every project with a public repository, shorter page (FAQ and closing block removed); launches page: the Verified card moves to the next project every 10 seconds
 - Creator dashboard: choose the background of the PnL card widget (Classic or Flex), kept in the browser
 - Token page with a project: the token header (name, mode, watchlist star, ticker and CA, link icons) sits under the banner, on both tabs
 - New home page: live figures in colour tiles, the Verified mark first (Anyone can launch. Only serious projects get Verified.), Verified projects with their GitHub activity, the week's commits, the airdrop board, Builder mode, the toolbox and a FAQ
