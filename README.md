@@ -1,6 +1,6 @@
 # Bond
 
-[Bond](https://bond.rip) is the Solana launchpad where you trade projects, not just tickers. Every launch can show its roadmap, team and live GitHub commits next to the chart. Creators are paid fairly by volume on every trade, before and after migration, so they build instead of dumping. The 100 most active traders get a BOND airdrop every week, and BOND is bought back and burned. For builders there is a full toolbox: anti-sniper launch, public vesting with Builder mode, fee shares, buyback and burn, scheduled launches and team accounts, all from one dashboard.
+[Bond](https://bond.rip) is the Solana launchpad where you trade projects, not just tickers. Every launch can show its roadmap, team and live GitHub commits next to the chart. Creators are paid fairly by volume on every trade, before and after migration, so they build instead of dumping. The 100 most active traders share a SOL airdrop every two weeks, and BOND is bought back and burned. For builders there is a full toolbox: anti-sniper launch, public vesting with Builder mode, fee shares, buyback and burn, scheduled launches and team accounts, all from one dashboard.
 
 This repository is a public, dated record of how Bond is built and of what runs on-chain, so anyone can check it.
 
