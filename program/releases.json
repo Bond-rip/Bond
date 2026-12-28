@@ -229,6 +229,22 @@
       "hashSource": "executable hash read from the chain after the upgrade",
       "programDataBytes": 1905352,
       "description": "Pools launched outside Bond and adopted later are credited their earlier fees at once. After migration, fees are shared between the creator and Bond in the same proportion as on the curve, and each fee tier can move new migrations to the Raydium pool config closest to the curve's total."
+    },
+    {
+      "date": "2026-12-28T22:18:32Z",
+      "slot": 487159761,
+      "type": "upgrade",
+      "signature": "565yVgBsjF3MP9EF1ARM9WDH6DfP2aLtxjZ4gh9AXNVay7pUPYGA2amjoHZWQrSw7oeRQ4fFm4KW5v3kmTDWz7Lo",
+      "buffer": "HdvQ2zRyVr8j9zZ7VEN71cDFmc255y3yvexvjnRMRvMk",
+      "executableHash": "5fbc03af5c2537fbc1a58aa1334ed21d7f676c247a05a0987d1a4b73b64bd2d9",
+      "hashSource": "executable hash read from the chain after the upgrade",
+      "programDataBytes": 1964488,
+      "description": "Balanced launches, a stronger anti-sniper fee and a new highest creator fee",
+      "extend": {
+        "signature": "5tichCGnSsvre4nVk1DckCGLFf1G3VZVKvZEH8JBjiPr6LBYfdNfFbRUAans8yGCi6CiZceDuBfHXqJuseJx8n2J",
+        "slot": 487157173,
+        "date": "2026-12-28T22:09:06Z"
+      }
     }
   ]
 }
